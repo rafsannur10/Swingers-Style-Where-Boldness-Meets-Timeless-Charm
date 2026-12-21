@@ -21,5 +21,32 @@ R = [
 for a, b in R:
     assert s.count(a) == 1, a[:60]
     s = s.replace(a, b)
+MOBILE = '''
+@media (max-width:980px){
+.sd1{padding:64px 20px!important}
+.sd1-head,.sd1-grid{grid-template-columns:1fr!important}
+.sd1-head{gap:14px;margin-bottom:28px}
+.sd1-grid{gap:40px}
+.sd1-vid{align-self:stretch}
+.sd1.in-view .sd1-vid::before{transform:translate(10px,10px)}
+.sd1-vid::after{left:-14px;top:-14px}
+.sd1-logos{grid-template-columns:repeat(3,1fr)!important}
+}
+@media (max-width:600px){
+.sd1 h2{font-size:42px}
+.sd1-head p{font-size:16px}
+.sd1-side h3+p a{white-space:nowrap}
+.sd1-side h3{font-size:34px}
+.sd1-play span{width:68px;height:68px}.sd1-play svg{width:26px;height:26px;margin-left:4px}
+.sd1-cap{left:14px;bottom:12px;font-size:12px}.sd1-cap b{font-size:16px}
+.sd1-chip{right:12px;top:12px;padding:5px 9px;font-size:11.5px}
+.sd1-row{grid-template-columns:1fr!important;gap:0}
+.sd1-f textarea{min-height:110px;height:110px}
+.sd1-logos{grid-template-columns:repeat(2,1fr)!important;gap:12px}
+.sd1-logos li{height:84px}
+.sd1-logos li:last-child{grid-column:1/-1}
+}
+'''
+s = s.replace('</style>', MOBILE + '</style>', 1)
 (HERE.parent / 'pcrmg-section2-elementor.txt').write_text(s)
 print('ok')
