@@ -1,7 +1,7 @@
 # FAQ: 3 designs. Writes fa/fb/fc .html + -elementor.txt
 import pathlib, json, html as H
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 I_TRACE = '<circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/>'
 I_DOC = '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6"/><path d="m9 17 1.6 1.6L14 15.2"/>'
 I_SHIELD = '<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/>'

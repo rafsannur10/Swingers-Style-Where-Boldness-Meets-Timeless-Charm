@@ -1,7 +1,7 @@
 # Section 4 (services), premium bento. Every card links to the contact page.
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 
 BASE = """
 .P{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;

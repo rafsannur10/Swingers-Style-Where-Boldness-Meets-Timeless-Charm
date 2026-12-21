@@ -1,7 +1,7 @@
 # About page: 3 designs. Writes aa/ab/ac .html + -elementor.txt
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 BBB = 'https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734'
 DCA = 'https://search.dca.ca.gov/'
 SOS = 'https://bizfileonline.sos.ca.gov/search/business'

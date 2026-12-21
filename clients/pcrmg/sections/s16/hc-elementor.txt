@@ -1,0 +1,110 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.hc{position:fixed!important;top:0;left:0;right:0;z-index:9990;font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;-webkit-font-smoothing:antialiased}
+.admin-bar .hc{top:32px}@media (max-width:782px){.admin-bar .hc{top:46px}}
+.hc *,.hc *::before,.hc *::after{box-sizing:border-box}
+.hc ul,.hc li,.hc p{margin:0;padding:0;list-style:none!important}.hc li::marker{content:none}
+.hc a{text-decoration:none!important;color:inherit}
+.hc button{all:unset;box-sizing:border-box;cursor:pointer}
+.hc a:focus-visible,.hc button:focus-visible{outline:2px solid #fff!important;outline-offset:3px;border-radius:8px}
+.hc-logo{display:flex;align-items:center;flex:none}
+.hc-logo img{display:block;height:46px!important;width:auto!important;max-width:220px!important;transition:height .35s cubic-bezier(.2,.7,.2,1)}
+.hc-cta{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 6px 0 20px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(210,51,42,.9);transition:background-color .25s}
+.hc-cta i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.hc-cta:hover{background:#B92A22}.hc-cta:hover i{transform:translateX(3px)}
+.hc svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hc .hc-burger{display:none!important;position:relative;width:48px;height:48px;border-radius:50%!important;border:1px solid rgba(255,255,255,.2)!important;background:rgba(15,18,22,.4)!important}
+.hc .hc-burger i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:#F2EEE6;transition:transform .35s cubic-bezier(.2,.7,.2,1),top .35s}
+.hc .hc-burger i:first-child{top:19px}.hc .hc-burger i:last-child{top:27px}
+.hc.open .hc-burger i:first-child{top:23px;transform:rotate(45deg)}.hc.open .hc-burger i:last-child{top:23px;transform:rotate(-45deg)}
+@media (max-width:1180px){.hc-nav,.hc-desk{display:none!important}.hc .hc-burger{display:block!important}}
+@media (prefers-reduced-motion:reduce){.hc *{transition:none!important;animation:none!important}}
+
+.hc-w{max-width:1360px;margin:0 auto;padding:0 max(20px,3vw);height:80px;display:flex;align-items:center;gap:28px;transition:height .35s}
+.hc-bar{position:relative;background:linear-gradient(180deg,rgba(10,12,15,.92),rgba(10,12,15,.78));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background-color .35s}
+.hc.scrolled .hc-w{height:68px}.hc.scrolled .hc-logo img{height:40px!important}
+.hc-prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:linear-gradient(90deg,#FF5A4E,#F2A93B);transform:scaleX(0);transform-origin:0 50%;box-shadow:0 0 10px rgba(255,90,78,.6)}
+.hc-nav{margin:0 auto}.hc-nav>ul{display:flex;align-items:center;gap:6px}
+.hc-nav>ul>li{position:relative;display:flex;align-items:center}
+.hc-nav>ul>li>a{display:block;padding:10px 12px;font-size:15px;font-weight:600;color:#D9D4CB}
+.hc-rl{position:relative;display:block;overflow:hidden;height:1.35em;line-height:1.35}
+.hc-rl span{display:block;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.hc-rl span+span{position:absolute;left:0;top:100%;color:#FF5A4E}
+.hc-nav a:hover .hc-rl span,.hc-nav a:focus-visible .hc-rl span{transform:translateY(-100%)}
+.hc-nav a.on{color:#fff}.hc-nav a.on::before{content:"";position:absolute;left:50%;bottom:0;width:6px;height:7px;margin-left:-3px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.hc-nav>ul>li>a{position:relative}
+.hc .hc-dd{display:grid!important;place-items:center;width:26px;height:26px;margin-left:-6px;border-radius:50%!important;color:#B4AFA5;transition:transform .3s,color .25s}
+.hc-dd svg{width:15px;height:15px}.hc .hc-has.mo .hc-dd{transform:rotate(180deg);color:#fff}
+.hc-mega{position:absolute;left:50%;top:calc(100% + 18px);width:760px;margin-left:-300px;padding:10px;border-radius:26px;background:#14181D;border:1px solid rgba(255,255,255,.1);box-shadow:0 50px 100px -40px rgba(0,0,0,.95);
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s .35s}
+.hc-mega::before{content:"";position:absolute;left:0;right:0;top:-20px;height:20px}
+.hc-has.mo .hc-mega{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.hc-mg{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:6px}
+.hc-mg>div{padding:18px}
+.hc-mh{display:block;margin-bottom:10px;font:500 12px "Roboto Mono",monospace;color:#FF8A80}
+.hc-mg>div:nth-child(2) .hc-mh{color:#F7C77A}
+.hc-mg li a{display:flex;align-items:center;gap:9px;padding:8px 0;font-size:14.5px;font-weight:600;color:#D9D4CB;transition:color .2s,padding .3s}
+.hc-mg li a::before{content:"";width:6px;height:7px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#3A424E;transition:background .2s}
+.hc-mg li a:hover{color:#fff;padding-left:4px}.hc-mg li a:hover::before{background:#FF5A4E}
+.hc-mcard{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:20px;background:linear-gradient(150deg,#D2332A,#8F1D17);overflow:hidden}
+.hc-mk{position:absolute;right:-30px;top:-30px;width:120px;height:132px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(255,255,255,.08)}
+.hc-mcard b{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2}.hc-mcard>span:not(.hc-mk){font-size:14px;line-height:1.55;color:rgba(255,255,255,.85)}
+.hc-mcard em{display:inline-flex;align-items:center;gap:8px;margin-top:auto;font-style:normal;font-weight:700;font-size:14.5px}
+.hc-right{display:flex;align-items:center;gap:20px}
+.hc-tel{display:block;text-align:right;line-height:1.25;color:#F2EEE6!important}
+.hc-tel small{display:block;font:500 11px "Roboto Mono",monospace;color:#8F8A81}.hc-tel b{font-size:16px;font-weight:800;letter-spacing:-.01em;transition:color .25s}.hc-tel:hover b{color:#FF5A4E}
+.hc-menu{position:fixed;inset:0;z-index:-1;display:flex;flex-direction:column;padding:104px max(20px,5vw) 28px;background:#0C0F13;overflow-y:auto;clip-path:circle(0 at calc(100% - 44px) 40px);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
+.hc.open .hc-menu{clip-path:circle(150% at calc(100% - 44px) 40px)}
+.hc-glow{position:absolute;right:-20%;top:-10%;width:90vw;height:90vw;border-radius:50%;background:radial-gradient(circle,rgba(210,51,42,.28),transparent 65%);pointer-events:none}
+.hc-menu nav{position:relative}
+.hc-menu nav a{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:clamp(30px,8.5vw,48px);font-weight:800;letter-spacing:-.045em;line-height:1.1}
+.hc-menu nav a span{display:block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(.25s + var(--i)*.05s)}
+.hc-menu nav li{overflow:hidden}
+.hc.open .hc-menu nav a span{transform:none}
+.hc-menu nav a svg{width:22px;height:22px;color:#FF5A4E;opacity:0;transition:opacity .4s calc(.5s + var(--i)*.05s)}.hc.open .hc-menu nav a svg{opacity:1}
+.hc-menu nav a.on{color:#FF5A4E}
+.hc-mf{position:relative;display:grid;gap:14px;margin-top:auto;padding-top:30px;opacity:0;transform:translateY(12px);transition:opacity .5s .6s,transform .6s cubic-bezier(.2,.7,.2,1) .6s}
+.hc.open .hc-mf{opacity:1;transform:none}
+.hc-mf .hc-cta{justify-content:space-between;height:58px;font-size:16px}
+.hc-mrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hc-mrow a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.12);font-weight:700;font-size:14px;min-width:0}
+.hc-mrow span{min-width:0;overflow-wrap:anywhere}.hc-mrow small{display:block;font:500 11px "Roboto Mono",monospace;color:#8F8A81}
+.hc-mb{display:flex;align-items:center;gap:12px;font-size:13px;color:#B4AFA5}
+.hc-mb b{display:grid;place-items:center;flex:none;width:38px;height:42px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#D2332A;color:#fff;font-size:13px}
+@media (max-width:1180px){.hc-w{height:70px}.hc.scrolled .hc-w{height:64px}.hc-logo img{height:38px!important}.hc-right{margin-left:auto}}
+@media (max-width:420px){.hc-mrow{grid-template-columns:1fr}}
+</style>
+<header class="hc" id="site-header">
+<div class="hc-bar"><div class="hc-w"><a class="hc-logo" href="https://pcrmg.llc/home/" aria-label="PCRMG home"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/a_clean_transparent_background_png_logo_graphic_de.png" alt="Premier Consulting &amp; Risk Management Group" width="200" height="46" decoding="async"></a><nav class="hc-nav" aria-label="Main"><ul><li><a data-nav href="https://pcrmg.llc/home/"><span class="hc-rl"><span>Home</span><span aria-hidden="true">Home</span></span></a></li><li><a data-nav href="https://pcrmg.llc/about-crypto-recovery-company/"><span class="hc-rl"><span>About</span><span aria-hidden="true">About</span></span></a></li><li class="hc-has"><a data-nav href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/"><span class="hc-rl"><span>Services</span><span aria-hidden="true">Services</span></span></a><button class="hc-dd" type="button" aria-expanded="false" aria-controls="hc-mega" aria-label="Show services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="hc-mega" id="hc-mega"><div class="hc-mg"><div><span class="hc-mh">Crypto fraud</span><ul><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Crypto tracing</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Forensic reports</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Exchange identification</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Scam assessment</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Law enforcement support</a></li></ul></div><div><span class="hc-mh">Investigations & risk</span><ul><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Private investigations</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Background checks</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Risk management</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Threat & fraud assessment</a></li></ul></div><a class="hc-mcard" href="https://pcrmg.llc/contact-crypto-scam-recovery/"><span class="hc-mk"></span><b>Not sure which service fits?</b><span>Tell us what happened. An investigator reviews your case and recommends the next step.</span><em>Submit your case <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></div></div></li><li><a data-nav href="https://pcrmg.llc/crypto-fraud-recovery-process/"><span class="hc-rl"><span>Recovery process</span><span aria-hidden="true">Recovery process</span></span></a></li><li><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-blog/"><span class="hc-rl"><span>Blog</span><span aria-hidden="true">Blog</span></span></a></li><li><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-faqs/"><span class="hc-rl"><span>FAQ</span><span aria-hidden="true">FAQ</span></span></a></li></ul></nav><div class="hc-right"><a class="hc-tel hc-desk" href="tel:+13522195364"><small>Talk to an investigator</small><b>+1 (352) 219-5364</b></a><span class="hc-desk"><a class="hc-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></span><button class="hc-burger" type="button" aria-expanded="false" aria-controls="hc-menu" aria-label="Open menu"><i></i><i></i></button></div></div><i class="hc-prog" aria-hidden="true"></i></div><div class="hc-menu" id="hc-menu"><div class="hc-glow" aria-hidden="true"></div><nav aria-label="Mobile"><ul><li style="--i:0"><a data-nav href="https://pcrmg.llc/home/"><span>Home</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:1"><a data-nav href="https://pcrmg.llc/about-crypto-recovery-company/"><span>About</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:2"><a data-nav href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/"><span>Services</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:3"><a data-nav href="https://pcrmg.llc/crypto-fraud-recovery-process/"><span>Recovery process</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:4"><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-blog/"><span>Blog</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:5"><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-faqs/"><span>FAQ</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:6"><a data-nav href="https://pcrmg.llc/contact-crypto-scam-recovery/"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav><div class="hc-mf"><a class="hc-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><div class="hc-mrow"><a href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>Call</small>+1 (352) 219-5364</span></a><a href="mailto:support@pcrmg.llc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span><small>Email</small>support@pcrmg.llc</span></a></div><a class="hc-mb" href="https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734" target="_blank" rel="noopener"><b>A+</b><span>BBB accredited since 2019 · Los Angeles, CA</span></a></div></div>
+</header>
+<script>(()=>{
+const root = document.querySelector('.hc'); if (!root) return;
+const here = location.pathname.replace(/\/+$/, '/') || '/';
+root.querySelectorAll('a[data-nav]').forEach(a => { const p = new URL(a.href).pathname; if (p === here || (p === '/home/' && here === '/')) { a.classList.add('on'); a.setAttribute('aria-current', 'page'); } });
+const btn = root.querySelector('.hc-burger'), menu = root.querySelector('.hc-menu');
+const setOpen = o => { root.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); btn.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); menu.toggleAttribute('inert', !o); document.documentElement.style.overflow = o && root.dataset.lock ? 'hidden' : ''; if (o) setTimeout(() => menu.querySelector('a').focus({ preventScroll: true }), 300); };
+menu.setAttribute('inert', '');
+btn.addEventListener('click', () => setOpen(!root.classList.contains('open')));
+addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.contains('open')) { setOpen(false); btn.focus(); } });
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+matchMedia('(min-width:1181px)').addEventListener('change', e => e.matches && setOpen(false));
+let last = scrollY; const onScroll = () => { const y = scrollY; root.classList.toggle('scrolled', y > 24);
+  if (root.dataset.hide) root.classList.toggle('hid', y > last && y > 160 && !root.classList.contains('open')); last = y; onS && onS(y); };
+let onS = null;
+
+const has = root.querySelector('.hc-has'), dd = root.querySelector('.hc-dd'); let t;
+const mo = o => { has.classList.toggle('mo', o); dd.setAttribute('aria-expanded', o); };
+has.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { clearTimeout(t); mo(true); } });
+has.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') t = setTimeout(() => mo(false), 180); });
+dd.addEventListener('click', () => mo(!has.classList.contains('mo')));
+has.addEventListener('focusout', e => { if (!has.contains(e.relatedTarget)) mo(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && has.classList.contains('mo')) { mo(false); dd.focus(); } });
+const prog = root.querySelector('.hc-prog');
+onS = y => { const m = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${m > 0 ? y / m : 0})`; };
+root.dataset.lock = 1;
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->

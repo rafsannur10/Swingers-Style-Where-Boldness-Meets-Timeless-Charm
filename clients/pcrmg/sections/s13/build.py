@@ -1,7 +1,7 @@
 # Services page: service grid, 3 designs (sa tabs grid / sb editorial rows / sc spotlight bento). Writes s?.html + s?-elementor.txt
 import pathlib, math
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 HEX = 'polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%)'
 CATS = {'crypto': 'Crypto fraud', 'risk': 'Investigations & risk'}

@@ -1,7 +1,7 @@
 # Section 5 (work process): 5-step animated timeline. Writes wp.html + ../pcrmg-section5-process.txt
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 
 STEPS = [
     ('Submit your case', 'Share wallet addresses, transaction IDs and screenshots.',

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;background:#0F1216">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.hc{position:fixed!important;top:0;left:0;right:0;z-index:9990;font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;-webkit-font-smoothing:antialiased}
+.admin-bar .hc{top:32px}@media (max-width:782px){.admin-bar .hc{top:46px}}
+.hc *,.hc *::before,.hc *::after{box-sizing:border-box}
+.hc ul,.hc li,.hc p{margin:0;padding:0;list-style:none!important}.hc li::marker{content:none}
+.hc a{text-decoration:none!important;color:inherit}
+.hc button{all:unset;box-sizing:border-box;cursor:pointer}
+.hc a:focus-visible,.hc button:focus-visible{outline:2px solid #fff!important;outline-offset:3px;border-radius:8px}
+.hc-logo{display:flex;align-items:center;flex:none}
+.hc-logo img{display:block;height:46px!important;width:auto!important;max-width:220px!important;transition:height .35s cubic-bezier(.2,.7,.2,1)}
+.hc-cta{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 6px 0 20px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:15px;white-space:nowrap;box-shadow:0 14px 30px -14px rgba(210,51,42,.9);transition:background-color .25s}
+.hc-cta i{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.hc-cta:hover{background:#B92A22}.hc-cta:hover i{transform:translateX(3px)}
+.hc svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hc .hc-burger{display:none!important;position:relative;width:48px;height:48px;border-radius:50%!important;border:1px solid rgba(255,255,255,.2)!important;background:rgba(15,18,22,.4)!important}
+.hc .hc-burger i{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:#F2EEE6;transition:transform .35s cubic-bezier(.2,.7,.2,1),top .35s}
+.hc .hc-burger i:first-child{top:19px}.hc .hc-burger i:last-child{top:27px}
+.hc.open .hc-burger i:first-child{top:23px;transform:rotate(45deg)}.hc.open .hc-burger i:last-child{top:23px;transform:rotate(-45deg)}
+@media (max-width:1180px){.hc-nav,.hc-desk{display:none!important}.hc .hc-burger{display:block!important}}
+@media (prefers-reduced-motion:reduce){.hc *{transition:none!important;animation:none!important}}
+
+.hc-w{max-width:1360px;margin:0 auto;padding:0 max(20px,3vw);height:80px;display:flex;align-items:center;gap:28px;transition:height .35s}
+.hc-bar{position:relative;background:linear-gradient(180deg,rgba(10,12,15,.92),rgba(10,12,15,.78));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08);transition:background-color .35s}
+.hc.scrolled .hc-w{height:68px}.hc.scrolled .hc-logo img{height:40px!important}
+.hc-prog{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:linear-gradient(90deg,#FF5A4E,#F2A93B);transform:scaleX(0);transform-origin:0 50%;box-shadow:0 0 10px rgba(255,90,78,.6)}
+.hc-nav{margin:0 auto}.hc-nav>ul{display:flex;align-items:center;gap:6px}
+.hc-nav>ul>li{position:relative;display:flex;align-items:center}
+.hc-nav>ul>li>a{display:block;padding:10px 12px;font-size:15px;font-weight:600;color:#D9D4CB}
+.hc-rl{position:relative;display:block;overflow:hidden;height:1.35em;line-height:1.35}
+.hc-rl span{display:block;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.hc-rl span+span{position:absolute;left:0;top:100%;color:#FF5A4E}
+.hc-nav a:hover .hc-rl span,.hc-nav a:focus-visible .hc-rl span{transform:translateY(-100%)}
+.hc-nav a.on{color:#fff}.hc-nav a.on::before{content:"";position:absolute;left:50%;bottom:0;width:6px;height:7px;margin-left:-3px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.hc-nav>ul>li>a{position:relative}
+.hc .hc-dd{display:grid!important;place-items:center;width:26px;height:26px;margin-left:-6px;border-radius:50%!important;color:#B4AFA5;transition:transform .3s,color .25s}
+.hc-dd svg{width:15px;height:15px}.hc .hc-has.mo .hc-dd{transform:rotate(180deg);color:#fff}
+.hc-mega{position:absolute;left:50%;top:calc(100% + 18px);width:760px;margin-left:-300px;padding:10px;border-radius:26px;background:#14181D;border:1px solid rgba(255,255,255,.1);box-shadow:0 50px 100px -40px rgba(0,0,0,.95);
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1),visibility 0s .35s}
+.hc-mega::before{content:"";position:absolute;left:0;right:0;top:-20px;height:20px}
+.hc-has.mo .hc-mega{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.hc-mg{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:6px}
+.hc-mg>div{padding:18px}
+.hc-mh{display:block;margin-bottom:10px;font:500 12px "Roboto Mono",monospace;color:#FF8A80}
+.hc-mg>div:nth-child(2) .hc-mh{color:#F7C77A}
+.hc-mg li a{display:flex;align-items:center;gap:9px;padding:8px 0;font-size:14.5px;font-weight:600;color:#D9D4CB;transition:color .2s,padding .3s}
+.hc-mg li a::before{content:"";width:6px;height:7px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#3A424E;transition:background .2s}
+.hc-mg li a:hover{color:#fff;padding-left:4px}.hc-mg li a:hover::before{background:#FF5A4E}
+.hc-mcard{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:20px;background:linear-gradient(150deg,#D2332A,#8F1D17);overflow:hidden}
+.hc-mk{position:absolute;right:-30px;top:-30px;width:120px;height:132px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(255,255,255,.08)}
+.hc-mcard b{font-size:19px;font-weight:800;letter-spacing:-.02em;line-height:1.2}.hc-mcard>span:not(.hc-mk){font-size:14px;line-height:1.55;color:rgba(255,255,255,.85)}
+.hc-mcard em{display:inline-flex;align-items:center;gap:8px;margin-top:auto;font-style:normal;font-weight:700;font-size:14.5px}
+.hc-right{display:flex;align-items:center;gap:20px}
+.hc-tel{display:block;text-align:right;line-height:1.25;color:#F2EEE6!important}
+.hc-tel small{display:block;font:500 11px "Roboto Mono",monospace;color:#8F8A81}.hc-tel b{font-size:16px;font-weight:800;letter-spacing:-.01em;transition:color .25s}.hc-tel:hover b{color:#FF5A4E}
+.hc-menu{position:fixed;inset:0;z-index:-1;display:flex;flex-direction:column;padding:104px max(20px,5vw) 28px;background:#0C0F13;overflow-y:auto;clip-path:circle(0 at calc(100% - 44px) 40px);transition:clip-path .7s cubic-bezier(.7,0,.2,1)}
+.hc.open .hc-menu{clip-path:circle(150% at calc(100% - 44px) 40px)}
+.hc-glow{position:absolute;right:-20%;top:-10%;width:90vw;height:90vw;border-radius:50%;background:radial-gradient(circle,rgba(210,51,42,.28),transparent 65%);pointer-events:none}
+.hc-menu nav{position:relative}
+.hc-menu nav a{display:flex;align-items:center;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:clamp(30px,8.5vw,48px);font-weight:800;letter-spacing:-.045em;line-height:1.1}
+.hc-menu nav a span{display:block;transform:translateY(110%);transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(.25s + var(--i)*.05s)}
+.hc-menu nav li{overflow:hidden}
+.hc.open .hc-menu nav a span{transform:none}
+.hc-menu nav a svg{width:22px;height:22px;color:#FF5A4E;opacity:0;transition:opacity .4s calc(.5s + var(--i)*.05s)}.hc.open .hc-menu nav a svg{opacity:1}
+.hc-menu nav a.on{color:#FF5A4E}
+.hc-mf{position:relative;display:grid;gap:14px;margin-top:auto;padding-top:30px;opacity:0;transform:translateY(12px);transition:opacity .5s .6s,transform .6s cubic-bezier(.2,.7,.2,1) .6s}
+.hc.open .hc-mf{opacity:1;transform:none}
+.hc-mf .hc-cta{justify-content:space-between;height:58px;font-size:16px}
+.hc-mrow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hc-mrow a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.12);font-weight:700;font-size:14px;min-width:0}
+.hc-mrow span{min-width:0;overflow-wrap:anywhere}.hc-mrow small{display:block;font:500 11px "Roboto Mono",monospace;color:#8F8A81}
+.hc-mb{display:flex;align-items:center;gap:12px;font-size:13px;color:#B4AFA5}
+.hc-mb b{display:grid;place-items:center;flex:none;width:38px;height:42px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#D2332A;color:#fff;font-size:13px}
+@media (max-width:1180px){.hc-w{height:70px}.hc.scrolled .hc-w{height:64px}.hc-logo img{height:38px!important}.hc-right{margin-left:auto}}
+@media (max-width:420px){.hc-mrow{grid-template-columns:1fr}}
+</style>
+<header class="hc" id="site-header">
+<div class="hc-bar"><div class="hc-w"><a class="hc-logo" href="https://pcrmg.llc/home/" aria-label="PCRMG home"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/a_clean_transparent_background_png_logo_graphic_de.png" alt="Premier Consulting &amp; Risk Management Group" width="200" height="46" decoding="async"></a><nav class="hc-nav" aria-label="Main"><ul><li><a data-nav href="https://pcrmg.llc/home/"><span class="hc-rl"><span>Home</span><span aria-hidden="true">Home</span></span></a></li><li><a data-nav href="https://pcrmg.llc/about-crypto-recovery-company/"><span class="hc-rl"><span>About</span><span aria-hidden="true">About</span></span></a></li><li class="hc-has"><a data-nav href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/"><span class="hc-rl"><span>Services</span><span aria-hidden="true">Services</span></span></a><button class="hc-dd" type="button" aria-expanded="false" aria-controls="hc-mega" aria-label="Show services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="hc-mega" id="hc-mega"><div class="hc-mg"><div><span class="hc-mh">Crypto fraud</span><ul><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Crypto tracing</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Forensic reports</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Exchange identification</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Scam assessment</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Law enforcement support</a></li></ul></div><div><span class="hc-mh">Investigations & risk</span><ul><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Private investigations</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Background checks</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Risk management</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Threat & fraud assessment</a></li></ul></div><a class="hc-mcard" href="https://pcrmg.llc/contact-crypto-scam-recovery/"><span class="hc-mk"></span><b>Not sure which service fits?</b><span>Tell us what happened. An investigator reviews your case and recommends the next step.</span><em>Submit your case <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></em></a></div></div></li><li><a data-nav href="https://pcrmg.llc/crypto-fraud-recovery-process/"><span class="hc-rl"><span>Recovery process</span><span aria-hidden="true">Recovery process</span></span></a></li><li><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-blog/"><span class="hc-rl"><span>Blog</span><span aria-hidden="true">Blog</span></span></a></li><li><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-faqs/"><span class="hc-rl"><span>FAQ</span><span aria-hidden="true">FAQ</span></span></a></li></ul></nav><div class="hc-right"><a class="hc-tel hc-desk" href="tel:+13522195364"><small>Talk to an investigator</small><b>+1 (352) 219-5364</b></a><span class="hc-desk"><a class="hc-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></span><button class="hc-burger" type="button" aria-expanded="false" aria-controls="hc-menu" aria-label="Open menu"><i></i><i></i></button></div></div><i class="hc-prog" aria-hidden="true"></i></div><div class="hc-menu" id="hc-menu"><div class="hc-glow" aria-hidden="true"></div><nav aria-label="Mobile"><ul><li style="--i:0"><a data-nav href="https://pcrmg.llc/home/"><span>Home</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:1"><a data-nav href="https://pcrmg.llc/about-crypto-recovery-company/"><span>About</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:2"><a data-nav href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/"><span>Services</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:3"><a data-nav href="https://pcrmg.llc/crypto-fraud-recovery-process/"><span>Recovery process</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:4"><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-blog/"><span>Blog</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:5"><a data-nav href="https://pcrmg.llc/crypto-scam-recovery-faqs/"><span>FAQ</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--i:6"><a data-nav href="https://pcrmg.llc/contact-crypto-scam-recovery/"><span>Contact</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></nav><div class="hc-mf"><a class="hc-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><div class="hc-mrow"><a href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span><small>Call</small>+1 (352) 219-5364</span></a><a href="mailto:support@pcrmg.llc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span><small>Email</small>support@pcrmg.llc</span></a></div><a class="hc-mb" href="https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734" target="_blank" rel="noopener"><b>A+</b><span>BBB accredited since 2019 · Los Angeles, CA</span></a></div></div>
+</header>
+<script>(()=>{
+const root = document.querySelector('.hc'); if (!root) return;
+const here = location.pathname.replace(/\/+$/, '/') || '/';
+root.querySelectorAll('a[data-nav]').forEach(a => { const p = new URL(a.href).pathname; if (p === here || (p === '/home/' && here === '/')) { a.classList.add('on'); a.setAttribute('aria-current', 'page'); } });
+const btn = root.querySelector('.hc-burger'), menu = root.querySelector('.hc-menu');
+const setOpen = o => { root.classList.toggle('open', o); btn.setAttribute('aria-expanded', o); btn.setAttribute('aria-label', o ? 'Close menu' : 'Open menu'); menu.toggleAttribute('inert', !o); document.documentElement.style.overflow = o && root.dataset.lock ? 'hidden' : ''; if (o) setTimeout(() => menu.querySelector('a').focus({ preventScroll: true }), 300); };
+menu.setAttribute('inert', '');
+btn.addEventListener('click', () => setOpen(!root.classList.contains('open')));
+addEventListener('keydown', e => { if (e.key === 'Escape' && root.classList.contains('open')) { setOpen(false); btn.focus(); } });
+menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+matchMedia('(min-width:1181px)').addEventListener('change', e => e.matches && setOpen(false));
+let last = scrollY; const onScroll = () => { const y = scrollY; root.classList.toggle('scrolled', y > 24);
+  if (root.dataset.hide) root.classList.toggle('hid', y > last && y > 160 && !root.classList.contains('open')); last = y; onS && onS(y); };
+let onS = null;
+
+const has = root.querySelector('.hc-has'), dd = root.querySelector('.hc-dd'); let t;
+const mo = o => { has.classList.toggle('mo', o); dd.setAttribute('aria-expanded', o); };
+has.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { clearTimeout(t); mo(true); } });
+has.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') t = setTimeout(() => mo(false), 180); });
+dd.addEventListener('click', () => mo(!has.classList.contains('mo')));
+has.addEventListener('focusout', e => { if (!has.contains(e.relatedTarget)) mo(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && has.classList.contains('mo')) { mo(false); dd.focus(); } });
+const prog = root.querySelector('.hc-prog');
+onS = y => { const m = document.documentElement.scrollHeight - innerHeight; prog.style.transform = `scaleX(${m > 0 ? y / m : 0})`; };
+root.dataset.lock = 1;
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.xb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.xb *,.xb *::before,.xb *::after{box-sizing:border-box}
+.xb h1,.xb p,.xb ul,.xb li{margin:0;padding:0}.xb ul{list-style:none!important}.xb li::marker{content:none}
+.xb a{text-decoration:none!important}
+.xb-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.xb-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.xb.gl .xb-stage{opacity:1}
+.xb-stage canvas{display:block;width:100%!important;height:100%!important}
+.xb-labels{position:absolute!important;inset:0;pointer-events:none}
+.xb-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.xb-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.xb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.xb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:xb-pulse 2s ease-in-out infinite}
+@keyframes xb-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.xb h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.xb-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.xb-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.xb.in .xb-ln>span{transform:none}
+.xb-ln .xb-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.xb-ln .xb-r{color:#FF5A4E}
+.xb-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.xb-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.xb-cta,.xb-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.xb-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.xb-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.xb-cta:hover{background:#B92A22}.xb-cta:hover i{transform:translateX(3px)}
+.xb-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.xb-ghost:hover{border-color:#F2EEE6}
+.xb-cta svg,.xb-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.xb a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.xb-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.xb.in .xb-fade{opacity:1;transform:none}
+.xb-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.xb-tag.on{opacity:1}
+.xb-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.xb-tag.r{border-color:rgba(255,90,78,.5)}.xb-tag.r::before{background:#FF5A4E}
+.xb-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.xb-tag.a::before{background:#F2A93B}
+
+.xb{align-items:flex-start}
+.xb-in{position:static}
+.xb-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.9) 34%,rgba(15,18,22,.15) 56%,transparent 70%),radial-gradient(800px 380px at 50% 18%,rgba(210,51,42,.14),transparent 70%)}
+.xb-txt{text-align:center;max-width:1000px;margin:0 auto}
+.xb-txt .xb-lead{margin-left:auto;margin-right:auto}
+.xb-txt .xb-btns{justify-content:center}
+.xb-marq{position:absolute;left:0;right:0;bottom:26px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);pointer-events:none}
+.xb-marq>div{display:flex;align-items:center;gap:34px;width:max-content;animation:xb-mq 46s linear infinite}
+.xb-marq span{font-weight:800;font-size:clamp(34px,4vw,60px);letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.2px rgba(242,238,230,.22);white-space:nowrap}
+.xb-marq i{width:14px;height:16px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#D2332A;flex:none}
+@keyframes xb-mq{to{transform:translateX(-50%)}}
+@media (min-width:861px){.xb{min-height:min(100svh,980px)}}
+@media (max-width:860px){.xb-txt{text-align:left}.xb-txt .xb-lead{margin-left:0}.xb-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.94) 58%,rgba(15,18,22,.2) 74%,transparent 82%)}.xb-marq{bottom:14px}.xb-marq span{font-size:30px}}
+
+@media (max-width:860px){
+.xb{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.xb h1{font-size:46px}
+.xb-lead{font-size:16.5px}
+.xb-btns{flex-direction:column}.xb-cta,.xb-ghost{width:100%;justify-content:space-between}.xb-ghost{justify-content:center}
+.xb-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.xb *{transition:none!important;animation:none!important}.xb-ln>span,.xb-fade{transform:none;opacity:1}}
+</style>
+<section class="xb" id="services-hero" aria-labelledby="xb-title">
+<div class="xb-floor" aria-hidden="true"></div>
+<div class="xb-stage" aria-hidden="true"></div><div class="xb-shade" aria-hidden="true"></div>
+<div class="xb-in"><div class="xb-txt"><span class="xb-kick">Our services</span><h1 id="xb-title"><span class="xb-ln"><span style="transition-delay:0.15s">Every transaction</span></span><span class="xb-ln"><span style="transition-delay:0.27s">leaves a <span class="xb-r">trail.</span></span></span></h1><p class="xb-lead xb-fade">Blockchain tracing for crypto fraud victims, plus investigations, background checks and risk management. A Los Angeles firm, BBB accredited with an A+ rating since 2019.</p><div class="xb-fade"><div class="xb-btns"><a class="xb-cta" href="/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="xb-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div></div></div><div class="xb-marq" aria-hidden="true"><div><span>Crypto tracing</span><i></i><span>Forensic reports</span><i></i><span>Investigations</span><i></i><span>Fraud assessment</span><i></i><span>Background checks</span><i></i><span>Risk management</span><i></i><span>Crypto tracing</span><i></i><span>Forensic reports</span><i></i><span>Investigations</span><i></i><span>Fraud assessment</span><i></i><span>Background checks</span><i></i><span>Risk management</span><i></i></div></div></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+const root = document.querySelector('.xb'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stage = root.querySelector('.xb-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'xb-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .5, .5, .42); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'xb-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+scene.fog = new THREE.Fog(0x0F1216, 16, 52);
+scene.add(new THREE.AmbientLight(0xffffff, .45));
+const key = new THREE.DirectionalLight(0xffffff, 1.6); key.position.set(-6, 10, 12); scene.add(key);
+const rim = new THREE.DirectionalLight(0x7FB2FF, .6); rim.position.set(8, 4, -10); scene.add(rim);
+const scanL = new THREE.PointLight(0xff4b3e, 80, 14, 1.6); scene.add(scanL);
+const grid = new THREE.GridHelper(200, 100, 0x2b3139, 0x171c22); grid.position.y = -3.4; scene.add(grid);
+const G = new THREE.Group(); scene.add(G);
+const N = 11;
+const PT = []; for (let i = 0; i < N; i++) PT.push(new THREE.Vector3(-13 + i * 2.75, Math.sin(i * .7) * .55, 3.5 - i * 1.35));
+const curve = new THREE.CatmullRomCurve3(PT);
+const face = i => { const c = document.createElement('canvas'); c.width = 256; c.height = 256; const g = c.getContext('2d');
+  g.fillStyle = 'rgba(0,0,0,0)'; g.fillRect(0, 0, 256, 256);
+  g.font = '500 22px "Roboto Mono", monospace'; g.fillStyle = i === N - 1 ? '#F2A93B' : '#FF5A4E'; g.fillText('BLOCK', 26, 52);
+  g.font = '800 54px Manrope, sans-serif'; g.fillStyle = '#F2EEE6'; g.fillText(String(184 + i * 7).padStart(3, '0'), 24, 116);
+  g.font = '500 17px "Roboto Mono", monospace'; g.fillStyle = '#8D97A5';
+  const hx = '0123456789abcdef'; let h = '0x'; for (let k = 0; k < 8; k++) h += hx[Math.floor(rnd() * 16)]; g.fillText(h + '…', 26, 160);
+  for (let k = 0; k < 4; k++) { g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(26, 180 + k * 14, 204, 6); g.fillStyle = 'rgba(255,255,255,.28)'; g.fillRect(26, 180 + k * 14, 40 + rnd() * 150, 6); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; };
+const bGeo = new RoundedBoxGeometry(1.9, 1.9, 1.9, 5, .2);
+const eGeo = new THREE.EdgesGeometry(new THREE.BoxGeometry(1.94, 1.94, 1.94));
+const blocks = PT.map((p, i) => {
+  const g = new THREE.Group(); g.position.copy(p);
+  const m = new THREE.Mesh(bGeo, new THREE.MeshPhysicalMaterial({ color:0x1b2028, metalness:.35, roughness:.28, clearcoat:1, clearcoatRoughness:.18, emissive:0x000000 }));
+  const e = new THREE.LineSegments(eGeo, new THREE.LineBasicMaterial({ color:0x55606e, transparent:true, opacity:.7 }));
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(1.62, 1.62), new THREE.MeshBasicMaterial({ map:face(i), transparent:true, toneMapped:false })); f.position.z = .962;
+  g.add(m, e, f); g.rotation.y = -.42; g.scale.setScalar(.0001); G.add(g); return { g, m, e }; });
+const links = []; for (let i = 0; i < N - 1; i++) { const a = PT[i], b = PT[i + 1]; const len = a.distanceTo(b) - 1.9;
+  const l = new THREE.Mesh(new THREE.CylinderGeometry(.05, .05, len, 10), new THREE.MeshBasicMaterial({ color:0x3a424d }));
+  l.position.lerpVectors(a, b, .5); l.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); G.add(l); links.push(l); }
+const ring = new THREE.Mesh(new THREE.TorusGeometry(1.75, .035, 12, 96), new THREE.MeshBasicMaterial({ color:0xff4b3e })); G.add(ring);
+const ring2 = new THREE.Mesh(new THREE.TorusGeometry(1.75, .16, 12, 96), new THREE.MeshBasicMaterial({ color:0xff4b3e, transparent:true, opacity:.12, depthWrite:false })); G.add(ring2);
+const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.55, blending:THREE.AdditiveBlending, depthWrite:false })); sp.scale.setScalar(5); G.add(sp);
+const lab0 = tag('Victim wallet', 'r'); lab0.position.copy(PT[0]).add(new THREE.Vector3(0, 1.6, 0)); G.add(lab0);
+const labN = tag('Exchange identified', 'a'); labN.position.copy(PT[N - 1]).add(new THREE.Vector3(0, 1.6, 0)); G.add(labN);
+const labS = tag('Tracing hop 1', 'r'); G.add(labS);
+const amber = new THREE.Color(0xF2A93B), redC = new THREE.Color(0xff4b3e), gray = new THREE.Color(0x55606e), lgray = new THREE.Color(0x3a424d);
+let base = { y:-2.7, s:1, cz:17, cy:2.6 };
+const layout = w => { base = w < 861 ? { y:-5.6, s:.9, cz:18, cy:1.0 } : { y:-6.4, s:.9, cz:17, cy:4.2 }; G.scale.setScalar(base.s); };
+const tan = new THREE.Vector3(), up = new THREE.Vector3(0, 0, 1);
+const tick = t => {
+  blocks.forEach((b, i) => { const k = ease((t - .3 - i * .09) / .9); b.g.scale.setScalar(Math.max(k, .0001)); b.g.position.y = PT[i].y + Math.sin(t * .8 + i * .6) * .12 + (1 - k) * 2; });
+  const on = t > 1.6;
+  const cyc = on ? ((t - 1.6) * .085) % 1.18 : 0, u = Math.min(cyc, 1);
+  ring.visible = ring2.visible = sp.visible = on && cyc <= 1;
+  curve.getPointAt(u, ring.position); ring2.position.copy(ring.position); sp.position.copy(ring.position); scanL.position.copy(ring.position).multiplyScalar(base.s).add(G.position).add(new THREE.Vector3(0, 1, 2));
+  curve.getTangentAt(u, tan); ring.quaternion.setFromUnitVectors(up, tan); ring2.quaternion.copy(ring.quaternion);
+  const hop = Math.round(u * (N - 1));
+  blocks.forEach((b, i) => { const done = on && i <= hop && cyc <= 1.12; const last = i === N - 1;
+    b.e.material.color.copy(done ? (last ? amber : redC) : gray); b.e.material.opacity = done ? 1 : .6;
+    b.m.material.emissive.copy(done ? (last ? amber : redC) : new THREE.Color(0)).multiplyScalar(done ? (i === hop ? .22 : .06) : 0); });
+  links.forEach((l, i) => l.material.color.copy(on && i < hop && cyc <= 1.12 ? redC : lgray));
+  labS.position.copy(ring.position).add(new THREE.Vector3(0, -1.9, 0)); labS.element.textContent = 'Tracing hop ' + (hop + 1);
+  labS.element.classList.toggle('on', ring.visible && hop < N - 1);
+  lab0.element.classList.toggle('on', t > 1.2); labN.element.classList.toggle('on', on && hop >= N - 1 && cyc <= 1.16);
+  G.position.set(0, base.y, 0);
+  camera.position.set(Math.sin(t * .07) * 1.2 + sx * 2.2, base.cy - sy * 1.1, base.cz); camera.lookAt(0, base.y * .55, -2);
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+<div style="height:1600px;background:linear-gradient(#0F1216,#151a20)"></div>
+</body></html>

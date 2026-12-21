@@ -1,7 +1,7 @@
 # Services page hero: 3 designs. Writes ha/hb/hc .html + -elementor.txt
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 TEL, PHONE = 'tel:+13522195364', '+1 (352) 219-5364'
 H1 = 'Investigation services built on evidence.'
 LEAD = ('From blockchain tracing for crypto fraud victims to investigations, background checks and risk management. '

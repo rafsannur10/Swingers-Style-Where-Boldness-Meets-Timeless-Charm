@@ -1,7 +1,7 @@
 # Final CTA: 3 designs. Writes ga/gb/gc .html + -elementor.txt
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 PHONE, TEL = '+1 (352) 219-5364', 'tel:+13522195364'
 EMAIL = 'support@pcrmg.llc'
 ADDR = 'Los Angeles, CA 90045-6726'

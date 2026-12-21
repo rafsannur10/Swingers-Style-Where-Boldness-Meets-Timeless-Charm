@@ -1,7 +1,7 @@
 # Work process: 3 centered timeline designs. Writes pa/pb/pc .html + -elementor.txt
 import pathlib
 OUT = pathlib.Path(__file__).parent
-CONTACT = '/contact-us/'
+CONTACT = '/contact-crypto-scam-recovery/'
 STEPS = [
     ('Submit your case', 'Tell us what happened through our secure case form. Share the wallet addresses, transaction IDs (hashes), dates, amounts and any screenshots or messages from the scammer. The more detail you give, the more we can trace.',
      '<path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>'),
