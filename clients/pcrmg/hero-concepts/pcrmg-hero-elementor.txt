@@ -4,17 +4,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 .pgx{--bg:#0F1216;--txt:#F2EEE6;--mute:#A9A49A;--line:#2A2F36;--cta:#5BD68A;--cta-2:#7BE3A2;
-  position:relative;min-height:max(100svh,780px);background:var(--bg);color:var(--txt);font-family:"Inter Tight",system-ui,sans-serif;overflow:hidden;isolation:isolate}
+  position:relative;min-height:max(100svh,780px);background:var(--bg);color:var(--txt);font-family:"Inter Tight",system-ui,sans-serif;overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:center}
 .pgx *,.pgx *::before,.pgx *::after{box-sizing:border-box}
 .pgx__stage{position:absolute;inset:0;z-index:-1}
 .pgx__stage canvas{display:block;width:100%;height:100%}
 .pgx__shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(15,18,22,.97) 0%,rgba(15,18,22,.9) 30%,rgba(15,18,22,0) 52%),linear-gradient(0deg,rgba(15,18,22,.9) 0%,rgba(15,18,22,0) 22%)}
-.pgx__bar{display:flex;align-items:center;justify-content:space-between;padding:26px clamp(20px,4.5vw,64px)}
-.pgx__brand{color:var(--txt);text-decoration:none;font-weight:700;font-size:18px;line-height:1.2}
-.pgx__brand span{display:block;font-weight:500;font-size:12.5px;color:var(--mute)}
-.pgx__nav{display:flex;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:500}
-.pgx__nav a{color:var(--txt);text-decoration:none;padding:10px 0}.pgx__nav a:hover{color:var(--cta-2)}
-.pgx__copy{position:relative;padding:clamp(24px,7vh,80px) clamp(20px,4.5vw,64px) 48px;max-width:620px}
+.pgx__copy{position:relative;padding:64px clamp(20px,4.5vw,64px) 96px;max-width:620px}
 .pgx h1{margin:0;font-weight:600;font-size:clamp(40px,4.6vw,68px);line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
 .pgx__lede{margin:22px 0 0;font-size:18.5px;line-height:1.6;color:var(--mute);max-width:32em}
 .pgx__cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
@@ -33,16 +28,12 @@
 .pgx-l b{display:block;font:600 13px "Inter Tight",sans-serif;color:#fff;letter-spacing:.01em}
 .pgx-a{font:500 11.5px "JetBrains Mono",monospace;color:#ECE7DE;background:rgba(24,28,34,.88);border:1px solid #3A3F47;border-radius:999px;padding:3px 9px;white-space:nowrap;pointer-events:none}
 .pgx-a--hot{color:#FFD9D4;border-color:#7A2F2A}
-@media (max-width:960px){.pgx__nav a:not(:last-child){display:none}.pgx__shade{background:rgba(15,18,22,.82)}.pgx__legend{display:none}}
+@media (max-width:960px){.pgx__shade{background:rgba(15,18,22,.82)}.pgx__legend{display:none}}
 </style>
 
 <section class="pgx" aria-labelledby="pgx-title">
   <div class="pgx__stage" aria-hidden="true"></div>
   <div class="pgx__shade"></div>
-  <header class="pgx__bar">
-    <a class="pgx__brand" href="/">Premier Consulting<span>& Risk Management Group</span></a>
-    <nav class="pgx__nav" aria-label="Main"><a href="#services">Services</a><a href="#how">How tracing works</a><a href="#about">About</a><a href="tel:+13235285393">(323) 528-5393</a></nav>
-  </header>
   <div class="pgx__copy">
     <h1 id="pgx-title">We trace stolen crypto through every wallet, mixer and bridge.</h1>
     <p class="pgx__lede">Licensed California investigators map where your funds went and deliver a written report for police, your attorney or the receiving exchange.</p>
