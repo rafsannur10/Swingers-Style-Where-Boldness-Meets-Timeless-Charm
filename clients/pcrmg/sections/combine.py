@@ -23,4 +23,9 @@ bundle('pcrmg-recovery-process-page-all.txt', 'Recovery process page', [('Hero',
        ('FAQ', 'pcrmg-recovery-faq.txt'), ('Final CTA', 'pcrmg-recovery-cta.txt')])
 bundle('pcrmg-faq-page-all.txt', 'FAQ page', [('Hero', 'pcrmg-faq-hero.txt'), ('All questions', 'pcrmg-faq-questions.txt'), ('Myth or fact', 'pcrmg-faq-myths.txt'),
        ('Scam or legit quiz', 'pcrmg-faq-quiz.txt'), ('How to read a transaction', 'pcrmg-faq-transaction.txt'), ('Final CTA', 'pcrmg-faq-cta.txt')])
+bundle('pcrmg-thankyou-page-all.txt', 'Thank you page', [('Hero', 'pcrmg-thankyou-hero.txt'), ('What happens next', 'pcrmg-thankyou-next-steps.txt'),
+       ('While you wait', 'pcrmg-thankyou-while-you-wait.txt'), ('Keep learning', 'pcrmg-thankyou-keep-learning.txt')])
+bundle('pcrmg-blog-page-all.txt', 'Blog page', [('Hero', 'pcrmg-blog-hero.txt'), ('Posts and filters', 'pcrmg-blog-posts.txt'), ('Final CTA', 'pcrmg-blog-cta.txt')])
+bundle('pcrmg-privacy-page-all.txt', 'Privacy policy page', [('Hero', 'pcrmg-privacy-hero.txt'), ('At a glance', 'pcrmg-privacy-summary.txt'), ('Full policy', 'pcrmg-privacy-full.txt')])
+bundle('pcrmg-terms-page-all.txt', 'Terms and conditions page', [('Hero', 'pcrmg-terms-hero.txt'), ('At a glance', 'pcrmg-terms-summary.txt'), ('Full terms', 'pcrmg-terms-full.txt')])
 print('ok')

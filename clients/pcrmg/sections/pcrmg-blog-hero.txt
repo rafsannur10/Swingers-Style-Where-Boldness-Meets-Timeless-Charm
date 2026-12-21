@@ -1,0 +1,190 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.ba{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.ba *,.ba *::before,.ba *::after{box-sizing:border-box}
+.ba h1,.ba p,.ba ul,.ba li{margin:0;padding:0}.ba ul{list-style:none!important}.ba li::marker{content:none}
+.ba a{text-decoration:none!important}
+.ba-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.ba-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.ba.gl .ba-stage{opacity:1}
+.ba-stage canvas{display:block;width:100%!important;height:100%!important}
+.ba-labels{position:absolute!important;inset:0;pointer-events:none}
+.ba-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ba-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.ba-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.ba-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:ba-pulse 2s ease-in-out infinite}
+@keyframes ba-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.ba h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.ba-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.ba-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.ba.in .ba-ln>span{transform:none}
+.ba-ln .ba-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ba-ln .ba-r{color:#FF5A4E}
+.ba-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.ba-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.ba-cta,.ba-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.ba-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.ba-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.ba-cta:hover{background:#B92A22}.ba-cta:hover i{transform:translateX(3px)}
+.ba-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.ba-ghost:hover{border-color:#F2EEE6}
+.ba-cta svg,.ba-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ba a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ba-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.ba.in .ba-fade{opacity:1;transform:none}
+.ba-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.ba-tag.on{opacity:1}
+.ba-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.ba-tag.r{border-color:rgba(255,90,78,.5)}.ba-tag.r::before{background:#FF5A4E}
+.ba-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.ba-tag.a::before{background:#F2A93B}
+.ba button{all:unset;box-sizing:border-box;cursor:pointer}
+.ba button:focus-visible,.ba input:focus-visible,.ba select:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.ba{min-height:min(88svh,880px)}
+.ba-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.92) 32%,rgba(15,18,22,.3) 54%,transparent 66%),linear-gradient(0deg,#0F1216 0,transparent 18%)}
+.ba-txt{max-width:640px}
+.ba-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ba-srch{position:relative;display:flex;align-items:center;gap:8px;margin-top:32px;height:64px;padding:0 7px 0 20px;border-radius:999px;background:rgba(21,25,31,.82);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .25s,box-shadow .25s}
+.ba-srch:focus-within{border-color:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.18)}
+.ba-sl svg{width:22px;height:22px;fill:none;stroke:#8F8A81;stroke-width:2;stroke-linecap:round;display:block}
+.ba .ba-srch input{flex:1;min-width:0;height:100%;border:0!important;background:transparent!important;color:#F2EEE6!important;font:600 16.5px "Manrope",sans-serif;outline:none!important;box-shadow:none!important;padding:0 4px!important;margin:0!important}
+.ba .ba-srch input::placeholder{color:#7E7970}
+.ba .ba-srch button{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 6px 0 20px;border-radius:999px;background:#D2332A;color:#fff;font-weight:700;font-size:15px;transition:background-color .25s}
+.ba .ba-srch button:hover{background:#B92A22}
+.ba-srch button i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18)}
+.ba-srch svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ba-tps{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+.ba-tps>span{margin-right:4px;font:500 12.5px "Roboto Mono",monospace;color:#8F8A81}
+.ba .ba-tp{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(15,18,22,.55);backdrop-filter:blur(6px);font-size:13.5px;font-weight:700;color:#C9C4BA;transition:border-color .3s,background-color .3s,color .3s}
+.ba .ba-tp:hover,.ba .ba-tp.on{color:#fff;border-color:#FF5A4E;background:rgba(210,51,42,.18)}
+@media (max-width:860px){.ba-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 62%,rgba(15,18,22,.2) 70%,transparent 76%)}.ba{padding-bottom:390px!important}
+.ba-srch{height:58px;padding-left:16px}.ba .ba-srch button{width:46px;height:46px;padding:0;justify-content:center;font-size:0;gap:0}.ba-srch button i{background:none}
+.ba-tps>span{width:100%}.ba .ba-tp{height:34px;font-size:12.5px;padding:0 12px}}
+
+@media (max-width:860px){
+.ba{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.ba h1{font-size:46px}
+.ba-lead{font-size:16.5px}
+.ba-btns{flex-direction:column}.ba-cta,.ba-ghost{width:100%;justify-content:space-between}.ba-ghost{justify-content:center}
+.ba-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.ba *{transition:none!important;animation:none!important}.ba-ln>span,.ba-fade{transform:none;opacity:1}}
+</style>
+<section class="ba" id="blog-hero" aria-labelledby="ba-title">
+<div class="ba-floor" aria-hidden="true"></div>
+<div class="ba-stage" aria-hidden="true"></div><div class="ba-shade" aria-hidden="true"></div>
+<div class="ba-in"><div class="ba-txt"><span class="ba-kick">Blog</span><h1 id="ba-title"><span class="ba-ln"><span style="transition-delay:0.15s">Guides for</span></span><span class="ba-ln"><span style="transition-delay:0.27s"><span class="ba-r">crypto fraud</span></span></span><span class="ba-ln"><span style="transition-delay:0.39s"><span class="ba-o">victims.</span></span></span></h1><p class="ba-lead ba-fade">Plain-English guides on how crypto scams work, how tracing works and how to protect yourself, written by our investigators.</p><form class="ba-srch ba-fade" role="search" action="https://pcrmg.llc/crypto-scam-recovery-blog/"><label class="ba-sl" for="ba-sq"><svg class="ba-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="ba-vh">Search the blog</span></label><input id="ba-sq" type="search" name="q" placeholder="Search guides, e.g. &ldquo;USDT&rdquo;" autocomplete="off"><button type="submit">Search <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></form><div class="ba-tps ba-fade"><span>Popular topics</span><button class="ba-tp" type="button" data-q="Scams">Scams</button><button class="ba-tp" type="button" data-q="Tracing">Tracing</button><button class="ba-tp" type="button" data-q="Recovery">Recovery</button><button class="ba-tp" type="button" data-q="Safety">Safety</button><button class="ba-tp" type="button" data-q="Reports">Reports</button><button class="ba-tp" type="button" data-q="Exchanges">Exchanges</button><button class="ba-tp" type="button" data-q="IC3">IC3</button></div></div></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.ba'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const form = root.querySelector('.ba-srch'), inp = root.querySelector('#ba-sq');
+const go = q => { const list = document.getElementById('blog-posts');
+  if (list) { dispatchEvent(new CustomEvent('pcrmg-blog', { detail:{ q } })); list.scrollIntoView({ behavior:reduce ? 'auto' : 'smooth' }); }
+  else location.href = 'https://pcrmg.llc/crypto-scam-recovery-blog/?q=' + encodeURIComponent(q) + '#blog-posts'; };
+form.addEventListener('submit', e => { e.preventDefault(); go(inp.value.trim()); });
+root.querySelectorAll('.ba-tp').forEach(b => b.addEventListener('click', () => { inp.value = b.dataset.q; go(b.dataset.q); }));
+
+const stage = root.querySelector('.ba-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'ba-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .45, .5, .38); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'ba-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+scene.fog = new THREE.Fog(0x0F1216, 18, 52);
+scene.add(new THREE.AmbientLight(0xffffff, .5));
+const key = new THREE.DirectionalLight(0xffffff, 1.05); key.position.set(-6, 8, 12); scene.add(key);
+const rim = new THREE.DirectionalLight(0x7FB2FF, .55); rim.position.set(8, -4, -8); scene.add(rim);
+const G = new THREE.Group(); scene.add(G);
+const NAMES = ["Scams", "Tracing", "Recovery", "Safety", "Reports", "Exchanges", "IC3"], N = NAMES.length;
+const mkTex = draw => { const c = document.createElement('canvas'); c.width = c.height = 256; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  const r = { g:c.getContext('2d'), t, draw:(...a) => { r.g.clearRect(0, 0, 256, 256); draw(r.g, ...a); t.needsUpdate = true; } }; return r; };
+const hGeo = n => { const g = new THREE.CylinderGeometry(n, n, n * .36, 6, 1); g.rotateX(Math.PI / 2); return g; };
+const mat = () => new THREE.MeshPhysicalMaterial({ color:0x1a1f27, metalness:.35, roughness:.5, clearcoat:.35, clearcoatRoughness:.5, emissive:0x000000 });
+const pts = []; for (let i = 0; i < N; i++) { const u = i / (N - 1); pts.push(new THREE.Vector3(-5.4 + u * 10.8, Math.sin(u * Math.PI * 1.6) * 1.5 - .1, Math.cos(u * Math.PI * 1.25) * 1.9)); }
+const curve = new THREE.CatmullRomCurve3(pts);
+const lMat = new THREE.MeshBasicMaterial({ color:0x3a424d, transparent:true, opacity:0 });
+G.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 240, .035, 6, false), lMat));
+const bGeo = hGeo(1.1), bE = new THREE.EdgesGeometry(bGeo);
+const blocks = NAMES.map((name, i) => { const g = new THREE.Group(); const m = new THREE.Mesh(bGeo, mat()); const e = new THREE.LineSegments(bE, new THREE.LineBasicMaterial({ color:0x55606e }));
+  const tx = mkTex((c, on) => { c.textAlign = 'center'; c.textBaseline = 'middle';
+    c.font = '500 21px "Roboto Mono", monospace'; c.fillStyle = on ? '#FF5A4E' : '#7E868F'; c.fillText('#' + String(i + 1).padStart(3, '0'), 128, 76);
+    c.font = '800 38px Manrope, sans-serif'; c.fillStyle = on ? '#F2EEE6' : '#AEB5BF'; c.fillText(name, 128, 122);
+    c.fillStyle = on ? 'rgba(255,90,78,.55)' : 'rgba(174,181,191,.3)'; [[150, 120], [168, 150], [186, 86]].forEach(([y, w]) => c.fillRect(128 - w / 2, y, w, 7)); });
+  tx.draw(false); const f = new THREE.Mesh(new THREE.PlaneGeometry(1.8, 1.8), new THREE.MeshBasicMaterial({ map:tx.t, transparent:true, toneMapped:false })); f.position.z = .21;
+  g.add(m, e, f); g.scale.setScalar(.0001); G.add(g); return { g, m, e, tx, on:false }; });
+document.fonts && document.fonts.ready.then(() => blocks.forEach(b => b.tx.draw(b.on)));
+const pk = Array.from({ length:6 }, () => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:0, blending:THREE.AdditiveBlending, depthWrite:false })); s.scale.setScalar(.55); G.add(s); return s; });
+const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:0, blending:THREE.AdditiveBlending, depthWrite:false })); halo.scale.setScalar(4.2); G.add(halo);
+const dust = new THREE.Points((() => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 40, (rnd() - .5) * 26, -4 - rnd() * 14); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); return g; })(),
+  new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(dust);
+const chips = [...root.querySelectorAll('.ba-tp')]; let hover = -1;
+chips.forEach((c, i) => { c.addEventListener('pointerenter', () => hover = i); c.addEventListener('focus', () => hover = i); c.addEventListener('pointerleave', () => hover = -1); c.addEventListener('blur', () => hover = -1); });
+const red = new THREE.Color(0xff4b3e), gray = new THREE.Color(0x55606e), blk = new THREE.Color(0);
+let base = { cz:17 };
+const layout = (w, h) => {
+  if (w < 861) { const cz = 18, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h; base = { cz, x:0, y:(h / 2 - (h - 200)) * upp, s:Math.min(0.6, 158 * upp / 6.2) }; }
+  else base = { cz:17, x:w < 1200 ? 5 : 5.6, y:0, s:w < 1200 ? .66 : .76 };
+  G.scale.setScalar(base.s); };
+const tick = t => {
+  const act = hover >= 0 ? hover : t < 1.6 ? -1 : Math.floor((t - 1.6) / 2) % N;
+  lMat.opacity = ease((t - .2) / 1) * .9;
+  blocks.forEach((b, i) => { const k = ease((t - .3 - i * .1) / .8), on = i === act;
+    b.g.position.copy(pts[i]); b.g.position.y += Math.sin(t * .9 + i) * .1; b.g.position.z += on ? .7 : 0;
+    b.g.scale.setScalar(Math.max(k, .0001) * (on ? 1.14 : 1)); b.g.lookAt(camera.position.x, camera.position.y, camera.position.z + 30);
+    if (b.on !== on) { b.on = on; b.tx.draw(on); }
+    b.e.material.color.copy(on ? red : gray); b.m.material.emissive.copy(on ? red : blk).multiplyScalar(on ? .14 : 0);
+    if (chips[i]) chips[i].classList.toggle('on', on); });
+  if (act >= 0) { halo.position.copy(blocks[act].g.position); halo.material.opacity = .26 + Math.sin(t * 2) * .05; } else halo.material.opacity = 0;
+  pk.forEach((s, i) => { const u = (t * .07 + i / pk.length) % 1; s.position.copy(curve.getPointAt(u)); s.material.opacity = ease((t - 1.2) / .8) * (.5 + Math.sin(u * Math.PI) * .45); });
+  dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(.1 - sy * .15, -.18 + sx * .35 + Math.sin(t * .15) * .08, 0);
+  camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0);
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->

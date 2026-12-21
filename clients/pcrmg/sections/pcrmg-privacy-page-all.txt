@@ -1,0 +1,356 @@
+<!-- ===== Elementor HTML block: PCRMG Privacy policy page (all sections) - paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- ===== 1. Hero ===== -->
+<style>
+.va{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.va *,.va *::before,.va *::after{box-sizing:border-box}
+.va h1,.va p,.va ul,.va li{margin:0;padding:0}.va ul{list-style:none!important}.va li::marker{content:none}
+.va a{text-decoration:none!important}
+.va-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.va-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.va.gl .va-stage{opacity:1}
+.va-stage canvas{display:block;width:100%!important;height:100%!important}
+.va-labels{position:absolute!important;inset:0;pointer-events:none}
+.va-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.va-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.va-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.va-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:va-pulse 2s ease-in-out infinite}
+@keyframes va-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.va h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.va-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.va-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.va.in .va-ln>span{transform:none}
+.va-ln .va-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.va-ln .va-r{color:#FF5A4E}
+.va-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.va-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.va-cta,.va-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.va-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.va-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.va-cta:hover{background:#B92A22}.va-cta:hover i{transform:translateX(3px)}
+.va-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.va-ghost:hover{border-color:#F2EEE6}
+.va-cta svg,.va-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.va a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.va-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.va.in .va-fade{opacity:1;transform:none}
+.va-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.va-tag.on{opacity:1}
+.va-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.va-tag.r{border-color:rgba(255,90,78,.5)}.va-tag.r::before{background:#FF5A4E}
+.va-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.va-tag.a::before{background:#F2A93B}
+.va-tag.g{border-color:rgba(63,203,126,.55);color:#9BE8BE}.va-tag.g::before{background:#3FCB7E}
+
+.va{min-height:min(82svh,820px)}
+.va-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.92) 34%,rgba(15,18,22,.28) 56%,transparent 68%),linear-gradient(0deg,#0F1216 0,transparent 18%)}
+.va-txt{max-width:640px}
+.va-ic{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.va-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.va-meta span{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;background:rgba(21,25,31,.8);border:1px solid rgba(255,255,255,.12);backdrop-filter:blur(6px);font:500 12.5px "Roboto Mono",monospace;color:#C9C4BA}
+.va-meta .va-ic{width:15px;height:15px;color:#FF5A4E}
+@media (max-width:860px){.va-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 64%,rgba(15,18,22,.2) 72%,transparent 78%)}.va{padding-bottom:400px!important}
+.va-meta span{height:32px;font-size:11.5px;padding:0 12px}}
+
+@media (max-width:860px){
+.va{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.va h1{font-size:46px}
+.va-lead{font-size:16.5px}
+.va-btns{flex-direction:column}.va-cta,.va-ghost{width:100%;justify-content:space-between}.va-ghost{justify-content:center}
+.va-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.va *{transition:none!important;animation:none!important}.va-ln>span,.va-fade{transform:none;opacity:1}}
+</style>
+<section class="va" id="privacy-hero" aria-labelledby="va-title">
+<div class="va-floor" aria-hidden="true"></div>
+<div class="va-stage" aria-hidden="true"></div><div class="va-shade" aria-hidden="true"></div>
+<div class="va-in"><div class="va-txt"><span class="va-kick">Privacy policy</span><h1 id="va-title"><span class="va-ln"><span style="transition-delay:0.15s">Your data.</span></span><span class="va-ln"><span style="transition-delay:0.27s"><span class="va-r">Handled</span></span></span><span class="va-ln"><span style="transition-delay:0.39s"><span class="va-o">with care.</span></span></span></h1><p class="va-lead va-fade">How Premier Consulting &amp; Risk Management Group collects, uses and protects your personal information when you visit pcrmg.llc or work with us.</p><div class="va-meta va-fade"><span><svg class="va-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19.5 8.5a2.8 2.8 0 0 0-4-4L4 16z"/></svg>Last updated December 21, 2026</span><span><svg class="va-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>About 9 min read</span></div><div class="va-btns va-fade"><a class="va-cta" href="#privacy-summary">Read the summary <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="va-ghost" href="mailto:support@pcrmg.llc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>Ask a question</a></div></div></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.va'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stage = root.querySelector('.va-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'va-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .42, .5, .4); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'va-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+scene.fog = new THREE.Fog(0x0F1216, 18, 52);
+scene.add(new THREE.AmbientLight(0xffffff, .5));
+const key = new THREE.DirectionalLight(0xffffff, 1.05); key.position.set(-6, 8, 12); scene.add(key);
+const rim = new THREE.DirectionalLight(0x7FB2FF, .55); rim.position.set(8, -4, -8); scene.add(rim);
+const MODE = 'privacy', ICON = 'M5 12.5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z|M8 10.5V8a4 4 0 0 1 8 0v2.5|M12 14.5v2.5', NAMES = ["Case details", "Contact info", "Wallet addresses", "Documents"];
+const G = new THREE.Group(); scene.add(G);
+const hGeo = (n, d) => { const g = new THREE.CylinderGeometry(n, n, n * (d || .42), 6, 1); g.rotateX(Math.PI / 2); return g; };
+const mat = () => new THREE.MeshPhysicalMaterial({ color:0x1a1f27, metalness:.38, roughness:.46, clearcoat:.4, clearcoatRoughness:.45, emissive:0x000000 });
+const C = new THREE.Group(); G.add(C);
+const cGeo = hGeo(2, .4), cm = new THREE.Mesh(cGeo, mat()); cm.material.emissive.set(0xff4b3e); cm.material.emissiveIntensity = .05;
+const ce = new THREE.LineSegments(new THREE.EdgesGeometry(cGeo), new THREE.LineBasicMaterial({ color:0xff4b3e }));
+const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g2 = cv.getContext('2d');
+g2.translate(128, 128); g2.scale(7.2, 7.2); g2.translate(-12, -12); g2.lineWidth = 1.6; g2.lineCap = g2.lineJoin = 'round'; g2.strokeStyle = '#F2EEE6';
+ICON.split('|').forEach(d => g2.stroke(new Path2D(d)));
+const ct = new THREE.CanvasTexture(cv); ct.colorSpace = THREE.SRGBColorSpace;
+const cf = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.2), new THREE.MeshBasicMaterial({ map:ct, transparent:true, toneMapped:false })); cf.position.z = .42;
+C.add(cm, ce, cf); C.scale.setScalar(.0001);
+const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.1, blending:THREE.AdditiveBlending, depthWrite:false })); halo.scale.setScalar(5); G.add(halo);
+const scan = new THREE.Mesh(new THREE.TorusGeometry(2.9, .025, 6, 160), new THREE.MeshBasicMaterial({ color:0xff5a4e, transparent:true, opacity:0, toneMapped:false })); scan.rotation.x = Math.PI / 2 - .3; G.add(scan);
+const ring = new THREE.Mesh(new THREE.TorusGeometry(4.9, .018, 6, 220), new THREE.MeshBasicMaterial({ color:0x2c333c, transparent:true, opacity:0 })); ring.rotation.x = Math.PI / 2 - .3; G.add(ring);
+const nGeo = hGeo(.3);
+const nodes = NAMES.map((n, i) => { const g = new THREE.Group(); const m = new THREE.Mesh(nGeo, mat()); m.material.emissive.set(i % 2 ? 0xF2A93B : 0xff4b3e); m.material.emissiveIntensity = .5;
+  const tg = tag(n, i % 2 ? 'a' : 'r'); tg.position.set(0, .7, 0); g.add(m, tg); g.scale.setScalar(.0001); G.add(g); return { g, el:tg.element, a:i / NAMES.length * Math.PI * 2 }; });
+let stream = null, plates = [];
+if (MODE === 'privacy') {
+  const NP = 220, pos = new Float32Array(NP * 3), col = new Float32Array(NP * 3), seed0 = [];
+  for (let i = 0; i < NP; i++) seed0.push({ y:(rnd() - .5) * 7, z:(rnd() - .5) * 5, ph:rnd(), sp:.12 + rnd() * .1, ang:rnd() * Math.PI * 2, r:.6 + rnd() * 1.4 });
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  const p = new THREE.Points(g, new THREE.PointsMaterial({ size:.14, map:dot, vertexColors:true, transparent:true, opacity:0, blending:THREE.AdditiveBlending, depthWrite:false })); G.add(p);
+  const R = new THREE.Color(0xff5a4e), W = new THREE.Color(0xC9D2DC), tmp = new THREE.Color();
+  stream = t => { p.material.opacity = ease((t - 1) / 1);
+    seed0.forEach((s, i) => { const u = (t * s.sp + s.ph) % 1; let x, y, z;
+      if (u < .62) { const k = u / .62; x = -13 + k * 13 * .78; y = s.y * (1 - k * .8); z = s.z * (1 - k * .8); }
+      else { const k = (u - .62) / .38, a = s.ang + k * 6; x = Math.cos(a) * s.r * (1 - k * .3); y = Math.sin(a) * s.r * (1 - k * .3); z = .6 + k * .2; }
+      pos.set([x, y, z], i * 3); tmp.copy(R).lerp(W, ease((u - .5) / .14)); col.set([tmp.r, tmp.g, tmp.b], i * 3); });
+    g.attributes.position.needsUpdate = true; g.attributes.color.needsUpdate = true; };
+} else {
+  const mk = () => { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'); x.fillStyle = 'rgba(174,181,191,.35)';
+    [[70, 110], [92, 150], [114, 130], [136, 150], [158, 96], [180, 140]].forEach(([y, w]) => x.fillRect(128 - w / 2, y, w, 7)); x.fillStyle = 'rgba(255,90,78,.7)'; x.fillRect(128 - 50, 44, 100, 9);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  const tex = mk(), pGeo = hGeo(1.7, .08);
+  for (let i = 0; i < 3; i++) { const g = new THREE.Group(); const m = new THREE.Mesh(pGeo, mat()); const e = new THREE.LineSegments(new THREE.EdgesGeometry(pGeo), new THREE.LineBasicMaterial({ color:0x55606e, transparent:true, opacity:.8 }));
+    const f = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 2.2), new THREE.MeshBasicMaterial({ map:tex, transparent:true, toneMapped:false })); f.position.z = .08;
+    g.add(m, e, f); g.scale.setScalar(.0001); G.add(g); plates.push({ g, e }); }
+}
+const dust = new THREE.Points((() => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 40, (rnd() - .5) * 26, -4 - rnd() * 14); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); return g; })(),
+  new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(dust);
+let base = { cz:17 };
+const layout = (w, h) => {
+  if (w < 861) { const cz = 18, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h; base = { cz, x:0, y:(h / 2 - (h - 215)) * upp, s:Math.min(0.62, 128 * upp / 5.2) }; }
+  else base = { cz:17, x:w < 1200 ? 5.2 : 5.8, y:0, s:w < 1200 ? .72 : .82 };
+  G.scale.setScalar(base.s); };
+const red = new THREE.Color(0xff4b3e), gray = new THREE.Color(0x55606e);
+const tick = t => {
+  C.scale.setScalar(Math.max(ease((t - .2) / 1), .0001)); C.rotation.set(Math.sin(t * .5) * .06, Math.sin(t * .4) * .18, 0); C.position.y = Math.sin(t * .8) * .1;
+  halo.material.opacity = .1 + Math.sin(t * 1.6) * .03;
+  const sp = (t * .35) % 1; scan.position.y = -2.6 + sp * 5.2; scan.material.opacity = ease((t - 1.2) / .6) * Math.sin(sp * Math.PI) * .9;
+  ring.material.opacity = ease((t - 1.4) / .8) * .9;
+  nodes.forEach((n, i) => { const a = n.a + t * .18; n.g.position.set(Math.cos(a) * 4.9, -Math.sin(a) * 4.9 * Math.sin(.3), Math.sin(a) * 4.9 * Math.cos(.3));
+    n.g.scale.setScalar(Math.max(ease((t - 1.6 - i * .15) / .6), .0001)); n.g.lookAt(camera.position); n.el.classList.toggle('on', t > 1.9 + i * .15 && n.g.position.z > -2); });
+  if (stream) stream(t);
+  plates.forEach((p, i) => { const k = ease((t - .5 - i * .15) / .9); p.g.scale.setScalar(Math.max(k, .0001));
+    p.g.position.set(-.9 - i * .75 + Math.sin(t * .6 + i) * .06, .7 + i * .55 + Math.sin(t * .7 + i) * .08, -1 - i * 1); p.g.rotation.copy(C.rotation);
+    const hit = Math.abs(scan.position.y - p.g.position.y) < .5 && scan.material.opacity > .2; p.e.material.color.copy(hit ? red : gray); });
+  dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(.12 - sy * .15, sx * .35, 0);
+  camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0);
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+
+<!-- ===== 2. At a glance ===== -->
+<style>
+.vb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.vb *,.vb *::before,.vb *::after{box-sizing:border-box}
+.vb h2,.vb h3,.vb p,.vb ul,.vb li{margin:0;padding:0}.vb ul{list-style:none!important}.vb li::marker{content:none}
+.vb a{text-decoration:none!important}
+.vb-in{position:relative;max-width:1320px;margin:0 auto}
+.vb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.vb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.vb h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.vb h2 .vb-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vb-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.vb h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.vb-svg{display:block;width:100%;height:100%;overflow:visible}
+.vb-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.vb-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.vb-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.vb-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.vb-cta:hover{background:#B92A22}.vb-cta:hover i{transform:translateX(3px)}
+.vb svg path,.vb-cta svg{vector-effect:none}
+.vb-cta svg,.vb-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vb a:focus-visible,.vb button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.vb-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.vb.in .vb-up{opacity:1;transform:none}
+.vb:not(.in) .vb-svg{visibility:hidden}
+.vb-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.vb-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.vb-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.vb{padding:76px 16px!important}.vb h2{font-size:40px}.vb-lead{font-size:16px}.vb h3{font-size:21px}
+.vb-end{flex-direction:column;align-items:stretch;padding:24px 20px}.vb-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.vb *{transition:none!important;animation:none!important}.vb-up{opacity:1;transform:none}}
+
+.vb-top{display:flex;align-items:flex-end;justify-content:space-between;gap:20px 48px;flex-wrap:wrap}.vb-top .vb-lead{max-width:28em}
+.vb-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(36px,4vw,56px)}
+.vb .vb-t{position:relative;display:flex;flex-direction:column;padding:26px 24px 22px;border-radius:24px;background:#14191F;border:1px solid rgba(255,255,255,.08);color:#F2EEE6!important;overflow:hidden;transition:border-color .3s,transform .45s cubic-bezier(.2,.7,.2,1)}
+.vb .vb-t::after{content:"";position:absolute;right:-50px;bottom:-60px;width:150px;height:166px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:radial-gradient(circle,rgba(210,51,42,.3),transparent 70%);opacity:0;transition:opacity .4s}
+.vb .vb-t:hover{border-color:rgba(255,90,78,.45);transform:translateY(-5px)}.vb .vb-t:hover::after{opacity:1}
+.vb-ti{display:grid;place-items:center;width:50px;height:56px;margin-bottom:20px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#1F262E}
+.vb-ic{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vb-ti .vb-ic{width:23px;height:23px;color:#FF5A4E}
+.vb-t b{font-size:20px;font-weight:800;letter-spacing:-.025em}.vb-t p{flex:1;margin-top:8px!important;font-size:15px;line-height:1.55;color:#B4AFA5}
+.vb-sec{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font:500 12px "Roboto Mono",monospace;color:#8F8A81;transition:color .3s}
+.vb-sec svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.vb-t:hover .vb-sec{color:#FF8A80}.vb-t:hover .vb-sec svg{transform:translateX(4px)}
+.vb-ban{display:flex;align-items:center;gap:18px;margin-top:16px;padding:22px 26px;border-radius:24px;background:linear-gradient(110deg,rgba(63,203,126,.16),rgba(255,255,255,.02) 60%);border:1px solid rgba(63,203,126,.3)}
+.vb-bi{flex:none;display:grid;place-items:center;width:50px;height:56px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#3FCB7E;color:#0F1216}.vb-bi .vb-ic{width:24px;height:24px;stroke-width:2.2}
+.vb-ban p{font-size:17px;line-height:1.5;color:#C9C4BA}.vb-ban b{color:#F2EEE6}
+@media (max-width:1000px){.vb-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.vb-tiles{grid-template-columns:1fr;gap:12px}.vb .vb-t{display:grid;grid-template-columns:50px minmax(0,1fr);column-gap:16px;padding:20px 18px}.vb-ti{grid-row:span 3;margin:0}
+.vb-sec{margin-top:10px}.vb-t b{font-size:18px}.vb-ban{align-items:flex-start;padding:18px}.vb-ban p{font-size:15.5px}}
+</style>
+<section class="vb" id="privacy-summary" aria-labelledby="vb-title">
+<div class="vb-in"><div class="vb-top vb-up"><div><span class="vb-kick">At a glance</span><h2 id="vb-title">The short <span class="vb-o">version.</span></h2></div><p class="vb-lead">The key points of our privacy policy. The full text below is what applies, so please read it too.</p></div><div class="vb-tiles"><a class="vb-t vb-up" style="--d:0.08s" href="#privacy-2"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><b>What we collect</b><p>Contact details, case details, wallet addresses and the evidence you send.</p><span class="vb-sec">Section 02 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="vb-t vb-up" style="--d:0.14s" href="#privacy-3"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></svg></span><b>Why we use it</b><p>To review your case, trace funds, prepare reports and talk to you.</p><span class="vb-sec">Section 03 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="vb-t vb-up" style="--d:0.20s" href="#privacy-5"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0M16 4.8a3.2 3.2 0 0 1 0 6.4M18 14.5a6 6 0 0 1 3 5.5"/></svg></span><b>Who sees it</b><p>Our team, providers that help us work, and anyone you ask us to send findings to.</p><span class="vb-sec">Section 05 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="vb-t vb-up" style="--d:0.26s" href="#privacy-6"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><b>How long we keep it</b><p>Only as long as your case and our legal records need it.</p><span class="vb-sec">Section 06 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="vb-t vb-up" style="--d:0.32s" href="#privacy-8"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg></span><b>How we protect it</b><p>Limited access and reasonable security safeguards.</p><span class="vb-sec">Section 08 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><a class="vb-t vb-up" style="--d:0.38s" href="#privacy-9"><span class="vb-ti"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 20h10M5 8h14M5 8l-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/></svg></span><b>Your rights</b><p>Know, delete, correct and more under California law.</p><span class="vb-sec">Section 09 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></div><div class="vb-ban vb-up"><span class="vb-bi"><svg class="vb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span><p><b>We do not sell your personal information.</b> And we will never ask for your seed phrase or private keys.</p></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.vb');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+})();</script>
+
+<!-- ===== 3. Full policy ===== -->
+<style>
+.vc{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.vc *,.vc *::before,.vc *::after{box-sizing:border-box}
+.vc h2,.vc h3,.vc p,.vc ul,.vc li{margin:0;padding:0}.vc ul{list-style:none!important}.vc li::marker{content:none}
+.vc a{text-decoration:none!important}
+.vc-in{position:relative;max-width:1320px;margin:0 auto}
+.vc-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.vc-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.vc h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.vc h2 .vc-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.vc-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.vc h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.vc-svg{display:block;width:100%;height:100%;overflow:visible}
+.vc-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.vc-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.vc-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.vc-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.vc-cta:hover{background:#B92A22}.vc-cta:hover i{transform:translateX(3px)}
+.vc svg path,.vc-cta svg{vector-effect:none}
+.vc-cta svg,.vc-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.vc a:focus-visible,.vc button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.vc-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.vc.in .vc-up{opacity:1;transform:none}
+.vc:not(.in) .vc-svg{visibility:hidden}
+.vc-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.vc-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.vc-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.vc{padding:76px 16px!important}.vc h2{font-size:40px}.vc-lead{font-size:16px}.vc h3{font-size:21px}
+.vc-end{flex-direction:column;align-items:stretch;padding:24px 20px}.vc-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.vc *{transition:none!important;animation:none!important}.vc-up{opacity:1;transform:none}}
+.vc button{all:unset;box-sizing:border-box;cursor:pointer}
+.vc button:focus-visible,.vc input:focus-visible,.vc select:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.vc{overflow:clip;background:#0F1216}
+.vc-ic{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vc-g{display:grid;grid-template-columns:290px minmax(0,780px);justify-content:space-between;gap:56px;align-items:start}
+.vc-nav{position:sticky;top:140px}
+.vc .vc-nb{display:none}
+.vc-np{padding:22px;border-radius:24px;background:#14191F;border:1px solid rgba(255,255,255,.08)}
+.vc-pr{display:flex;justify-content:space-between;font:500 12px "Roboto Mono",monospace;color:#8F8A81}.vc-pr b{color:#F2EEE6;font-weight:500}
+.vc-bar{height:4px;margin:10px 0 16px;border-radius:4px;background:rgba(255,255,255,.08);overflow:hidden}.vc-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#FF5A4E,#F2A93B);border-radius:4px}
+.vc .vc-toc{list-style:none;margin:0;padding:0;display:grid;gap:2px;max-height:calc(100vh - 360px);overflow:auto;scrollbar-width:thin;scrollbar-color:#2a3038 transparent}
+.vc .vc-toc a{display:flex;gap:12px;padding:8px 10px;border-radius:10px;font-size:14px;font-weight:600;line-height:1.35;color:#9A958B;transition:background-color .25s,color .25s}
+.vc-toc em{flex:none;font:500 11.5px "Roboto Mono",monospace;font-style:normal;color:#5E646C;padding-top:2px}
+.vc .vc-toc a:hover{color:#F2EEE6;background:rgba(255,255,255,.04)}
+.vc .vc-toc a.on{color:#fff;background:rgba(210,51,42,.14);box-shadow:inset 3px 0 0 #FF5A4E}.vc-toc a.on em{color:#FF8A80}
+.vc .vc-ask{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.08);font-size:13.5px;font-weight:700;color:#D9D4CB!important;overflow-wrap:anywhere}
+.vc-ask .vc-ic{flex:none;width:16px;height:16px;color:#FF5A4E}.vc .vc-ask:hover{color:#FF8A80!important}
+.vc-dh{padding-bottom:28px}.vc-dh h2{font-size:clamp(36px,3.6vw,52px)}
+.vc-upd{margin-top:14px!important;font:500 12.5px "Roboto Mono",monospace;color:#8F8A81}
+.vc-s{padding:34px 0;border-top:1px solid rgba(255,255,255,.08);scroll-margin-top:140px}
+.vc-s h3{display:flex;align-items:center;gap:14px;margin-bottom:16px!important;font-size:25px}
+.vc-s h3 em{flex:none;display:grid;place-items:center;width:40px;height:44px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#1C2229;font:500 13px "Roboto Mono",monospace;font-style:normal;color:#FF5A4E}
+.vc-s p{font-size:17px;line-height:1.75;color:#C9C4BA;max-width:44em}.vc-s p+p{margin-top:14px!important}
+.vc-s p a,.vc-s li a{color:#FF8A80!important;text-decoration:underline!important;text-underline-offset:3px}
+.vc-s b{color:#F2EEE6}
+.vc .vc-ul{display:grid;gap:10px;margin:14px 0 16px}
+.vc .vc-ul li{position:relative;padding-left:26px;font-size:16.5px;line-height:1.7;color:#C9C4BA}
+.vc .vc-ul li::before{content:"";position:absolute;left:4px;top:.72em;width:9px;height:10px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.vc-call{display:flex;gap:14px;align-items:flex-start;margin-top:18px;padding:16px 18px;border-radius:16px;background:rgba(242,169,59,.08);border:1px solid rgba(242,169,59,.3)}
+.vc-call>.vc-ic{flex:none;width:22px;height:22px;color:#F2A93B;margin-top:2px}
+.vc-call p{font-size:15.5px;line-height:1.6}
+.vc-call.g{background:rgba(63,203,126,.08);border-color:rgba(63,203,126,.3)}.vc-call.g>.vc-ic{color:#3FCB7E;stroke-width:2.4}
+.vc-call.r{background:rgba(210,51,42,.1);border-color:rgba(255,90,78,.35)}.vc-call.r>.vc-ic{color:#FF5A4E}
+.vc-card{display:grid;gap:4px;margin-top:16px;padding:22px 24px;border-radius:20px;background:linear-gradient(150deg,#D2332A,#A3211B);color:#fff}
+.vc-card>b{font-size:18px;color:#fff!important;margin-bottom:8px}
+.vc .vc-card a,.vc-card span{display:flex;align-items:center;gap:10px;padding:5px 0;font-weight:700;font-size:16px;color:#fff!important;text-decoration:none!important;overflow-wrap:anywhere}
+.vc-card .vc-ic{flex:none;width:18px;height:18px}.vc .vc-card a:hover{text-decoration:underline!important}
+@media (max-width:1000px){.vc-g{grid-template-columns:1fr;gap:12px}
+.vc-nav{top:64px;z-index:5;margin:0 -16px;padding:10px 16px;background:rgba(15,18,22,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.vc .vc-nb{display:flex;align-items:center;gap:12px;width:100%;height:52px;padding:0 14px;border-radius:14px;background:#14191F;border:1px solid rgba(255,255,255,.1)}
+.vc-nb>.vc-ic{flex:none;width:18px;height:18px;color:#FF5A4E}
+.vc-nb span{flex:1;min-width:0;text-align:left}.vc-nb small{display:block;font:500 10.5px "Roboto Mono",monospace;color:#8F8A81}
+.vc-nb b{display:block;font-size:14.5px;font-weight:700;color:#F2EEE6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vc-nb i{flex:none;width:10px;height:10px;border-right:2px solid #D9D4CB;border-bottom:2px solid #D9D4CB;transform:rotate(45deg) translateY(-3px);transition:transform .3s}
+.vc.open .vc-nb i{transform:rotate(-135deg)}
+.vc-np{display:none;margin-top:8px;padding:16px;max-height:60vh;overflow:auto}.vc.open .vc-np{display:block}
+.vc .vc-toc{max-height:none}.vc-dh{padding-top:20px}}
+@media (max-width:860px){.vc-s{padding:28px 0;scroll-margin-top:150px}.vc-s h3{font-size:21px;gap:12px}.vc-s h3 em{width:34px;height:38px;font-size:12px}
+.vc-s p{font-size:16px}.vc .vc-ul li{font-size:15.5px}.vc-card{padding:18px}}
+</style>
+<section class="vc" id="privacy-full" aria-labelledby="vc-title">
+<div class="vc-in"><div class="vc-g"><aside class="vc-nav" aria-label="On this page"><button class="vc-nb" type="button" aria-expanded="false"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span><small>On this page</small><b class="vc-cur">Who we are</b></span><i aria-hidden="true"></i></button><div class="vc-np"><div class="vc-pr"><span>Reading progress</span><b class="vc-pct">0%</b></div><div class="vc-bar"><i></i></div><ol class="vc-toc"><li><a href="#privacy-1" data-i="0"><em>01</em><span>Who we are</span></a></li><li><a href="#privacy-2" data-i="1"><em>02</em><span>Information we collect</span></a></li><li><a href="#privacy-3" data-i="2"><em>03</em><span>How we use your information</span></a></li><li><a href="#privacy-4" data-i="3"><em>04</em><span>Blockchain data</span></a></li><li><a href="#privacy-5" data-i="4"><em>05</em><span>How we share information</span></a></li><li><a href="#privacy-6" data-i="5"><em>06</em><span>How long we keep it</span></a></li><li><a href="#privacy-7" data-i="6"><em>07</em><span>Cookies and analytics</span></a></li><li><a href="#privacy-8" data-i="7"><em>08</em><span>How we protect it</span></a></li><li><a href="#privacy-9" data-i="8"><em>09</em><span>Your California privacy rights</span></a></li><li><a href="#privacy-10" data-i="9"><em>10</em><span>Other US states</span></a></li><li><a href="#privacy-11" data-i="10"><em>11</em><span>Children</span></a></li><li><a href="#privacy-12" data-i="11"><em>12</em><span>Links to other websites</span></a></li><li><a href="#privacy-13" data-i="12"><em>13</em><span>Changes to this policy</span></a></li><li><a href="#privacy-14" data-i="13"><em>14</em><span>Contact us</span></a></li></ol><a class="vc-ask" href="mailto:support@pcrmg.llc"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>Questions? support@pcrmg.llc</a></div></aside><article class="vc-doc"><header class="vc-dh vc-up"><span class="vc-kick">Full privacy policy</span><h2 id="vc-title">Privacy policy</h2><p class="vc-upd">Last updated December 21, 2026 &middot; Premier Consulting &amp; Risk Management Group, LLC</p></header><section class="vc-s" id="privacy-1" aria-labelledby="privacy-h1"><h3 id="privacy-h1"><em>01</em>Who we are</h3><p>This privacy policy explains how Premier Consulting &amp; Risk Management Group, LLC (&ldquo;PCRMG&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;) collects, uses, shares and protects personal information. It applies to our website, pcrmg.llc, and to the services we provide, including crypto tracing, forensic reports and investigations.</p><p>We are based in Los Angeles, CA 90045-6726. You can reach us at <a href="mailto:support@pcrmg.llc">support@pcrmg.llc</a> or <a href="tel:+19342013499">+1 (934) 201-3499</a>.</p></section><section class="vc-s" id="privacy-2" aria-labelledby="privacy-h2"><h3 id="privacy-h2"><em>02</em>Information we collect</h3><p>We collect three kinds of information:</p><ul class="vc-ul"><li><b>Information you give us.</b> Your name, email address and phone number; what happened; wallet addresses, transaction IDs, amounts and dates; screenshots, chats, emails and documents; and anything else you send while we work on your case.</li><li><b>Information collected automatically.</b> When you visit our website, your browser sends technical information such as your IP address, browser and device type, the pages you view and the time of your visit. Some of this comes from cookies (see section 7).</li><li><b>Information from other sources.</b> Public blockchain records, public business and court records, and information from exchanges, law enforcement or other parties when it relates to your case and the law allows it.</li></ul><div class="vc-call r"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4.5M12 17.2v.01"/></svg><p><b>Never send us your seed phrase, private keys or passwords.</b> We do not need them to trace funds, and we will never ask for them.</p></div></section><section class="vc-s" id="privacy-3" aria-labelledby="privacy-h3"><h3 id="privacy-h3"><em>03</em>How we use your information</h3><p>We use personal information to:</p><ul class="vc-ul"><li>Review your case and tell you what can be traced.</li><li>Provide the services you engage us for, including tracing, investigations and reports.</li><li>Talk to you about your case by phone, email or another method you choose.</li><li>Prepare reports you can share with law enforcement, exchanges or your attorney.</li><li>Send quotes and invoices, and keep accurate business records.</li><li>Protect our clients, our business and our website against fraud and misuse.</li><li>Meet our legal obligations and respond to lawful requests.</li><li>Understand how our website is used, so we can improve it.</li></ul><div class="vc-call g"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p>We do not use your case information for marketing, and <b>we do not sell your personal information.</b></p></div></section><section class="vc-s" id="privacy-4" aria-labelledby="privacy-h4"><h3 id="privacy-h4"><em>04</em>Blockchain data</h3><p>Most blockchains are public. Transactions, wallet addresses and amounts are visible to anyone and cannot be changed or deleted, by us or anyone else. When we trace funds, we analyze this public data together with the details you give us.</p><p>We can delete our own copies of your information as described in this policy, but we cannot remove records from a public blockchain.</p></section><section class="vc-s" id="privacy-5" aria-labelledby="privacy-h5"><h3 id="privacy-h5"><em>05</em>How we share information</h3><p>We share personal information only when we need to for the work you ask us to do, or when the law requires it:</p><ul class="vc-ul"><li><b>At your direction or with your consent.</b> For example, when you ask us to send our findings to the police, the FBI&rsquo;s IC3, an exchange or your attorney.</li><li><b>With service providers.</b> Companies that help us run our business, such as website hosting, email, secure file storage and payment processing. They may use the information only to provide services to us.</li><li><b>For legal reasons.</b> When a law, subpoena or court order requires it, or to protect the rights, safety and property of our clients, our team or others.</li><li><b>In a business transfer.</b> If our business is merged or sold, information may pass to the new owner under the same protections.</li></ul></section><section class="vc-s" id="privacy-6" aria-labelledby="privacy-h6"><h3 id="privacy-h6"><em>06</em>How long we keep it</h3><p>We keep personal information only as long as we need it: to work on your case, to keep accurate business records and to meet legal, tax and accounting requirements. When we no longer need it, we delete it or remove the details that identify you.</p></section><section class="vc-s" id="privacy-7" aria-labelledby="privacy-h7"><h3 id="privacy-h7"><em>07</em>Cookies and analytics</h3><p>Our website uses cookies and similar technologies. Some are needed for the website to work, such as security and form settings. Others help us understand how visitors use the site so we can improve it.</p><p>You can block or delete cookies in your browser settings. If you do, some parts of the website may not work as expected.</p><div class="vc-call g"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><p>Tools on our pages, such as the evidence checklist, save your choices only in your own browser. That information is not sent to us.</p></div></section><section class="vc-s" id="privacy-8" aria-labelledby="privacy-h8"><h3 id="privacy-h8"><em>08</em>How we protect it</h3><p>We use reasonable administrative, technical and physical safeguards to protect personal information, including limiting access to the people who need it to work on your case.</p><p>No website, email or storage system is completely secure, so we cannot guarantee absolute security. If you think your information has been put at risk, contact us right away at <a href="mailto:support@pcrmg.llc">support@pcrmg.llc</a>.</p></section><section class="vc-s" id="privacy-9" aria-labelledby="privacy-h9"><h3 id="privacy-h9"><em>09</em>Your California privacy rights</h3><p>If you live in California, the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act, gives you the right to:</p><ul class="vc-ul"><li><b>Know</b> what personal information we collect, use and disclose, and get a copy of it.</li><li><b>Delete</b> personal information we collected from you, with some legal exceptions.</li><li><b>Correct</b> personal information that is inaccurate.</li><li><b>Opt out</b> of the sale or sharing of personal information. We do not sell personal information.</li><li><b>Limit</b> the use of sensitive personal information, where the law gives you that right.</li><li><b>Not be treated differently</b> for using any of these rights.</li></ul><p>To make a request, email <a href="mailto:support@pcrmg.llc">support@pcrmg.llc</a> or call <a href="tel:+19342013499">+1 (934) 201-3499</a>. We will verify your identity before we act on a request, and we will respond within the time the law requires. You can also ask an authorized agent to make a request for you.</p></section><section class="vc-s" id="privacy-10" aria-labelledby="privacy-h10"><h3 id="privacy-h10"><em>10</em>Other US states</h3><p>Residents of some other states have similar rights under their state laws. Contact us and we will respond to your request as your state&rsquo;s law requires.</p></section><section class="vc-s" id="privacy-11" aria-labelledby="privacy-h11"><h3 id="privacy-h11"><em>11</em>Children</h3><p>Our website and services are not directed to children under 16, and we do not knowingly collect their personal information. If you believe a child has sent us personal information, contact us and we will delete it.</p></section><section class="vc-s" id="privacy-12" aria-labelledby="privacy-h12"><h3 id="privacy-h12"><em>12</em>Links to other websites</h3><p>Our website links to other sites, such as the BBB, IC3 and Google Maps. We are not responsible for their privacy practices. Please read their policies before you share information with them.</p></section><section class="vc-s" id="privacy-13" aria-labelledby="privacy-h13"><h3 id="privacy-h13"><em>13</em>Changes to this policy</h3><p>We may update this policy from time to time. When we do, we will change the &ldquo;Last updated&rdquo; date at the top of this page. If the changes are significant, we will take reasonable steps to let you know.</p></section><section class="vc-s" id="privacy-14" aria-labelledby="privacy-h14"><h3 id="privacy-h14"><em>14</em>Contact us</h3><p>If you have a question about this page or want to use your rights, contact us:</p><div class="vc-card"><b>Premier Consulting &amp; Risk Management Group, LLC</b><a href="mailto:support@pcrmg.llc"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>support@pcrmg.llc</a><a href="tel:+19342013499"><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+1 (934) 201-3499</a><span><svg class="vc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Los Angeles, CA 90045-6726</span></div></section></article></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.vc');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const secs = [...root.querySelectorAll('.vc-s')], links = [...root.querySelectorAll('.vc-toc a')], cur = root.querySelector('.vc-cur'), bar = root.querySelector('.vc-bar i'), pct = root.querySelector('.vc-pct');
+const nb = root.querySelector('.vc-nb'), docEl = root.querySelector('.vc-doc');
+let act = -1;
+const setAct = i => { if (i === act) return; act = i; links.forEach((a, k) => a.classList.toggle('on', k === i)); cur.textContent = secs[i].querySelector('h3').textContent.replace(/^\d+/, '');
+  const l = links[i]; const box = l.closest('.vc-toc'); if (innerWidth > 1000 && box.scrollHeight > box.clientHeight) box.scrollTop = l.offsetTop - box.clientHeight / 2; };
+const onScroll = () => { const y = innerHeight * .3; let i = 0; secs.forEach((s, k) => { if (s.getBoundingClientRect().top < y) i = k; }); setAct(i);
+  const r = docEl.getBoundingClientRect(), p = Math.min(Math.max((innerHeight * .5 - r.top) / r.height, 0), 1); bar.style.width = (p * 100).toFixed(1) + '%'; pct.textContent = Math.round(p * 100) + '%'; };
+addEventListener('scroll', onScroll, { passive:true }); addEventListener('resize', onScroll); onScroll();
+const open = o => { root.classList.toggle('open', o); nb.setAttribute('aria-expanded', o); };
+nb.addEventListener('click', () => open(!root.classList.contains('open')));
+links.forEach(a => a.addEventListener('click', () => open(false)));
+})();</script>
+
+<!-- ===== Elementor HTML block: paste to here ===== -->
