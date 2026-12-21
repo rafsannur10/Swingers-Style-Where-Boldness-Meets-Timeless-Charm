@@ -23,7 +23,8 @@
 @media (max-width:760px){.cc-lb{padding:76px 14px 92px}.cc-prev,.cc-next{top:auto;bottom:18px;margin:0}.cc-prev{left:16px}.cc-next{right:16px}.cc-lb-cap{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.cc *{transition:none!important;animation:none!important}.cc [data-rv]{opacity:1;transform:none}}
 
-.cc{--bg:#F4F6F9;--ink:#0E1B2C;--mute:#55627A;--line:#D5DCE6;--r:#D2332A;background:var(--bg);color:var(--ink)}
+.cc{--bg:#0F1216;--ink:#0E1B2C;--mute:#55627A;--line:#D5DCE6;--r:#D2332A;background:var(--bg);color:var(--ink)}
+.cc-red{color:#0F1216!important}
 .cc-band{position:absolute;left:0;right:0;top:0;height:46%;z-index:-1;background:var(--r);overflow:hidden}
 .cc-band::before{display:none;content:"CERTIFIED";position:absolute;right:-1%;bottom:-.18em;font:800 clamp(90px,9vw,150px)/1 "Manrope",sans-serif;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.3);white-space:nowrap}
 .cc-band::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.12) 50%,transparent 70%);animation:cc-sweep 7s ease-in-out infinite}

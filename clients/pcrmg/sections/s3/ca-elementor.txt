@@ -23,7 +23,7 @@
 @media (max-width:760px){.ca-lb{padding:76px 14px 92px}.ca-prev,.ca-next{top:auto;bottom:18px;margin:0}.ca-prev{left:16px}.ca-next{right:16px}.ca-lb-cap{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.ca *{transition:none!important;animation:none!important}.ca [data-rv]{opacity:1;transform:none}}
 
-.ca{--ink:#0E1B2C;--r:#D2332A;--mute:#9DAAC0;--line:#24354E;color:#fff;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
+.ca{--ink:#0F1216;--r:#D2332A;--mute:#A9A49A;--line:#2A3038;color:#F2EEE6;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
 .P::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .ca h2{font-size:clamp(40px,4.6vw,72px)}.ca-red{color:var(--r)}.ca h2 span{display:block}
 .ca-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'h s' 't s';column-gap:clamp(28px,5vw,80px);row-gap:8px;align-items:center}
@@ -31,14 +31,14 @@
 .ca-lede{margin:18px 0 32px;max-width:26em;font-size:17px;line-height:1.6;color:var(--mute)}
 .ca-tabs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .ca-tab{position:relative;display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;width:100%;padding:18px 4px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;text-align:left;transition:padding .3s ease-out}
-.ca-tab .ic{width:44px;height:44px;padding:10px;border-radius:12px;background:#132339;color:var(--mute);transition:background-color .3s,color .3s}
-.ca-tab b{display:block;font-size:17px;font-weight:700;color:#C9D3E2;transition:color .3s}
+.ca-tab .ic{width:44px;height:44px;padding:10px;border-radius:12px;background:#1C2128;color:var(--mute);transition:background-color .3s,color .3s}
+.ca-tab b{display:block;font-size:17px;font-weight:700;color:#CFC9BD;transition:color .3s}
 .ca-tab small{display:block;margin-top:2px;font-size:13.5px;color:#7C8AA3}
 .ca-tab em{font:500 12.5px "Roboto Mono",monospace;font-style:normal;color:#5E6E88}
 .ca-tab::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--r);transform:scaleX(var(--p,0));transform-origin:left}
 .ca-tab[aria-selected="true"] .ic{background:var(--r);color:#fff}.ca-tab[aria-selected="true"] b{color:#fff}.ca-tab[aria-selected="true"]{padding-left:12px}
 .ca-tab:hover b{color:#fff}.ca-tab:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
-.ca-stage{position:relative;aspect-ratio:4/3.1;border-radius:18px;background:linear-gradient(160deg,#17283F,#0F1D30);border:1px solid var(--line);display:block;width:100%;padding:0;cursor:zoom-in;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.ca-stage{position:relative;aspect-ratio:4/3.1;border-radius:18px;background:linear-gradient(160deg,#1C2128,#14181D);border:1px solid var(--line);display:block;width:100%;padding:0;cursor:zoom-in;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
 .ca-stage:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .ca-stage img{position:absolute;left:7%;top:7%;width:86%!important;height:72%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));opacity:0;transform:translateY(14px) scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
 .ca-stage img.on{opacity:1;transform:none}
@@ -53,7 +53,7 @@
 .ca-tabs{order:3;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border:0;margin:0 -20px;padding:2px 20px 6px;scrollbar-width:none}
 .ca-tabs::-webkit-scrollbar{display:none}
 .ca-tabs li{flex:none;scroll-snap-align:start}
-.ca-tab{grid-template-columns:32px auto;gap:10px;padding:10px 14px 10px 10px!important;border:1px solid var(--line);border-radius:999px;background:#132339}
+.ca-tab{grid-template-columns:32px auto;gap:10px;padding:10px 14px 10px 10px!important;border:1px solid var(--line);border-radius:999px;background:#1C2128}
 .ca-tab .ic{width:32px;height:32px;padding:7px;border-radius:50%}
 .ca-tab b{font-size:14px;white-space:nowrap}.ca-tab b .w{display:none}.ca-tab small,.ca-tab em{display:none}.ca-tab::after{display:none}
 .ca-tab[aria-selected="true"]{background:#fff;border-color:#fff}.ca-tab[aria-selected="true"] b{color:var(--ink)}

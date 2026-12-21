@@ -94,7 +94,7 @@ HEAD = '<h2 id="P-title" data-rv="0"><span>Licensed.</span> <span class="P-red">
 
 # ===================================================== 1. Dossier: dark, tabbed viewer, auto-cycling
 C1_CSS = """
-.P{--ink:#0E1B2C;--r:#D2332A;--mute:#9DAAC0;--line:#24354E;color:#fff;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
+.P{--ink:#0F1216;--r:#D2332A;--mute:#A9A49A;--line:#2A3038;color:#F2EEE6;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
 .P::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .P h2{font-size:clamp(40px,4.6vw,72px)}.P-red{color:var(--r)}.P h2 span{display:block}
 .P-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'h s' 't s';column-gap:clamp(28px,5vw,80px);row-gap:8px;align-items:center}
@@ -102,14 +102,14 @@ C1_CSS = """
 .P-lede{margin:18px 0 32px;max-width:26em;font-size:17px;line-height:1.6;color:var(--mute)}
 .P-tabs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .P-tab{position:relative;display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;width:100%;padding:18px 4px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;text-align:left;transition:padding .3s ease-out}
-.P-tab .ic{width:44px;height:44px;padding:10px;border-radius:12px;background:#132339;color:var(--mute);transition:background-color .3s,color .3s}
-.P-tab b{display:block;font-size:17px;font-weight:700;color:#C9D3E2;transition:color .3s}
+.P-tab .ic{width:44px;height:44px;padding:10px;border-radius:12px;background:#1C2128;color:var(--mute);transition:background-color .3s,color .3s}
+.P-tab b{display:block;font-size:17px;font-weight:700;color:#CFC9BD;transition:color .3s}
 .P-tab small{display:block;margin-top:2px;font-size:13.5px;color:#7C8AA3}
 .P-tab em{font:500 12.5px "Roboto Mono",monospace;font-style:normal;color:#5E6E88}
 .P-tab::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--r);transform:scaleX(var(--p,0));transform-origin:left}
 .P-tab[aria-selected="true"] .ic{background:var(--r);color:#fff}.P-tab[aria-selected="true"] b{color:#fff}.P-tab[aria-selected="true"]{padding-left:12px}
 .P-tab:hover b{color:#fff}.P-tab:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
-.P-stage{position:relative;aspect-ratio:4/3.1;border-radius:18px;background:linear-gradient(160deg,#17283F,#0F1D30);border:1px solid var(--line);display:block;width:100%;padding:0;cursor:zoom-in;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.P-stage{position:relative;aspect-ratio:4/3.1;border-radius:18px;background:linear-gradient(160deg,#1C2128,#14181D);border:1px solid var(--line);display:block;width:100%;padding:0;cursor:zoom-in;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
 .P-stage:focus-visible{outline:3px solid #fff;outline-offset:4px}
 .P-stage img{position:absolute;left:7%;top:7%;width:86%!important;height:72%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));opacity:0;transform:translateY(14px) scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
 .P-stage img.on{opacity:1;transform:none}
@@ -124,7 +124,7 @@ C1_CSS = """
 .P-tabs{order:3;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border:0;margin:0 -20px;padding:2px 20px 6px;scrollbar-width:none}
 .P-tabs::-webkit-scrollbar{display:none}
 .P-tabs li{flex:none;scroll-snap-align:start}
-.P-tab{grid-template-columns:32px auto;gap:10px;padding:10px 14px 10px 10px!important;border:1px solid var(--line);border-radius:999px;background:#132339}
+.P-tab{grid-template-columns:32px auto;gap:10px;padding:10px 14px 10px 10px!important;border:1px solid var(--line);border-radius:999px;background:#1C2128}
 .P-tab .ic{width:32px;height:32px;padding:7px;border-radius:50%}
 .P-tab b{font-size:14px;white-space:nowrap}.P-tab b .w{display:none}.P-tab small,.P-tab em{display:none}.P-tab::after{display:none}
 .P-tab[aria-selected="true"]{background:#fff;border-color:#fff}.P-tab[aria-selected="true"] b{color:var(--ink)}
@@ -162,7 +162,8 @@ page('ca', 'Certificates 1: Dossier', C1_CSS, C1, C1_JS)
 
 # ===================================================== 2. Gallery rail: light, big cards, swipe on mobile
 C2_CSS = """
-.P{--bg:#EDF0F4;--ink:#0E1B2C;--mute:#55627A;--line:#CDD5E0;--r:#D2332A;background:var(--bg);color:var(--ink)}
+.P{--bg:#0F1216;--ink:#0E1B2C;--mute:#55627A;--line:#CDD5E0;--r:#D2332A;background:radial-gradient(700px 480px at 12% 0%,rgba(210,51,42,.14),transparent 60%),var(--bg);color:var(--ink)}
+.P h2{color:#F2EEE6}.P .P-head p{color:#A9A49A}
 .P-in{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,5vw,80px);align-items:center}
 .P-head{display:flex;flex-direction:column;gap:20px}
 .P h2{font-size:clamp(40px,4.6vw,72px)}.P h2 span{display:block}.P-red{color:var(--r)}
@@ -214,7 +215,8 @@ page('cb', 'Certificates 2: Gallery', C2_CSS, C2)
 
 # ===================================================== 3. Wall: red band, plaque tiles, compact list on mobile
 C3_CSS = """
-.P{--bg:#F4F6F9;--ink:#0E1B2C;--mute:#55627A;--line:#D5DCE6;--r:#D2332A;background:var(--bg);color:var(--ink)}
+.P{--bg:#0F1216;--ink:#0E1B2C;--mute:#55627A;--line:#D5DCE6;--r:#D2332A;background:var(--bg);color:var(--ink)}
+.P-red{color:#0F1216!important}
 .P-band{position:absolute;left:0;right:0;top:0;height:46%;z-index:-1;background:var(--r);overflow:hidden}
 .P-band::before{display:none;content:"CERTIFIED";position:absolute;right:-1%;bottom:-.18em;font:800 clamp(90px,9vw,150px)/1 "Manrope",sans-serif;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.3);white-space:nowrap}
 .P-band::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.12) 50%,transparent 70%);animation:P-sweep 7s ease-in-out infinite}
