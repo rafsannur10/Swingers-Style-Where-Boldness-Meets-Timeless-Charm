@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 2 D3</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.sd3 *,.sd3 *::before,.sd3 *::after{box-sizing:border-box}
+.sd3{position:relative;overflow:hidden;isolation:isolate;padding:clamp(72px,9vw,128px) clamp(20px,4vw,56px)}
+.sd3-in{position:relative;max-width:1360px;margin:0 auto}
+.sd3-grid{display:grid!important;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
+.sd3-vid{position:relative;width:100%!important;max-width:none!important;aspect-ratio:16/9;margin:0!important}
+.sd3-vid video{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;background:#000}
+.sd3-play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;border:0;padding:0;background:transparent;cursor:pointer;transition:opacity .3s ease-out}
+.sd3-play:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+.sd3-vid.is-playing .sd3-play,.sd3-vid.is-playing .sd3-over{opacity:0;pointer-events:none}
+.sd3-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sd3-f{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;min-width:0}
+.sd3-f label{font-size:13.5px;font-weight:500}
+.sd3-f input,.sd3-f textarea{width:100%;min-height:46px;padding:10px 13px;font:15px/1.4 inherit;font-family:inherit;border-radius:8px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.sd3-f textarea{min-height:88px;height:88px;resize:vertical}
+.sd3-money{position:relative}.sd3-money input{padding-left:28px}
+.sd3-money::before{content:"$";position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.6}
+.sd3-err{margin:0;font-size:12.5px}.sd3-err:empty{display:none}
+.sd3-formhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sd3-formhead h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.sd3-free{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.sd3-send{position:relative;overflow:hidden;width:100%;min-height:50px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:8px;font:600 16px inherit;font-family:inherit;cursor:pointer;transition:background-color .2s ease-out,transform .15s ease-out}
+.sd3-send svg{width:17px;height:17px;fill:currentColor;transition:transform .25s ease-out}
+.sd3-send:hover svg{transform:translate(3px,-3px)}.sd3-send:active{transform:scale(.99)}
+.sd3-send:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sd3-status{margin:10px 0 0;font-size:14px;font-weight:500}.sd3-status:empty{display:none}
+.sd3-safe{margin:14px 2px 0;font-size:13px;line-height:1.5;display:flex;gap:8px;align-items:flex-start}
+.sd3-safe svg{flex:none;width:16px;height:16px;margin-top:1px}
+.sd3 [data-rv]{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.sd3.in-view [data-rv]{opacity:1;transform:none}
+@media (max-width:980px){.sd3-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.sd3-row{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){.sd3 *{animation:none!important;transition:none!important}.sd3 [data-rv]{opacity:1;transform:none}}
+
+.sd3{--bg:#EDF0F4;--ink:#0E1B2C;--mute:#55627A;--line:#CDD5E0;--r:#D2332A;--r2:#B92A22;--card:#fff;
+  background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;padding-left:max(20px,10%);padding-right:max(20px,10%)}
+.sd3-in{max-width:none}
+.sd3-grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:stretch}
+.sd3-side{display:flex;flex-direction:column;justify-content:center}
+.sd3-side h3{margin:0;font-weight:800;font-size:clamp(30px,2.9vw,46px);line-height:1;letter-spacing:-.04em}
+.sd3-side h3+p{margin:10px 0 18px;font-size:15px;line-height:1.5;color:var(--mute)}
+.sd3-side h3+p a{color:var(--ink);font-weight:700;text-underline-offset:3px}
+/* compact form */
+.sd3-form{background:var(--card);border-radius:16px;padding:20px 20px 18px;box-shadow:0 24px 50px -28px rgba(14,27,44,.35)}
+.sd3-row{gap:10px}.sd3-f{gap:5px;margin-bottom:10px}
+.sd3-f label{font-size:12.5px;font-weight:600;color:var(--ink)}
+.sd3-f input,.sd3-f textarea{min-height:42px;padding:8px 12px;font-size:14.5px;color:var(--ink);background:#F5F7FA;border:1.5px solid #C3CCD8}
+.sd3-f textarea{min-height:72px;height:72px}
+.sd3-f input::placeholder,.sd3-f textarea::placeholder{color:#8794A8}
+.sd3-f input:hover,.sd3-f textarea:hover{border-color:#8E9BB0}
+.sd3-f input:focus-visible,.sd3-f textarea:focus-visible{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(14,27,44,.14);background:#fff}
+.sd3-f [aria-invalid="true"]{border-color:var(--r)}.sd3-err{color:var(--r2)}
+.sd3-money input{padding-left:28px!important}
+.sd3-send{min-height:46px;font-size:15px;color:#fff;background:var(--r)}.sd3-send:hover{background:var(--r2)}
+.sd3-send::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);animation:sd3-shine 4s ease-in-out infinite 1.5s}
+@keyframes sd3-shine{35%,100%{transform:translateX(100%)}}
+.sd3-status.ok{color:#1D7A44}
+.sd3-safe{margin-top:12px;font-size:12.5px;color:var(--mute)}.sd3-safe svg{color:var(--r)}
+/* video */
+.sd3-vid{align-self:center;background:#000}
+.sd3-cap{position:absolute;left:24px;bottom:20px;color:#fff;font-size:14px;font-weight:500}
+.sd3-cap b{display:block;font-size:clamp(18px,1.6vw,24px);font-weight:700;letter-spacing:-.01em}
+.sd3-chip{position:absolute;right:20px;top:18px;padding:7px 12px;border-radius:999px;background:#fff;color:var(--ink);font:600 13px "Roboto Mono",monospace}
+.sd3-over{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none;transition:opacity .3s;background:linear-gradient(0deg,rgba(14,27,44,.72),rgba(14,27,44,0) 50%)}
+.sd3-play span{position:relative;width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:var(--r);color:#fff;transition:transform .25s cubic-bezier(.3,.7,.2,1.4)}
+.sd3-play span::before,.sd3-play span::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #fff;animation:sd3-wave 2.4s ease-out infinite}
+.sd3-play span::after{animation-delay:1.2s}
+@keyframes sd3-wave{from{transform:scale(1);opacity:.8}to{transform:scale(1.8);opacity:0}}
+.sd3-play svg{width:36px;height:36px;margin-left:6px;fill:currentColor}
+.sd3-play:hover span{transform:scale(1.07)}
+/* partners */
+.sd3-partners{margin:clamp(56px,6vw,88px) 0 0}
+.sd3-partners h4{margin:0 0 22px;font-size:15px;font-weight:600;color:var(--mute)}
+.sd3-logos{list-style:none;margin:0;padding:0}
+.sd3-logos img{display:block;height:34px;width:auto;max-width:150px;object-fit:contain}
+@media (max-width:980px){.sd3{padding-left:20px;padding-right:20px}}
+
+.sd3-head{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(24px,3vw,48px);align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.sd3 h2{margin:0;font-weight:800;font-size:clamp(40px,4.8vw,76px);line-height:.96;letter-spacing:-.045em}
+.sd3 h2 .ln{display:block;overflow:hidden}.sd3 h2 .ln>span{display:block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.75,.15,1)}
+.sd3 h2 .ln:nth-child(2)>span{transition-delay:.1s;color:var(--r)}.sd3.in-view h2 .ln>span{transform:none}
+.sd3-head p{margin:0;font-size:17px;line-height:1.6;color:var(--mute)}
+.sd3-vid{border-radius:4px}.sd3-vid video,.sd3-over{border-radius:4px}
+.sd3-vid::before{content:"";position:absolute;z-index:-1;inset:0;border-radius:4px;background:var(--r);transition:transform 1s cubic-bezier(.2,.7,.2,1) .5s}
+.sd3.in-view .sd3-vid::before{transform:translate(18px,18px)}
+.sd3-vid::after{content:"";position:absolute;z-index:-2;left:-28px;top:-28px;width:42%;height:60%;background-image:radial-gradient(var(--dot,#B8C3D2) 1.4px,transparent 1.6px);background-size:14px 14px}
+.sd3-partners{margin-top:clamp(64px,7vw,104px)}
+.sd3-partners h4{margin:0 0 18px;font-size:15px;font-weight:600;color:var(--mute)}
+.sd3-logos{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.sd3-logos li{position:relative;display:grid;place-items:center;height:100px;border-radius:12px;overflow:hidden;transition:transform .25s ease-out,box-shadow .25s ease-out,border-color .25s}
+.sd3-logos li:hover{transform:translateY(-4px)}
+.sd3.in-view .sd3-logos li{animation:sd3-pop .7s cubic-bezier(.2,.7,.2,1.2) both}
+.sd3.in-view .sd3-logos li:nth-child(2){animation-delay:.08s}.sd3.in-view .sd3-logos li:nth-child(3){animation-delay:.16s}.sd3.in-view .sd3-logos li:nth-child(4){animation-delay:.24s}.sd3.in-view .sd3-logos li:nth-child(5){animation-delay:.32s}
+@keyframes sd3-pop{from{opacity:0;transform:translateY(16px) scale(.96)}to{opacity:1;transform:none}}
+@media (max-width:980px){.sd3-head{grid-template-columns:1fr}.sd3-logos{grid-template-columns:repeat(2,1fr)}}
+.sd3-money input{padding-left:28px!important}
+.sd3-word{position:absolute;right:-2%;top:clamp(20px,3vw,40px);z-index:-1;font:800 clamp(140px,20vw,320px)/1 "Manrope",sans-serif;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px #DCE2EA;opacity:.7;pointer-events:none;user-select:none}
+.sd3-partners{display:grid;grid-template-columns:auto 1fr;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.sd3-partners h4{margin:0;display:flex;align-items:center;padding:0 32px;color:#fff;background:var(--r);font-size:16px}
+.sd3-logos{gap:0}
+.sd3-logos li{border-radius:0;height:110px;background:#fff}
+.sd3-logos li+li{border-left:1px solid var(--line)}
+.sd3-logos li:hover{transform:none;background:#F6F8FB}
+.sd3-logos img{transition:transform .3s ease-out}.sd3-logos li:hover img{transform:scale(1.08)}
+@media (max-width:980px){.sd3-partners{grid-template-columns:1fr}.sd3-partners h4{padding:16px 20px}.sd3-logos li:nth-child(odd){border-left:0}.sd3-logos li:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+
+<section class="sd3" id="contact" aria-labelledby="sd3-title"><div class="sd3-word" aria-hidden="true">TRACE</div>
+ <div class="sd3-in">
+  <header class="sd3-head"><h2 id="sd3-title" data-rv="0"><span class="ln"><span>Every transfer</span></span><span class="ln"><span>leaves a trail.</span></span></h2>
+   <p data-rv="200">Watch how Frank Henry's team follows stolen crypto, then tell us what happened. A licensed investigator reads every case.</p></header>
+  <div class="sd3-grid"><div class="sd3-vid" data-rv="200"><video preload="metadata" playsinline src="https://pcrmg.llc/wp-content/uploads/2026/12/Untitled-design-9.mp4"></video>
+<button class="sd3-play" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19.5 12 7 19.5z"/></svg></span></button><div class="sd3-over" aria-hidden="true"><span class="sd3-chip">3:15</span><div class="sd3-cap"><b>How we trace stolen crypto</b>Frank Henry, principal investigator</div></div></div><div class="sd3-side" data-rv="350"><h3>Submit a case</h3><p>Free and confidential. Prefer to talk? Call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
+<form class="sd3-form" data-email="info@pcrmg.llc" novalidate>
+    <div class="sd3-row">
+    <div class="sd3-f"><label for="sd3-name">Name</label><input id="sd3-name" name="name" autocomplete="name" required><p class="sd3-err" id="sd3-name-e"></p></div>
+    <div class="sd3-f"><label for="sd3-email">Email</label><input id="sd3-email" name="email" type="email" autocomplete="email" required><p class="sd3-err" id="sd3-email-e"></p></div>
+  </div>
+  <div class="sd3-row">
+    <div class="sd3-f"><label for="sd3-phone">Phone</label><input id="sd3-phone" name="phone" type="tel" autocomplete="tel" required><p class="sd3-err" id="sd3-phone-e"></p></div>
+    <div class="sd3-f"><label for="sd3-amt">Amount lost (USD)</label><div class="sd3-money"><input id="sd3-amt" name="amount" inputmode="decimal" placeholder="25,000"></div><p class="sd3-err" id="sd3-amt-e"></p></div>
+  </div>
+  <div class="sd3-f"><label for="sd3-msg">Message</label><textarea id="sd3-msg" name="message" placeholder="What happened, when, and which coin or platform." required></textarea><p class="sd3-err" id="sd3-msg-e"></p></div>
+  <button class="sd3-send" type="submit"><span>Send case</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3z"/></svg></button>
+  <p class="sd3-status" role="status" aria-live="polite"></p>
+</form><p class="sd3-safe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>We never ask for seed phrases or passwords, and never charge an upfront "recovery fee".</span></p></div></div>
+  <div class="sd3-partners" data-rv="400"><h4>Our partners</h4><ul class="sd3-logos"><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/lpr-logo.svg" alt="Lpr" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/ellipal-logo.svg" alt="Ellipal" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/primerio-logo.svg" alt="Primerio" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/semto-logo.svg" alt="Semto" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/nordic-logo.svg" alt="Nordic" loading="lazy" decoding="async"></li></ul></div>
+ </div>
+</section>
+<script>
+(() => {
+  const root = document.querySelector('.sd3'); if (!root) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.querySelectorAll('[data-rv]').forEach((el, i) => el.style.transitionDelay = (el.dataset.rv || i * 80) + 'ms');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ root.classList.add('in-view'); io.disconnect(); startCounts(); } }), { threshold:.18 }).observe(root);
+  // video
+  const box = root.querySelector('.sd3-vid'), vid = box.querySelector('video');
+  box.querySelector('.sd3-play').addEventListener('click', () => { vid.controls = true; vid.play(); box.classList.add('is-playing'); vid.focus(); });
+  // counters: only numeric data-count values animate; "##" placeholders stay as typed
+  function startCounts(){
+    const nums = [...root.querySelectorAll('[data-count]')].filter(b => /^\d+$/.test(b.dataset.count));
+    const fin = b => Number(b.dataset.count).toLocaleString('en-US') + (b.dataset.suffix || '');
+    if (reduce){ nums.forEach(b => b.textContent = fin(b)); return; }
+    const t0 = performance.now(); const tick = t => { const k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+      nums.forEach(b => b.textContent = k === 1 ? fin(b) : Math.round(b.dataset.count * e).toLocaleString('en-US')); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+  // form
+  const f = root.querySelector('.sd3-form'), status = f.querySelector('.sd3-status');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email like name@example.com.',
+    phone: v => v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number we can call.',
+    amount: v => !v.trim() || /^[\d,]+(\.\d{1,2})?$/.test(v.trim()) ? '' : 'Numbers only, for example 25,000.',
+    message: v => v.trim().length >= 10 ? '' : 'Tell us briefly what happened.'
+  };
+  const check = el => { const m = rules[el.name](el.value), e = document.getElementById(el.id + '-e');
+    e.textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); m ? el.setAttribute('aria-describedby', e.id) : el.removeAttribute('aria-describedby'); return !m; };
+  const fields = [...f.elements].filter(el => rules[el.name]);
+  fields.forEach(el => el.addEventListener('blur', () => el.value && check(el)));
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); status.textContent = ''; status.className = 'sd3-status';
+    const bad = fields.filter(el => !check(el)); if (bad.length){ bad[0].focus(); return; }
+    const d = Object.fromEntries(new FormData(f));
+    const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone}\nAmount lost: $${d.amount || 'not given'}\n\n${d.message}`;
+    location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('New case: ' + d.name)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Your email app is opening with the case details. Press send there to submit.'; status.classList.add('ok');
+  });
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>
