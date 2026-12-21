@@ -110,7 +110,13 @@ const fit = () => { if (!sp || getComputedStyle(sp).display === 'none') return;
   const top = sp.getBoundingClientRect().top + scrollY, below = wrap.getBoundingClientRect().bottom - sp.getBoundingClientRect().bottom;
   sp.style.marginTop = -(top - (parseFloat(getComputedStyle(root).top) || 0)) + 'px';
   sp.style.height = (H - (parseFloat(getComputedStyle(root).top) || 0)) + 'px'; sp.style.marginBottom = -Math.max(0, below) + 'px'; };
-fit(); addEventListener('resize', fit); addEventListener('load', fit);
+const bodyBg = getComputedStyle(document.body).backgroundColor;
+const solid = el => { for (; el && el !== document.body && el !== document.documentElement; el = el.parentElement) { const c = getComputedStyle(el); if (c.backgroundImage !== 'none' || (c.backgroundColor !== bodyBg && !/rgba\(0, 0, 0, 0\)|transparent/.test(c.backgroundColor))) return true; } return false; };
+const close = () => { if (!sp || getComputedStyle(sp).display === 'none' || scrollY > 2) return; const hb = root.getBoundingClientRect().bottom; let gap = 0;
+  for (let y = Math.ceil(hb) + 1; y < hb + 64; y += 2) { const el = document.elementFromPoint(innerWidth / 2, y); if (!el || root.contains(el) || el === sp) continue; if (solid(el)) { gap = Math.max(0, Math.floor(y - hb - 1)); break; } }
+  if (gap) sp.style.marginBottom = (parseFloat(sp.style.marginBottom) || 0) - gap + 'px'; };
+const run = () => { fit(); requestAnimationFrame(close); };
+run(); addEventListener('resize', run); addEventListener('load', () => { run(); setTimeout(run, 600); });
 })();</script>
 <!-- ===== Elementor HTML block: paste to here ===== -->
 <!-- ===== Elementor HTML block: paste from here ===== -->
