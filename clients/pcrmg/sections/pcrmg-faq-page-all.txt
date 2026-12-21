@@ -1,0 +1,662 @@
+<!-- ===== Elementor HTML block: PCRMG FAQ page (all sections) - paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- ===== 1. Hero ===== -->
+<style>
+.qa{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qa *,.qa *::before,.qa *::after{box-sizing:border-box}
+.qa h1,.qa p,.qa ul,.qa li{margin:0;padding:0}.qa ul{list-style:none!important}.qa li::marker{content:none}
+.qa a{text-decoration:none!important}
+.qa-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.qa-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.qa.gl .qa-stage{opacity:1}
+.qa-stage canvas{display:block;width:100%!important;height:100%!important}
+.qa-labels{position:absolute!important;inset:0;pointer-events:none}
+.qa-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.qa-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.qa-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.qa-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:qa-pulse 2s ease-in-out infinite}
+@keyframes qa-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.qa h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.qa-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.qa-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.qa.in .qa-ln>span{transform:none}
+.qa-ln .qa-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qa-ln .qa-r{color:#FF5A4E}
+.qa-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.qa-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.qa-cta,.qa-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.qa-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.qa-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qa-cta:hover{background:#B92A22}.qa-cta:hover i{transform:translateX(3px)}
+.qa-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.qa-ghost:hover{border-color:#F2EEE6}
+.qa-cta svg,.qa-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qa a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.qa-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.qa.in .qa-fade{opacity:1;transform:none}
+.qa-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.qa-tag.on{opacity:1}
+.qa-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.qa-tag.r{border-color:rgba(255,90,78,.5)}.qa-tag.r::before{background:#FF5A4E}
+.qa-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.qa-tag.a::before{background:#F2A93B}
+.qa button{all:unset;box-sizing:border-box;cursor:pointer}
+.qa button:focus-visible,.qa input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.qa-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.92) 32%,rgba(15,18,22,.3) 54%,transparent 66%),linear-gradient(0deg,#0F1216 0,transparent 18%)}
+.qa-txt{max-width:640px}
+.qa-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.qa-srch{position:relative;display:flex;align-items:center;gap:8px;margin-top:32px;height:64px;padding:0 7px 0 20px;border-radius:999px;background:rgba(21,25,31,.82);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .25s,box-shadow .25s}
+.qa-srch:focus-within{border-color:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.18)}
+.qa-sl svg{width:22px;height:22px;fill:none;stroke:#8F8A81;stroke-width:2;stroke-linecap:round;display:block}
+.qa .qa-srch input{flex:1;min-width:0;height:100%;border:0!important;background:transparent!important;color:#F2EEE6!important;font:600 16.5px "Manrope",sans-serif;outline:none!important;box-shadow:none!important;padding:0 4px!important;margin:0!important}
+.qa .qa-srch input::placeholder{color:#7E7970}
+.qa .qa-srch button{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 6px 0 20px;border-radius:999px;background:#D2332A;color:#fff;font-weight:700;font-size:15px;transition:background-color .25s}
+.qa .qa-srch button:hover{background:#B92A22}
+.qa-srch button i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18)}
+.qa-srch svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qa-tps{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.qa .qa-tp{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 8px 0 13px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(15,18,22,.55);backdrop-filter:blur(6px);font-size:13.5px;font-weight:700;color:#C9C4BA;transition:border-color .3s,background-color .3s,color .3s}
+.qa-tp .qa-ic{width:15px;height:15px;fill:none;stroke:#8F8A81;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.qa-tp b{display:grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:rgba(255,255,255,.07);font:500 11.5px "Roboto Mono",monospace;color:#8F8A81}
+.qa .qa-tp:hover,.qa .qa-tp.on{color:#fff;border-color:#FF5A4E;background:rgba(210,51,42,.18)}.qa .qa-tp.on .qa-ic,.qa .qa-tp:hover .qa-ic{stroke:#FF5A4E}.qa-tp.on b{background:#D2332A;color:#fff}
+.qa-tot{margin-top:24px!important;font-size:14.5px;color:#8F8A81}.qa-tot b{color:#F2EEE6}.qa-tot a{color:#F2EEE6!important;font-weight:700;text-decoration:underline!important;text-underline-offset:3px}
+@media (max-width:860px){.qa-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 62%,rgba(15,18,22,.2) 70%,transparent 76%)}.qa{padding-bottom:440px!important}
+.qa-srch{height:58px;padding-left:16px}.qa .qa-srch button{width:46px;height:46px;padding:0;justify-content:center;font-size:0;gap:0}.qa-srch button i{background:none}
+.qa .qa-tp{height:34px;font-size:12.5px}.qa-tp .qa-ic{display:none}}
+
+@media (max-width:860px){
+.qa{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.qa h1{font-size:46px}
+.qa-lead{font-size:16.5px}
+.qa-btns{flex-direction:column}.qa-cta,.qa-ghost{width:100%;justify-content:space-between}.qa-ghost{justify-content:center}
+.qa-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.qa *{transition:none!important;animation:none!important}.qa-ln>span,.qa-fade{transform:none;opacity:1}}
+</style>
+<section class="qa" id="faq-hero" aria-labelledby="qa-title">
+<div class="qa-floor" aria-hidden="true"></div>
+<div class="qa-stage" aria-hidden="true"></div><div class="qa-shade" aria-hidden="true"></div>
+<div class="qa-in"><div class="qa-txt"><span class="qa-kick">FAQ</span><h1 id="qa-title"><span class="qa-ln"><span style="transition-delay:0.15s">Questions.</span></span><span class="qa-ln"><span style="transition-delay:0.27s"><span class="qa-r">Answered</span></span></span><span class="qa-ln"><span style="transition-delay:0.39s"><span class="qa-o">honestly.</span></span></span></h1><p class="qa-lead qa-fade">Everything people ask us about crypto tracing, forensic reports, cost and safety, in plain English. Search for your question or pick a topic below.</p><form class="qa-srch qa-fade" role="search" action="#faq-hub"><label class="qa-sl" for="qa-sq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="qa-vh">Search the FAQ</span></label><input id="qa-sq" type="search" name="q" placeholder="Try &ldquo;mixer&rdquo; or &ldquo;cost&rdquo;" autocomplete="off"><button type="submit">Search <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></form><div class="qa-tps qa-fade" aria-label="Browse by topic"><button class="qa-tp" type="button" data-c="start"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Start<b>5</b></button><button class="qa-tp" type="button" data-c="trace"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg>Tracing<b>6</b></button><button class="qa-tp" type="button" data-c="report"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Reports<b>5</b></button><button class="qa-tp" type="button" data-c="recover"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Outcomes<b>5</b></button><button class="qa-tp" type="button" data-c="cost"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Process<b>4</b></button><button class="qa-tp" type="button" data-c="safety"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>Safety<b>5</b></button><button class="qa-tp" type="button" data-c="about"><svg class="qa-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>About us<b>3</b></button></div><p class="qa-tot qa-fade"><b>33</b> answers, written by our investigators. Can&rsquo;t find yours? Call <a href="tel:+13522195364">+1 (352) 219-5364</a></p></div></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.qa'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const form = root.querySelector('.qa-srch'), inp = root.querySelector('#qa-sq');
+const go = (q, c) => { dispatchEvent(new CustomEvent('pcrmg-faq', { detail:{ q, c } })); const hub = document.getElementById('faq-hub');
+  if (hub) hub.scrollIntoView({ behavior:reduce ? 'auto' : 'smooth' }); else location.href = 'https://pcrmg.llc/crypto-scam-recovery-faqs/#faq-hub'; };
+form.addEventListener('submit', e => { e.preventDefault(); go(inp.value.trim(), 'all'); });
+root.querySelectorAll('.qa-tp').forEach(b => b.addEventListener('click', () => go('', b.dataset.c)));
+
+const stage = root.querySelector('.qa-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'qa-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .45, .5, .38); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'qa-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+scene.fog = new THREE.Fog(0x0F1216, 20, 54);
+scene.add(new THREE.AmbientLight(0xffffff, .5));
+const key = new THREE.DirectionalLight(0xffffff, 1.05); key.position.set(-6, 8, 12); scene.add(key);
+const rim = new THREE.DirectionalLight(0x7FB2FF, .55); rim.position.set(8, -4, -8); scene.add(rim);
+const G = new THREE.Group(); scene.add(G);
+const NAMES = ["Start", "Tracing", "Reports", "Outcomes", "Process", "Safety", "About us"], N = NAMES.length;
+const mkTex = (draw) => { const c = document.createElement('canvas'); c.width = c.height = 256; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  const r = { g:c.getContext('2d'), t, draw:(...a) => { r.g.clearRect(0, 0, 256, 256); draw(r.g, ...a); t.needsUpdate = true; } }; return r; };
+const hGeo = n => { const g = new THREE.CylinderGeometry(n, n, n * .42, 6, 1); g.rotateX(Math.PI / 2); return g; };
+const mat = () => new THREE.MeshPhysicalMaterial({ color:0x1a1f27, metalness:.35, roughness:.5, clearcoat:.35, clearcoatRoughness:.5, emissive:0x000000 });
+// centre "?"
+const cGeo = hGeo(1.45);
+const centre = new THREE.Group(); G.add(centre);
+const cm = new THREE.Mesh(cGeo, mat()); cm.material.emissive.set(0xff4b3e); cm.material.emissiveIntensity = .12;
+const ce = new THREE.LineSegments(new THREE.EdgesGeometry(cGeo), new THREE.LineBasicMaterial({ color:0xff4b3e }));
+const qT = mkTex(g => { g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = '800 190px Manrope, sans-serif'; g.fillStyle = '#F2EEE6'; g.fillText('?', 128, 140); });
+const qf = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 2.1), new THREE.MeshBasicMaterial({ map:qT.t, transparent:true, toneMapped:false })); qf.position.z = .32;
+centre.add(cm, ce, qf);
+const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.3, blending:THREE.AdditiveBlending, depthWrite:false })); halo.scale.setScalar(4.8); G.add(halo);
+const orbitR = new THREE.Mesh(new THREE.TorusGeometry(4.7, .02, 6, 220), new THREE.MeshBasicMaterial({ color:0x2c333c })); orbitR.rotation.x = Math.PI / 2; G.add(orbitR);
+// topic nodes
+const nGeo = hGeo(.95), nE = new THREE.EdgesGeometry(nGeo);
+const nodes = NAMES.map((n, i) => { const g = new THREE.Group(); const m = new THREE.Mesh(nGeo, mat()); const e = new THREE.LineSegments(nE, new THREE.LineBasicMaterial({ color:0x55606e, transparent:true, opacity:.8 }));
+  const tx = mkTex((c, on) => { c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '800 46px Manrope, sans-serif'; c.fillStyle = on ? '#F2EEE6' : '#AEB5BF'; c.fillText(n, 128, 128); });
+  tx.draw(false); const f = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshBasicMaterial({ map:tx.t, transparent:true, toneMapped:false })); f.position.z = .21;
+  g.add(m, e, f); g.scale.setScalar(.0001); G.add(g);
+  const geo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]); const ln = new THREE.Line(geo, new THREE.LineBasicMaterial({ color:0x3a424d, transparent:true, opacity:.8 })); G.add(ln);
+  const pu = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.9, blending:THREE.AdditiveBlending, depthWrite:false })); pu.scale.setScalar(.55); G.add(pu);
+  return { g, m, e, tx, ln, pu, on:false, ph:i / N }; });
+document.fonts && document.fonts.ready.then(() => { qT.draw(); nodes.forEach(n => n.tx.draw(n.on)); });
+const dust = new THREE.Points((() => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 40, (rnd() - .5) * 26, -4 - rnd() * 14); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); return g; })(),
+  new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(dust);
+const chips = [...root.querySelectorAll('.qa-tp')]; let hover = -1;
+chips.forEach((c, i) => { c.addEventListener('pointerenter', () => hover = i); c.addEventListener('focus', () => hover = i); c.addEventListener('pointerleave', () => hover = -1); c.addEventListener('blur', () => hover = -1); });
+const red = new THREE.Color(0xff4b3e), gray = new THREE.Color(0x55606e), lg = new THREE.Color(0x3a424d);
+let base = { cz:17 };
+const layout = (w, h) => {
+  if (w < 861) { const cz = 18, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h; base = { cz, x:0, y:(h / 2 - (h - 230)) * upp, s:Math.min(.6, 170 * upp / 6.4) }; }
+  else base = { cz:17, x:w < 1200 ? 5.4 : 6, y:.1, s:w < 1200 ? .68 : .78 };
+  G.scale.setScalar(base.s); };
+const P0 = new THREE.Vector3(), P1 = new THREE.Vector3();
+const tick = t => {
+  const auto = t < 1.4 ? -1 : Math.floor((t - 1.4) / 2.1) % N, act = hover >= 0 ? hover : auto;
+  const rot = t * .12;
+  nodes.forEach((n, i) => { const k = ease((t - .3 - i * .08) / .8); const a = rot + i / N * Math.PI * 2;
+    n.g.position.set(Math.cos(a) * 4.7, Math.sin(a * 2 + i) * .4, Math.sin(a) * 4.7);
+    n.g.scale.setScalar(Math.max(k, .0001) * (i === act ? 1.12 : 1)); n.g.lookAt(camera.position);
+    const on = i === act; if (n.on !== on) { n.on = on; n.tx.draw(on); }
+    n.e.material.color.copy(on ? red : gray); n.m.material.emissive.copy(on ? red : new THREE.Color(0)).multiplyScalar(on ? .16 : 0);
+    const pos = n.ln.geometry.attributes.position; pos.setXYZ(0, 0, 0, 0); pos.setXYZ(1, n.g.position.x, n.g.position.y, n.g.position.z); pos.needsUpdate = true;
+    n.ln.material.color.copy(on ? red : lg);
+    const u = ((t * .45 + n.ph) % 1); n.pu.position.copy(n.g.position).multiplyScalar(on ? 1 - u : u); n.pu.material.opacity = on ? .95 : .35;
+    if (chips[i]) chips[i].classList.toggle('on', on); });
+  centre.lookAt(camera.position); centre.position.y = Math.sin(t * .9) * .12; halo.material.opacity = .2 + Math.sin(t * 1.8) * .05;
+  dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(.55 - sy * .15, sx * .35, 0);
+  camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0);
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+
+<!-- ===== 2. All questions ===== -->
+<style>
+.qb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qb *,.qb *::before,.qb *::after{box-sizing:border-box}
+.qb h2,.qb h3,.qb p,.qb ul,.qb li{margin:0;padding:0}.qb ul{list-style:none!important}.qb li::marker{content:none}
+.qb a{text-decoration:none!important}
+.qb-in{position:relative;max-width:1320px;margin:0 auto}
+.qb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.qb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.qb h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.qb h2 .qb-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qb-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.qb h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.qb-svg{display:block;width:100%;height:100%;overflow:visible}
+.qb-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.qb-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.qb-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.qb-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qb-cta:hover{background:#B92A22}.qb-cta:hover i{transform:translateX(3px)}
+.qb svg path,.qb-cta svg{vector-effect:none}
+.qb-cta svg,.qb-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qb a:focus-visible,.qb button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.qb-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.qb.in .qb-up{opacity:1;transform:none}
+.qb:not(.in) .qb-svg{visibility:hidden}
+.qb-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.qb-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.qb-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.qb{padding:76px 16px!important}.qb h2{font-size:40px}.qb-lead{font-size:16px}.qb h3{font-size:21px}
+.qb-end{flex-direction:column;align-items:stretch;padding:24px 20px}.qb-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.qb *{transition:none!important;animation:none!important}.qb-up{opacity:1;transform:none}}
+.qb button{all:unset;box-sizing:border-box;cursor:pointer}
+.qb button:focus-visible,.qb input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.qb{overflow:clip;background:#0F1216}
+.qb-head{max-width:760px}.qb-head .qb-lead{margin-top:20px!important}
+.qb-g{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(36px,5vw,80px);align-items:start;margin-top:clamp(40px,4vw,64px)}
+.qb-side{position:sticky;top:104px;display:grid;gap:18px}
+.qb-sb{position:relative;display:flex;align-items:center;gap:10px;height:54px;padding:0 10px 0 16px;border-radius:16px;background:#161B21;border:1px solid rgba(255,255,255,.12);transition:border-color .25s,box-shadow .25s}
+.qb-sb:focus-within{border-color:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.16)}
+.qb-sb>svg{flex:none;width:20px;height:20px;fill:none;stroke:#8F8A81;stroke-width:2;stroke-linecap:round}
+.qb .qb-sb input{flex:1;min-width:0;height:100%;border:0!important;background:transparent!important;color:#F2EEE6!important;font:600 15.5px "Manrope",sans-serif;outline:none!important;box-shadow:none!important;padding:0!important;margin:0!important}
+.qb .qb-sb input::placeholder{color:#7E7970}.qb .qb-sb input::-webkit-search-cancel-button{display:none}
+.qb .qb-x{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.08);color:#D9D4CB;font-size:18px;line-height:1}
+.qb .qb-x[hidden]{display:none}
+.qb-cats{display:grid;gap:4px}
+.qb .qb-cat{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:12px;font-size:15px;font-weight:700;color:#B4AFA5;transition:background-color .25s,color .25s}
+.qb-cat .qb-ic{flex:none;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.qb-cat span{flex:1}.qb-cat b{font:500 12px "Roboto Mono",monospace;color:#6E747C}
+.qb .qb-cat:hover{background:rgba(255,255,255,.04);color:#F2EEE6}
+.qb .qb-cat.on{background:rgba(210,51,42,.14);color:#fff;box-shadow:inset 3px 0 0 #FF5A4E}.qb-cat.on b{color:#FF8A80}
+.qb-help{padding:20px;border-radius:18px;background:linear-gradient(140deg,rgba(210,51,42,.2),rgba(255,255,255,.02) 70%);border:1px solid rgba(255,90,78,.3)}
+.qb-help b{font-size:17px;font-weight:800}.qb-help p{margin:4px 0 12px!important;font-size:14px;color:#B4AFA5}
+.qb .qb-help a{display:flex;align-items:center;gap:10px;padding:7px 0;font-size:14.5px;font-weight:700;color:#F2EEE6}
+.qb .qb-help a:hover{color:#FF8A80}.qb-help .qb-ic{flex:none;width:16px;height:16px;fill:none;stroke:#FF5A4E;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.qb-count{min-height:22px;margin-bottom:6px!important;font:500 12.5px "Roboto Mono",monospace;color:#8F8A81}
+.qb-grp{scroll-margin-top:110px}.qb-grp+.qb-grp{margin-top:44px}
+.qb-grp h3{display:flex;align-items:center;gap:12px;margin-bottom:14px!important;font-size:24px}
+.qb-gi{width:42px;height:46px;padding:12px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#1C2229;fill:none;stroke:#FF5A4E;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.qb-grp h3 em{font:500 12px "Roboto Mono",monospace;color:#6E747C;font-style:normal;margin-left:2px}
+.qb-its{display:grid;gap:10px}
+.qb-it{border-radius:18px;border:1px solid rgba(255,255,255,.08);background:#14191F;transition:border-color .3s,background-color .3s;scroll-margin-top:110px}
+.qb-it:hover{border-color:rgba(255,255,255,.16)}
+.qb-it.open{border-color:rgba(255,90,78,.4);background:linear-gradient(120deg,rgba(210,51,42,.1),#14191F 55%)}
+.qb .qb-qb{display:flex;align-items:center;justify-content:space-between;gap:18px;width:100%;padding:20px 22px;font-size:17px;font-weight:700;line-height:1.4;color:#F2EEE6}
+.qb-qb i{position:relative;flex:none;width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.16);transition:background-color .3s,border-color .3s}
+.qb-qb i::before,.qb-qb i::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.7px;margin:-.85px 0 0 -5.5px;background:#D9D4CB;transition:transform .35s}
+.qb-qb i::after{transform:rotate(90deg)}.qb-it.open .qb-qb i{background:#D2332A;border-color:#D2332A}.qb-it.open .qb-qb i::after{transform:rotate(0)}.qb-it.open .qb-qb i::before,.qb-it.open .qb-qb i::after{background:#fff}
+.qb-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.qb-it.open .qb-a{grid-template-rows:1fr}
+.qb-a>div{overflow:hidden;padding:0 22px}
+.qb-a p{padding-bottom:12px;font-size:16px;line-height:1.7;color:#C9C4BA;max-width:62em}
+.qb-a a{color:#FF8A80!important;text-decoration:underline!important;text-underline-offset:3px}
+.qb .qb-cp{margin-bottom:20px;font:500 12px "Roboto Mono",monospace;color:#8F8A81;padding:4px 0;border-bottom:1px dashed rgba(255,255,255,.25)}
+.qb .qb-cp:hover{color:#F2EEE6}
+.qb mark{background:rgba(255,90,78,.28);color:#fff;border-radius:3px;padding:0 2px}
+.qb-grp[hidden],.qb-it[hidden]{display:none!important}
+.qb-empty{padding:40px 32px;border-radius:22px;border:1px dashed rgba(255,255,255,.18);text-align:center}
+.qb-empty[hidden]{display:none}.qb-empty b{display:block;font-size:22px;font-weight:800}.qb-empty p{margin:8px auto 22px!important;color:#B4AFA5;max-width:30em}
+@media (max-width:960px){.qb-g{grid-template-columns:1fr;gap:24px}
+.qb-side{top:64px;z-index:5;margin:0 -16px;padding:12px 16px;background:rgba(15,18,22,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.06);gap:10px}
+.qb-sb{height:48px}
+.qb-cats{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:0 16px}.qb-cats::-webkit-scrollbar{display:none}
+.qb .qb-cat{flex:none;padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);font-size:13.5px;gap:7px}.qb .qb-cat.on{box-shadow:none;border-color:#FF5A4E}
+.qb-cat .qb-ic{display:none}.qb-help{display:none}}
+@media (max-width:860px){.qb .qb-qb{padding:17px 16px;font-size:16px;gap:12px}.qb-a>div{padding:0 16px}.qb-a p{font-size:15.5px}.qb-grp h3{font-size:21px}.qb-gi{width:36px;height:40px;padding:10px}}
+</style>
+<section class="qb" id="faq-hub" aria-labelledby="qb-title">
+<div class="qb-in"><header class="qb-head qb-up"><span class="qb-kick">All questions</span><h2 id="qb-title">Find your <span class="qb-o">answer.</span></h2><p class="qb-lead">33 answers in 7 topics. Search, or filter by topic. Every answer is written to be honest about what tracing can and cannot do.</p></header><div class="qb-g"><aside class="qb-side"><div class="qb-sb"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="qb-q" type="search" placeholder="Search questions" aria-label="Search questions" autocomplete="off"><button class="qb-x" type="button" aria-label="Clear search" hidden>&times;</button></div><nav class="qb-cats" aria-label="Topics"><button class="qb-cat on" type="button" data-c="all" aria-pressed="true"><span>All questions</span><b>33</b></button><button class="qb-cat" type="button" data-c="start" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Getting started</span><b>5</b></button><button class="qb-cat" type="button" data-c="trace" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg><span>Crypto tracing</span><b>6</b></button><button class="qb-cat" type="button" data-c="report" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span>Reports and evidence</span><b>5</b></button><button class="qb-cat" type="button" data-c="recover" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg><span>Recovery and outcomes</span><b>5</b></button><button class="qb-cat" type="button" data-c="cost" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg><span>Cost and process</span><b>4</b></button><button class="qb-cat" type="button" data-c="safety" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg><span>Safety and trust</span><b>5</b></button><button class="qb-cat" type="button" data-c="about" aria-pressed="false"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg><span>About PCRMG</span><b>3</b></button></nav><div class="qb-help"><b>Still not sure?</b><p>Ask an investigator directly.</p><a href="tel:+13522195364"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+1 (352) 219-5364</a><a href="tel:+19342013499"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>+1 (934) 201-3499</a><a href="mailto:support@pcrmg.llc"><svg class="qb-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>support@pcrmg.llc</a></div></aside><div class="qb-main"><p class="qb-count" aria-live="polite"></p><section class="qb-grp" data-c="start" aria-labelledby="qb-h-start"><h3 id="qb-h-start"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Getting started<em>5</em></h3><div class="qb-its"><div class="qb-it" id="faq-what-should-i-do-first-if-i-have-been-scammed" data-c="start"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What should I do first if I have been scammed?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Stop sending money, even if you are asked for a fee to release your funds. Save every wallet address, transaction ID, screenshot and message. Then report the crime at <a href="https://www.ic3.gov" target="_blank" rel="noopener">ic3.gov</a> and to your local police, and tell the exchange you sent the funds from.</p><button class="qb-cp" type="button" data-id="faq-what-should-i-do-first-if-i-have-been-scammed">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-how-do-i-submit-my-case" data-c="start"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">How do I submit my case?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Use the form on our <a href="https://pcrmg.llc/contact-crypto-scam-recovery/">contact page</a>, email <a href="mailto:support@pcrmg.llc">support@pcrmg.llc</a> or call <a href="tel:+13522195364">+1 (352) 219-5364</a> or <a href="tel:+19342013499">+1 (934) 201-3499</a>. Tell us what happened and send whatever evidence you have.</p><button class="qb-cp" type="button" data-id="faq-how-do-i-submit-my-case">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-happens-after-i-submit-my-case" data-c="start"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What happens after I submit my case?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>An investigator reviews what you sent and explains what can be traced, what it will cost and what to expect. You get a written quote before any work begins.</p><button class="qb-cp" type="button" data-id="faq-what-happens-after-i-submit-my-case">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-information-do-you-need-from-me" data-c="start"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What information do you need from me?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Wallet addresses, transaction IDs, the dates and amounts you sent, and any chats or emails with the scammer. If you are missing something, send what you have and we will tell you what else would help.</p><button class="qb-cp" type="button" data-id="faq-what-information-do-you-need-from-me">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-you-help-if-the-scam-happened-months-or-years-ago" data-c="start"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you help if the scam happened months or years ago?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Often, yes. Blockchain records are permanent, so older transactions can still be traced. The funds may have moved further since, and your case review will show where they went.</p><button class="qb-cp" type="button" data-id="faq-can-you-help-if-the-scam-happened-months-or-years-ago">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="trace" aria-labelledby="qb-h-trace"><h3 id="qb-h-trace"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg>Crypto tracing<em>6</em></h3><div class="qb-its"><div class="qb-it" id="faq-what-is-crypto-tracing" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What is crypto tracing?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Following stolen funds on the blockchain, transfer by transfer, from your wallet to wherever they ended up. Every step is recorded with addresses, dates and amounts so others can check it.</p><button class="qb-cp" type="button" data-id="faq-what-is-crypto-tracing">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-which-coins-and-blockchains-can-you-trace" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Which coins and blockchains can you trace?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Most cases involve Bitcoin, Ethereum and stablecoins such as USDT on Ethereum or Tron. Tell us which coins and networks were used and we confirm what we can trace before any work begins.</p><button class="qb-cp" type="button" data-id="faq-which-coins-and-blockchains-can-you-trace">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-you-trace-usdt-and-other-stablecoins" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you trace USDT and other stablecoins?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Yes. Stablecoin transfers are recorded on public blockchains like any other token. The companies that issue some stablecoins have frozen tokens in the past, usually after a request from law enforcement.</p><button class="qb-cp" type="button" data-id="faq-can-you-trace-usdt-and-other-stablecoins">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-you-trace-funds-that-went-through-a-mixer-or-a-bridge" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you trace funds that went through a mixer or a bridge?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Mixers and bridges make tracing harder, but not always impossible. We follow what the blockchain shows, and the report says clearly where the trail becomes uncertain.</p><button class="qb-cp" type="button" data-id="faq-can-you-trace-funds-that-went-through-a-mixer-or-a-bridge">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-you-find-out-who-the-scammer-is" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you find out who the scammer is?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>A wallet address is not a name. If funds reach an exchange that verifies its users, that exchange holds identity records that law enforcement can request. We document where the funds went so the right authority can ask.</p><button class="qb-cp" type="button" data-id="faq-can-you-find-out-who-the-scammer-is">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-how-long-does-tracing-take" data-c="trace"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">How long does tracing take?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>It depends on how many transactions, coins and blockchains are involved. After we review your case, we give you an estimated timeline together with the written quote.</p><button class="qb-cp" type="button" data-id="faq-how-long-does-tracing-take">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="report" aria-labelledby="qb-h-report"><h3 id="qb-h-report"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Reports and evidence<em>5</em></h3><div class="qb-its"><div class="qb-it" id="faq-what-is-in-the-forensic-report" data-c="report"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What is in the forensic report?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>A summary of your case, a map of how the funds moved, every transaction we traced with dates and amounts, the services and exchanges that received funds, and the evidence behind each finding.</p><button class="qb-cp" type="button" data-id="faq-what-is-in-the-forensic-report">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-who-can-i-give-the-report-to" data-c="report"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Who can I give the report to?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Police, the FBI through IC3, the exchanges that received your funds, your attorney and, where relevant, your bank. We explain where to send it and what to say.</p><button class="qb-cp" type="button" data-id="faq-who-can-i-give-the-report-to">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-will-the-police-accept-your-report" data-c="report"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Will the police accept your report?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>We cannot promise how any agency will act. Our reports list every transaction so investigators can check the findings for themselves.</p><button class="qb-cp" type="button" data-id="faq-will-the-police-accept-your-report">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-do-i-still-need-to-report-to-ic3-and-the-police" data-c="report"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Do I still need to report to IC3 and the police?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Yes. File at <a href="https://www.ic3.gov" target="_blank" rel="noopener">ic3.gov</a> and with your local police as soon as you can. Our report supports those complaints; it does not replace them.</p><button class="qb-cp" type="button" data-id="faq-do-i-still-need-to-report-to-ic3-and-the-police">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-the-report-be-used-in-court" data-c="report"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can the report be used in court?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>It can support a civil claim or a criminal case. Whether it is used is up to your attorney, the prosecutor and the court. We answer follow-up questions about our findings.</p><button class="qb-cp" type="button" data-id="faq-can-the-report-be-used-in-court">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="recover" aria-labelledby="qb-h-recover"><h3 id="qb-h-recover"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Recovery and outcomes<em>5</em></h3><div class="qb-its"><div class="qb-it" id="faq-can-you-guarantee-i-will-get-my-money-back" data-c="recover"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you guarantee I will get my money back?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>No, and no honest investigator can. Decisions to freeze or return funds belong to exchanges, courts and law enforcement. We give them the evidence they need and tell you honestly what your trace shows.</p><button class="qb-cp" type="button" data-id="faq-can-you-guarantee-i-will-get-my-money-back">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-an-exchange-freeze-the-stolen-funds" data-c="recover"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can an exchange freeze the stolen funds?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Sometimes. Exchanges usually act on requests from law enforcement or on court orders. Our report shows where the funds went; the decision belongs to the exchange and the authorities.</p><button class="qb-cp" type="button" data-id="faq-can-an-exchange-freeze-the-stolen-funds">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-how-does-money-actually-come-back-to-victims" data-c="recover"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">How does money actually come back to victims?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Usually through an exchange returning frozen funds after a legal process, a court order in a civil case, or a seizure by law enforcement. It can take a long time and is never certain.</p><button class="qb-cp" type="button" data-id="faq-how-does-money-actually-come-back-to-victims">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-if-the-funds-were-already-cashed-out" data-c="recover"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What if the funds were already cashed out?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Getting the money back directly becomes unlikely. The report still supports your police and IC3 complaints and any civil claim your attorney brings.</p><button class="qb-cp" type="button" data-id="faq-what-if-the-funds-were-already-cashed-out">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-can-you-hack-the-scammer-or-reverse-the-transaction" data-c="recover"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Can you hack the scammer or reverse the transaction?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>No. Blockchain transactions cannot be reversed, and anyone who offers to hack a scammer for you is very likely running a scam themselves.</p><button class="qb-cp" type="button" data-id="faq-can-you-hack-the-scammer-or-reverse-the-transaction">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="cost" aria-labelledby="qb-h-cost"><h3 id="qb-h-cost"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Cost and process<em>4</em></h3><div class="qb-its"><div class="qb-it" id="faq-how-much-does-a-case-cost" data-c="cost"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">How much does a case cost?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Every case is different. After reviewing your information, we give you a clear written quote before any work begins, so you know the cost up front.</p><button class="qb-cp" type="button" data-id="faq-how-much-does-a-case-cost">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-are-the-steps-of-the-process" data-c="cost"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What are the steps of the process?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Secure your accounts, preserve the evidence, report the crime, then we trace the funds, identify where they landed and deliver the report. See the full <a href="https://pcrmg.llc/crypto-fraud-recovery-process/">recovery process</a>.</p><button class="qb-cp" type="button" data-id="faq-what-are-the-steps-of-the-process">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-will-you-contact-the-scammer" data-c="cost"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Will you contact the scammer?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>No. We work from blockchain data and the evidence you give us. Contacting the scammer can alert them, speed up the movement of funds and put you at risk.</p><button class="qb-cp" type="button" data-id="faq-will-you-contact-the-scammer">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-do-you-need-access-to-my-wallet-or-accounts" data-c="cost"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Do you need access to my wallet or accounts?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>No. We never need your seed phrase, private keys or passwords. Public wallet addresses and transaction IDs are enough to trace funds.</p><button class="qb-cp" type="button" data-id="faq-do-you-need-access-to-my-wallet-or-accounts">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="safety" aria-labelledby="qb-h-safety"><h3 id="qb-h-safety"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>Safety and trust<em>5</em></h3><div class="qb-its"><div class="qb-it" id="faq-how-do-i-know-you-are-not-a-recovery-scam" data-c="safety"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">How do I know you are not a recovery scam?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Check us independently. Our <a href="https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734" target="_blank" rel="noopener">BBB profile</a> shows accreditation since 2019 with an A+ rating. We never guarantee recovery, never ask for a fee to release funds and never ask for your seed phrase.</p><button class="qb-cp" type="button" data-id="faq-how-do-i-know-you-are-not-a-recovery-scam">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-are-the-warning-signs-of-a-recovery-scam" data-c="safety"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What are the warning signs of a recovery scam?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Guaranteed results, fees or taxes to release your funds, requests for your seed phrase or remote access, pressure to pay quickly, and messages that claim to come from the FBI or another agency.</p><button class="qb-cp" type="button" data-id="faq-what-are-the-warning-signs-of-a-recovery-scam">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-someone-contacted-me-offering-to-recover-my-crypto-is-it-rea" data-c="safety"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Someone contacted me offering to recover my crypto. Is it real?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Be very careful. Unsolicited offers, especially ones that guarantee recovery or claim to be from a government agency, are a common follow-up scam aimed at people who were already scammed.</p><button class="qb-cp" type="button" data-id="faq-someone-contacted-me-offering-to-recover-my-crypto-is-it-rea">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-are-you-part-of-the-fbi-or-the-police" data-c="safety"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Are you part of the FBI or the police?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>No. We are a private investigations firm. We help you report to the authorities and give them evidence, but we do not act on their behalf.</p><button class="qb-cp" type="button" data-id="faq-are-you-part-of-the-fbi-or-the-police">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-do-you-do-with-my-information" data-c="safety"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What do you do with my information?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>We use it to review and work on your case. Read our <a href="https://pcrmg.llc/privacy-policy/">privacy policy</a> for the details.</p><button class="qb-cp" type="button" data-id="faq-what-do-you-do-with-my-information">Copy link to this answer</button></div></div></div></div></section><section class="qb-grp" data-c="about" aria-labelledby="qb-h-about"><h3 id="qb-h-about"><svg class="qb-gi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></svg>About PCRMG<em>3</em></h3><div class="qb-its"><div class="qb-it" id="faq-who-is-premier-consulting-risk-management-group" data-c="about"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Who is Premier Consulting &amp; Risk Management Group?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>A Los Angeles investigations firm in business since 2019, BBB accredited with an A+ rating. Read more <a href="https://pcrmg.llc/about-crypto-recovery-company/">about us</a>.</p><button class="qb-cp" type="button" data-id="faq-who-is-premier-consulting-risk-management-group">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-what-other-services-do-you-offer" data-c="about"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">What other services do you offer?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Private investigations, background checks, risk management and threat and fraud assessments for individuals and businesses. See <a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">our services</a>.</p><button class="qb-cp" type="button" data-id="faq-what-other-services-do-you-offer">Copy link to this answer</button></div></div></div><div class="qb-it" id="faq-where-are-you-located-and-how-do-i-reach-you" data-c="about"><button class="qb-qb" type="button" aria-expanded="false"><span class="qb-qt">Where are you located and how do I reach you?</span><i aria-hidden="true"></i></button><div class="qb-a"><div><p>Our office is in Los Angeles, CA 90045-6726. Call <a href="tel:+13522195364">+1 (352) 219-5364</a> or <a href="tel:+19342013499">+1 (934) 201-3499</a>, or email <a href="mailto:support@pcrmg.llc">support@pcrmg.llc</a>.</p><button class="qb-cp" type="button" data-id="faq-where-are-you-located-and-how-do-i-reach-you">Copy link to this answer</button></div></div></div></div></section><div class="qb-empty" hidden><b>No answers match <span class="qb-eq"></span>.</b><p>Try a shorter word, or ask us directly and an investigator will answer.</p><a class="qb-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Ask your question <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div></div></div><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I do first if I have been scammed?", "acceptedAnswer": {"@type": "Answer", "text": "Stop sending money, even if you are asked for a fee to release your funds. Save every wallet address, transaction ID, screenshot and message. Then report the crime at ic3.gov and to your local police, and tell the exchange you sent the funds from."}}, {"@type": "Question", "name": "How do I submit my case?", "acceptedAnswer": {"@type": "Answer", "text": "Use the form on our contact page, email support@pcrmg.llc or call +1 (352) 219-5364 or +1 (934) 201-3499. Tell us what happened and send whatever evidence you have."}}, {"@type": "Question", "name": "What happens after I submit my case?", "acceptedAnswer": {"@type": "Answer", "text": "An investigator reviews what you sent and explains what can be traced, what it will cost and what to expect. You get a written quote before any work begins."}}, {"@type": "Question", "name": "What information do you need from me?", "acceptedAnswer": {"@type": "Answer", "text": "Wallet addresses, transaction IDs, the dates and amounts you sent, and any chats or emails with the scammer. If you are missing something, send what you have and we will tell you what else would help."}}, {"@type": "Question", "name": "Can you help if the scam happened months or years ago?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Blockchain records are permanent, so older transactions can still be traced. The funds may have moved further since, and your case review will show where they went."}}, {"@type": "Question", "name": "What is crypto tracing?", "acceptedAnswer": {"@type": "Answer", "text": "Following stolen funds on the blockchain, transfer by transfer, from your wallet to wherever they ended up. Every step is recorded with addresses, dates and amounts so others can check it."}}, {"@type": "Question", "name": "Which coins and blockchains can you trace?", "acceptedAnswer": {"@type": "Answer", "text": "Most cases involve Bitcoin, Ethereum and stablecoins such as USDT on Ethereum or Tron. Tell us which coins and networks were used and we confirm what we can trace before any work begins."}}, {"@type": "Question", "name": "Can you trace USDT and other stablecoins?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Stablecoin transfers are recorded on public blockchains like any other token. The companies that issue some stablecoins have frozen tokens in the past, usually after a request from law enforcement."}}, {"@type": "Question", "name": "Can you trace funds that went through a mixer or a bridge?", "acceptedAnswer": {"@type": "Answer", "text": "Mixers and bridges make tracing harder, but not always impossible. We follow what the blockchain shows, and the report says clearly where the trail becomes uncertain."}}, {"@type": "Question", "name": "Can you find out who the scammer is?", "acceptedAnswer": {"@type": "Answer", "text": "A wallet address is not a name. If funds reach an exchange that verifies its users, that exchange holds identity records that law enforcement can request. We document where the funds went so the right authority can ask."}}, {"@type": "Question", "name": "How long does tracing take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how many transactions, coins and blockchains are involved. After we review your case, we give you an estimated timeline together with the written quote."}}, {"@type": "Question", "name": "What is in the forensic report?", "acceptedAnswer": {"@type": "Answer", "text": "A summary of your case, a map of how the funds moved, every transaction we traced with dates and amounts, the services and exchanges that received funds, and the evidence behind each finding."}}, {"@type": "Question", "name": "Who can I give the report to?", "acceptedAnswer": {"@type": "Answer", "text": "Police, the FBI through IC3, the exchanges that received your funds, your attorney and, where relevant, your bank. We explain where to send it and what to say."}}, {"@type": "Question", "name": "Will the police accept your report?", "acceptedAnswer": {"@type": "Answer", "text": "We cannot promise how any agency will act. Our reports list every transaction so investigators can check the findings for themselves."}}, {"@type": "Question", "name": "Do I still need to report to IC3 and the police?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. File at ic3.gov and with your local police as soon as you can. Our report supports those complaints; it does not replace them."}}, {"@type": "Question", "name": "Can the report be used in court?", "acceptedAnswer": {"@type": "Answer", "text": "It can support a civil claim or a criminal case. Whether it is used is up to your attorney, the prosecutor and the court. We answer follow-up questions about our findings."}}, {"@type": "Question", "name": "Can you guarantee I will get my money back?", "acceptedAnswer": {"@type": "Answer", "text": "No, and no honest investigator can. Decisions to freeze or return funds belong to exchanges, courts and law enforcement. We give them the evidence they need and tell you honestly what your trace shows."}}, {"@type": "Question", "name": "Can an exchange freeze the stolen funds?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Exchanges usually act on requests from law enforcement or on court orders. Our report shows where the funds went; the decision belongs to the exchange and the authorities."}}, {"@type": "Question", "name": "How does money actually come back to victims?", "acceptedAnswer": {"@type": "Answer", "text": "Usually through an exchange returning frozen funds after a legal process, a court order in a civil case, or a seizure by law enforcement. It can take a long time and is never certain."}}, {"@type": "Question", "name": "What if the funds were already cashed out?", "acceptedAnswer": {"@type": "Answer", "text": "Getting the money back directly becomes unlikely. The report still supports your police and IC3 complaints and any civil claim your attorney brings."}}, {"@type": "Question", "name": "Can you hack the scammer or reverse the transaction?", "acceptedAnswer": {"@type": "Answer", "text": "No. Blockchain transactions cannot be reversed, and anyone who offers to hack a scammer for you is very likely running a scam themselves."}}, {"@type": "Question", "name": "How much does a case cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every case is different. After reviewing your information, we give you a clear written quote before any work begins, so you know the cost up front."}}, {"@type": "Question", "name": "What are the steps of the process?", "acceptedAnswer": {"@type": "Answer", "text": "Secure your accounts, preserve the evidence, report the crime, then we trace the funds, identify where they landed and deliver the report. See the full recovery process."}}, {"@type": "Question", "name": "Will you contact the scammer?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work from blockchain data and the evidence you give us. Contacting the scammer can alert them, speed up the movement of funds and put you at risk."}}, {"@type": "Question", "name": "Do you need access to my wallet or accounts?", "acceptedAnswer": {"@type": "Answer", "text": "No. We never need your seed phrase, private keys or passwords. Public wallet addresses and transaction IDs are enough to trace funds."}}, {"@type": "Question", "name": "How do I know you are not a recovery scam?", "acceptedAnswer": {"@type": "Answer", "text": "Check us independently. Our BBB profile shows accreditation since 2019 with an A+ rating. We never guarantee recovery, never ask for a fee to release funds and never ask for your seed phrase."}}, {"@type": "Question", "name": "What are the warning signs of a recovery scam?", "acceptedAnswer": {"@type": "Answer", "text": "Guaranteed results, fees or taxes to release your funds, requests for your seed phrase or remote access, pressure to pay quickly, and messages that claim to come from the FBI or another agency."}}, {"@type": "Question", "name": "Someone contacted me offering to recover my crypto. Is it real?", "acceptedAnswer": {"@type": "Answer", "text": "Be very careful. Unsolicited offers, especially ones that guarantee recovery or claim to be from a government agency, are a common follow-up scam aimed at people who were already scammed."}}, {"@type": "Question", "name": "Are you part of the FBI or the police?", "acceptedAnswer": {"@type": "Answer", "text": "No. We are a private investigations firm. We help you report to the authorities and give them evidence, but we do not act on their behalf."}}, {"@type": "Question", "name": "What do you do with my information?", "acceptedAnswer": {"@type": "Answer", "text": "We use it to review and work on your case. Read our privacy policy for the details."}}, {"@type": "Question", "name": "Who is Premier Consulting & Risk Management Group?", "acceptedAnswer": {"@type": "Answer", "text": "A Los Angeles investigations firm in business since 2019, BBB accredited with an A+ rating. Read more about us."}}, {"@type": "Question", "name": "What other services do you offer?", "acceptedAnswer": {"@type": "Answer", "text": "Private investigations, background checks, risk management and threat and fraud assessments for individuals and businesses. See our services."}}, {"@type": "Question", "name": "Where are you located and how do I reach you?", "acceptedAnswer": {"@type": "Answer", "text": "Our office is in Los Angeles, CA 90045-6726. Call +1 (352) 219-5364 or +1 (934) 201-3499, or email support@pcrmg.llc."}}]}</script>
+</section>
+<script>(()=>{
+const root = document.querySelector('.qb');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+root.id = 'faq-hub';
+const items = [...root.querySelectorAll('.qb-it')], grps = [...root.querySelectorAll('.qb-grp')], cats = [...root.querySelectorAll('.qb-cat')];
+const inp = root.querySelector('#qb-q'), clr = root.querySelector('.qb-x'), cnt = root.querySelector('.qb-count'), empty = root.querySelector('.qb-empty');
+items.forEach(it => { const qt = it.querySelector('.qb-qt'); it._q = qt.textContent; it._a = it.querySelector('.qb-a p').textContent.toLowerCase(); });
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+const toggle = (it, o) => { it.classList.toggle('open', o); it.querySelector('.qb-qb').setAttribute('aria-expanded', o); };
+items.forEach(it => it.querySelector('.qb-qb').addEventListener('click', () => toggle(it, !it.classList.contains('open'))));
+let cat = 'all';
+const run = () => { const q = inp.value.trim().toLowerCase(); clr.hidden = !q; let n = 0;
+  items.forEach(it => { const qt = it.querySelector('.qb-qt'), inQ = q && it._q.toLowerCase().includes(q), inA = q && it._a.includes(q);
+    const show = (cat === 'all' || it.dataset.c === cat) && (!q || inQ || inA); it.hidden = !show; if (show) n++;
+    qt.innerHTML = inQ ? esc(it._q).replace(new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'ig'), '<mark>$1</mark>') : esc(it._q);
+    if (q && show && inA && !inQ) toggle(it, true); });
+  grps.forEach(g => g.hidden = !g.querySelector('.qb-it:not([hidden])'));
+  empty.hidden = n > 0; root.querySelector('.qb-eq').textContent = '\u201c' + inp.value.trim() + '\u201d';
+  cnt.textContent = q || cat !== 'all' ? n + (n === 1 ? ' answer' : ' answers') + (q ? ' for \u201c' + inp.value.trim() + '\u201d' : '') : ''; };
+const setCat = c => { cat = c; cats.forEach(b => { const on = b.dataset.c === c; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); run(); };
+cats.forEach(b => b.addEventListener('click', () => { setCat(b.dataset.c); if (innerWidth > 960) root.querySelector('.qb-main').scrollIntoView({ behavior:'smooth', block:'start' }); }));
+let tm; inp.addEventListener('input', () => { clearTimeout(tm); tm = setTimeout(run, 120); });
+clr.addEventListener('click', () => { inp.value = ''; run(); inp.focus(); });
+addEventListener('pcrmg-faq', e => { const d = e.detail || {}; inp.value = d.q || ''; setCat(d.c || 'all'); });
+root.querySelectorAll('.qb-cp').forEach(b => b.addEventListener('click', () => { const u = location.href.split('#')[0] + '#' + b.dataset.id;
+  (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = 'Link copied'; setTimeout(() => b.textContent = 'Copy link to this answer', 1800); }, () => { location.hash = b.dataset.id; }); }));
+const deep = () => { const id = location.hash.slice(1); const it = id && document.getElementById(id); if (it && root.contains(it)) { setCat('all'); toggle(it, true); setTimeout(() => it.scrollIntoView({ block:'center' }), 200); } };
+deep(); addEventListener('hashchange', deep);
+const qs = new URLSearchParams(location.search).get('q'); if (qs) { inp.value = qs; run(); }
+})();</script>
+
+<!-- ===== 3. Myth or fact ===== -->
+<style>
+.qc{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qc *,.qc *::before,.qc *::after{box-sizing:border-box}
+.qc h2,.qc h3,.qc p,.qc ul,.qc li{margin:0;padding:0}.qc ul{list-style:none!important}.qc li::marker{content:none}
+.qc a{text-decoration:none!important}
+.qc-in{position:relative;max-width:1320px;margin:0 auto}
+.qc-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.qc-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.qc h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.qc h2 .qc-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qc-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.qc h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.qc-svg{display:block;width:100%;height:100%;overflow:visible}
+.qc-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.qc-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.qc-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.qc-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qc-cta:hover{background:#B92A22}.qc-cta:hover i{transform:translateX(3px)}
+.qc svg path,.qc-cta svg{vector-effect:none}
+.qc-cta svg,.qc-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qc a:focus-visible,.qc button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.qc-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.qc.in .qc-up{opacity:1;transform:none}
+.qc:not(.in) .qc-svg{visibility:hidden}
+.qc-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.qc-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.qc-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.qc{padding:76px 16px!important}.qc h2{font-size:40px}.qc-lead{font-size:16px}.qc h3{font-size:21px}
+.qc-end{flex-direction:column;align-items:stretch;padding:24px 20px}.qc-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.qc *{transition:none!important;animation:none!important}.qc-up{opacity:1;transform:none}}
+.qc button{all:unset;box-sizing:border-box;cursor:pointer}
+.qc button:focus-visible,.qc input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.qc{background:#12161B}
+.qc-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 60px;flex-wrap:wrap}.qc-top .qc-lead{max-width:26em}
+.qc .qc-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(40px,4vw,60px)}
+.qc .qc-fc{display:block;width:100%;height:290px;perspective:1400px;cursor:pointer}
+.qc-fi{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,.8,.2,1)}
+.qc-fc[aria-pressed="true"] .qc-fi{transform:rotateY(180deg)}
+.qc-fr,.qc-bk{position:absolute;inset:0;display:flex;flex-direction:column;padding:26px;border-radius:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.qc-fr{background:#181D24;border:1px solid rgba(255,255,255,.09)}
+.qc-fr::after{content:"";position:absolute;right:-40px;bottom:-60px;width:180px;height:200px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:radial-gradient(circle at 40% 40%,rgba(210,51,42,.25),transparent 70%)}
+.qc-fc:hover .qc-fr{border-color:rgba(255,90,78,.4)}
+.qc-bk{transform:rotateY(180deg);background:linear-gradient(150deg,#123224,#14191F 70%);border:1px solid rgba(63,203,126,.45)}
+.qc-tg{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;font:500 12px "Roboto Mono",monospace}
+.qc-tm{background:rgba(210,51,42,.16);color:#FF8A80}.qc-tm::before{content:"\2715";font-size:10px}
+.qc-tf{background:rgba(63,203,126,.16);color:#6FE3A4}.qc-tf::before{content:"\2713";font-size:11px}
+.qc-fr b{position:relative;margin-top:22px;font-size:25px;font-weight:800;line-height:1.18;letter-spacing:-.03em;color:#F2EEE6;text-decoration:line-through;text-decoration-color:rgba(255,90,78,.0);transition:text-decoration-color .4s}
+.qc-fc:hover .qc-fr b{text-decoration-color:rgba(255,90,78,.7)}
+.qc-ft{margin-top:20px;font-size:17px;line-height:1.6;color:#E7E2D8;font-weight:600}
+.qc-hint{position:relative;margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;color:#8F8A81}
+.qc-hint i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+.qc-hint svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qc-num{position:absolute;right:24px;top:24px;font:500 12px "Roboto Mono",monospace;color:#5E636B}
+.qc-dots{display:none}
+@media (max-width:1080px){.qc .qc-cards{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.qc .qc-cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:32px -16px 0;padding:0 16px 4px;scrollbar-width:none}.qc-cards::-webkit-scrollbar{display:none}
+.qc-cards li{flex:0 0 84%;scroll-snap-align:center}.qc .qc-fc{height:300px}.qc-fr b{font-size:23px}
+.qc-dots{display:flex;justify-content:center;gap:6px;margin-top:18px}.qc-dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.2);transition:background-color .3s,width .3s}.qc-dots i.on{width:22px;border-radius:4px;background:#FF5A4E}}
+</style>
+<section class="qc" id="myths" aria-labelledby="qc-title">
+<div class="qc-in"><div class="qc-top qc-up"><div><span class="qc-kick">Myth or fact</span><h2 id="qc-title">What people get <span class="qc-o">wrong.</span></h2></div><p class="qc-lead">Six things scam victims are often told, and what is actually true. Tap a card to flip it.</p></div><ul class="qc-cards"><li class="qc-up" style="--d:0.05s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>Crypto can&rsquo;t be traced.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">01</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">Most blockchains are public ledgers. Every transfer is recorded permanently, which is exactly what makes tracing possible.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li><li class="qc-up" style="--d:0.11s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>Someone can reverse the transaction for me.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">02</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">Blockchain transfers can&rsquo;t be reversed. Funds come back only when an exchange, a token issuer or a court acts.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li><li class="qc-up" style="--d:0.17s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>Paying a &ldquo;release fee&rdquo; will unlock my funds.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">03</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">No real platform or agency charges a fee to release stolen funds. A request like that is a second scam.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li><li class="qc-up" style="--d:0.23s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>A mixer makes funds impossible to follow.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">04</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">Mixers make tracing harder, not always impossible. An honest report says exactly where certainty ends.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li><li class="qc-up" style="--d:0.29s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>Reporting to the police is pointless.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">05</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">Exchanges and courts usually need an official report before they act. Your IC3 and police reports are the record they rely on.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li><li class="qc-up" style="--d:0.35s"><button class="qc-fc" type="button" aria-pressed="false"><span class="qc-fi"><span class="qc-fr"><span class="qc-tg qc-tm">Myth</span><b>A firm that promises 100% recovery is the safest choice.</b><span class="qc-hint">Tap to see the fact <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></span><span class="qc-num">06</span></span><span class="qc-bk"><span class="qc-tg qc-tf">Fact</span><span class="qc-ft">No one can guarantee recovery. A promise like that is one of the clearest warning signs of a recovery scam.</span><span class="qc-hint">Tap to flip back</span></span></span></button></li></ul><div class="qc-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.qc');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+root.querySelectorAll('.qc-fc').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true')));
+const ul = root.querySelector('.qc-cards'), dots = [...root.querySelectorAll('.qc-dots i')];
+const sd = () => { const w = ul.firstElementChild.offsetWidth + 12, i = Math.round(ul.scrollLeft / w); dots.forEach((d, k) => d.classList.toggle('on', k === i)); };
+ul.addEventListener('scroll', sd, { passive:true }); sd();
+})();</script>
+
+<!-- ===== 4. Scam or legit quiz ===== -->
+<style>
+.qd{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qd *,.qd *::before,.qd *::after{box-sizing:border-box}
+.qd h2,.qd h3,.qd p,.qd ul,.qd li{margin:0;padding:0}.qd ul{list-style:none!important}.qd li::marker{content:none}
+.qd a{text-decoration:none!important}
+.qd-in{position:relative;max-width:1320px;margin:0 auto}
+.qd-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.qd-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.qd h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.qd h2 .qd-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qd-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.qd h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.qd-svg{display:block;width:100%;height:100%;overflow:visible}
+.qd-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.qd-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.qd-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.qd-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qd-cta:hover{background:#B92A22}.qd-cta:hover i{transform:translateX(3px)}
+.qd svg path,.qd-cta svg{vector-effect:none}
+.qd-cta svg,.qd-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qd a:focus-visible,.qd button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.qd-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.qd.in .qd-up{opacity:1;transform:none}
+.qd:not(.in) .qd-svg{visibility:hidden}
+.qd-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.qd-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.qd-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.qd{padding:76px 16px!important}.qd h2{font-size:40px}.qd-lead{font-size:16px}.qd h3{font-size:21px}
+.qd-end{flex-direction:column;align-items:stretch;padding:24px 20px}.qd-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.qd *{transition:none!important;animation:none!important}.qd-up{opacity:1;transform:none}}
+.qd button{all:unset;box-sizing:border-box;cursor:pointer}
+.qd button:focus-visible,.qd input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.qd-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.qd-l .qd-lead{margin-top:22px!important}
+.qd-score{display:flex;align-items:center;gap:20px;margin-top:36px}
+.qd-score svg{width:110px;height:110px;transform:rotate(-90deg)}
+.qd-sbg{fill:none;stroke:rgba(255,255,255,.08);stroke-width:9}
+.qd-sfg{fill:none;stroke:#3FCB7E;stroke-width:9;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .8s cubic-bezier(.3,.8,.2,1)}
+.qd-score b{display:block;font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1}.qd-sn{color:#3FCB7E}
+.qd-sl{font:500 12px "Roboto Mono",monospace;color:#8F8A81}
+.qd-prog{display:flex;gap:6px;margin-bottom:14px}.qd-prog i{flex:1;height:4px;border-radius:4px;background:rgba(255,255,255,.1);transition:background-color .4s}
+.qd-prog i.ok{background:#3FCB7E}.qd-prog i.no{background:#FF5A4E}.qd-prog i.cur{background:rgba(255,255,255,.45)}
+.qd-stack{position:relative}
+.qd-q,.qd-end2{padding:26px;border-radius:26px;background:#161B21;border:1px solid rgba(255,255,255,.1);box-shadow:0 30px 60px -40px rgba(0,0,0,.9);animation:qd-in .6s cubic-bezier(.2,.7,.2,1)}
+.qd-q[hidden],.qd-end2[hidden],.qd-fb[hidden]{display:none!important}
+@keyframes qd-in{from{opacity:0;transform:translateY(18px) scale(.98)}}
+.qd-ph{display:flex;justify-content:space-between;align-items:center;font:500 12px "Roboto Mono",monospace;color:#8F8A81}
+.qd-ch{display:inline-flex;align-items:center;gap:8px}.qd-ch::before{content:"";width:7px;height:7px;border-radius:50%;background:#8F8A81}
+.qd-msg{display:flex;gap:14px;margin-top:20px}
+.qd-av{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#262C35;font-weight:800;color:#D9D4CB}
+.qd-msg b{display:block;font-size:14px;color:#B4AFA5}
+.qd-msg p{margin-top:6px!important;padding:16px 18px;border-radius:4px 18px 18px 18px;background:#222830;font-size:17px;line-height:1.55;color:#F2EEE6}
+.qd-ans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.qd .qd-b{display:grid;place-items:center;height:56px;border-radius:16px;font-size:16px;font-weight:800;border:1.5px solid rgba(255,255,255,.14);transition:background-color .25s,border-color .25s,transform .2s}
+.qd .qd-b:hover{transform:translateY(-2px)}
+.qd .qd-bs:hover{border-color:#FF5A4E;background:rgba(210,51,42,.12)}.qd .qd-bl:hover{border-color:#3FCB7E;background:rgba(63,203,126,.1)}
+.qd .qd-b[disabled]{pointer-events:none;opacity:.45}.qd .qd-b.pick{opacity:1}
+.qd .qd-bs.pick{background:#D2332A;border-color:#D2332A;color:#fff}.qd .qd-bl.pick{background:#2BA866;border-color:#2BA866;color:#fff}
+.qd-fb{margin-top:18px;padding:18px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);animation:qd-in .45s ease}
+.qd-res{display:flex;align-items:center;gap:8px;font-size:16px}.qd-res.ok{color:#6FE3A4}.qd-res.no{color:#FF8A80}
+.qd-fb p{margin-top:6px!important;font-size:15px;line-height:1.6;color:#C9C4BA}
+.qd .qd-nx,.qd .qd-again{display:inline-flex;align-items:center;gap:10px;margin-top:14px;font-weight:800;font-size:15px;color:#F2EEE6}
+.qd-nx i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#D2332A}.qd-nx svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qd-end2{text-align:left}.qd-big{display:block;font-size:30px;font-weight:800;letter-spacing:-.03em}.qd-ew{margin:10px 0 22px!important;color:#C9C4BA;font-size:16px;line-height:1.6}
+.qd-eb{display:flex;flex-wrap:wrap;align-items:center;gap:18px}.qd .qd-again{margin:0;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:960px){.qd-g{grid-template-columns:1fr}.qd-score{margin-top:26px}.qd-score svg{width:80px;height:80px}.qd-score b{font-size:30px}}
+@media (max-width:860px){.qd-q,.qd-end2{padding:20px}.qd-msg p{font-size:16px}.qd-eb .qd-cta{width:100%;justify-content:space-between}}
+</style>
+<section class="qd" id="scam-quiz" aria-labelledby="qd-title">
+<div class="qd-in"><div class="qd-g"><div class="qd-l qd-up"><span class="qd-kick">Test yourself</span><h2 id="qd-title">Scam or <span class="qd-o">legit?</span></h2><p class="qd-lead">After a scam, victims are often targeted again by fake &ldquo;recovery&rdquo; offers. Read each message and decide. Five messages, under a minute.</p><div class="qd-score"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="qd-sbg"/><circle cx="60" cy="60" r="52" class="qd-sfg" pathLength="100"/></svg><div><b><span class="qd-sn">0</span>/5</b><span class="qd-sl">correct so far</span></div></div></div><div class="qd-r qd-up" style="--d:.1s"><div class="qd-prog" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="qd-stack"><article class="qd-q" data-a="scam" aria-label="Message 1 of 5"><div class="qd-ph"><span class="qd-ch">Telegram</span><span class="qd-n">1/5</span></div><div class="qd-msg"><span class="qd-av" aria-hidden="true">C</span><div><b>Crypto Recovery Agent</b><p>We located your stolen BTC. Pay the 12% recovery tax today and we release it to your wallet within 24 hours.</p></div></div><div class="qd-ans"><button class="qd-b qd-bs" type="button" data-v="scam">Scam</button><button class="qd-b qd-bl" type="button" data-v="legit">Looks legit</button></div><div class="qd-fb" hidden><b class="qd-res"></b><p>Scam. No one charges a tax or fee to release stolen funds, and real investigators do not contact victims out of the blue.</p><button class="qd-nx" type="button">Next message <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></article><article class="qd-q" data-a="legit" hidden aria-label="Message 2 of 5"><div class="qd-ph"><span class="qd-ch">Email</span><span class="qd-n">2/5</span></div><div class="qd-msg"><span class="qd-av" aria-hidden="true">C</span><div><b>Case investigator</b><p>Before we start, we will send you a written quote. We cannot promise recovery, but we will show you exactly what the blockchain shows.</p></div></div><div class="qd-ans"><button class="qd-b qd-bs" type="button" data-v="scam">Scam</button><button class="qd-b qd-bl" type="button" data-v="legit">Looks legit</button></div><div class="qd-fb" hidden><b class="qd-res"></b><p>Good signs. A written quote up front and an honest &ldquo;no promises&rdquo; are what a real firm sounds like. Still check them on BBB before you pay.</p><button class="qd-nx" type="button">Next message <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></article><article class="qd-q" data-a="scam" hidden aria-label="Message 3 of 5"><div class="qd-ph"><span class="qd-ch">Text message</span><span class="qd-n">3/5</span></div><div class="qd-msg"><span class="qd-av" aria-hidden="true">F</span><div><b>FBI Asset Recovery</b><p>Your claim is approved. To verify your wallet, reply with your 12-word recovery phrase.</p></div></div><div class="qd-ans"><button class="qd-b qd-bs" type="button" data-v="scam">Scam</button><button class="qd-b qd-bl" type="button" data-v="legit">Looks legit</button></div><div class="qd-fb" hidden><b class="qd-res"></b><p>Scam. No agency, exchange or investigator will ever ask for your recovery phrase. Anyone who has it can empty your wallet.</p><button class="qd-nx" type="button">Next message <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></article><article class="qd-q" data-a="legit" hidden aria-label="Message 4 of 5"><div class="qd-ph"><span class="qd-ch">In-app help center</span><span class="qd-n">4/5</span></div><div class="qd-msg"><span class="qd-av" aria-hidden="true">E</span><div><b>Exchange support</b><p>We have received your report. Please share the transaction ID and your police report number so we can review the transfer.</p></div></div><div class="qd-ans"><button class="qd-b qd-bs" type="button" data-v="scam">Scam</button><button class="qd-b qd-bl" type="button" data-v="legit">Looks legit</button></div><div class="qd-fb" hidden><b class="qd-res"></b><p>Good signs. It came through the exchange&rsquo;s own app and asks only for a transaction ID and report number, never passwords or keys.</p><button class="qd-nx" type="button">Next message <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></article><article class="qd-q" data-a="scam" hidden aria-label="Message 5 of 5"><div class="qd-ph"><span class="qd-ch">Instagram DM</span><span class="qd-n">5/5</span></div><div class="qd-msg"><span class="qd-av" aria-hidden="true">S</span><div><b>Stranger</b><p>I got all my money back with this hacker. He guarantees 100% recovery in 48 hours. DM him now before he is fully booked!</p></div></div><div class="qd-ans"><button class="qd-b qd-bs" type="button" data-v="scam">Scam</button><button class="qd-b qd-bl" type="button" data-v="legit">Looks legit</button></div><div class="qd-fb" hidden><b class="qd-res"></b><p>Scam. Guarantees, &ldquo;hackers&rdquo; and pressure to act fast are classic recovery-scam signs. Many of these accounts are run by the same scammers.</p><button class="qd-nx" type="button">See my result <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button></div></article><article class="qd-end2" hidden><b class="qd-big"></b><p class="qd-ew"></p><div class="qd-eb"><a class="qd-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Talk to an investigator <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><button class="qd-again" type="button">Try again</button></div></article></div></div></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.qd');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const qs = [...root.querySelectorAll('.qd-q')], bars = [...root.querySelectorAll('.qd-prog i')], end = root.querySelector('.qd-end2');
+const sfg = root.querySelector('.qd-sfg'), sn = root.querySelector('.qd-sn'); let score = 0, idx = 0;
+const show = i => { qs.forEach((q, k) => q.hidden = k !== i); end.hidden = i < qs.length; bars.forEach((b, k) => b.classList.toggle('cur', k === i && !b.classList.contains('ok') && !b.classList.contains('no'))); };
+const RES = [[0, 'Keep this page handy.', 'Recovery scammers are convincing. Before you trust any offer, check the company on BBB, and never pay a fee to release funds.'],
+  [3, 'Good instincts.', 'You spotted most of them. The rule to remember: no one honest asks for your recovery phrase or a fee to release funds.'],
+  [5, 'Perfect score.', 'You know the warning signs. If you need help with a real case, talk to an investigator who will not promise what no one can.']];
+qs.forEach((q, i) => { const fb = q.querySelector('.qd-fb'), res = q.querySelector('.qd-res');
+  q.querySelectorAll('.qd-b').forEach(b => b.addEventListener('click', () => { const ok = b.dataset.v === q.dataset.a; if (ok) score++;
+    q.querySelectorAll('.qd-b').forEach(x => { x.disabled = true; }); b.classList.add('pick');
+    res.className = 'qd-res ' + (ok ? 'ok' : 'no'); res.textContent = ok ? 'Correct' : 'Not quite';
+    fb.hidden = false; bars[i].classList.remove('cur'); bars[i].classList.add(ok ? 'ok' : 'no');
+    sn.textContent = score; sfg.style.strokeDashoffset = 100 - score / qs.length * 100; q.querySelector('.qd-nx').focus({ preventScroll:true }); }));
+  q.querySelector('.qd-nx').addEventListener('click', () => { idx = i + 1; show(idx);
+    if (idx >= qs.length) { const r = RES.filter(x => score >= x[0]).pop(); end.querySelector('.qd-big').textContent = score + ' out of ' + qs.length + '. ' + r[1]; end.querySelector('.qd-ew').textContent = r[2]; } }); });
+root.querySelector('.qd-again').addEventListener('click', () => { score = 0; sn.textContent = 0; sfg.style.strokeDashoffset = 100; bars.forEach(b => b.className = '');
+  qs.forEach(q => { q.querySelector('.qd-fb').hidden = true; q.querySelectorAll('.qd-b').forEach(x => { x.disabled = false; x.classList.remove('pick'); }); }); idx = 0; show(0); });
+show(0);
+})();</script>
+
+<!-- ===== 5. How to read a transaction ===== -->
+<style>
+.qe{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qe *,.qe *::before,.qe *::after{box-sizing:border-box}
+.qe h2,.qe h3,.qe p,.qe ul,.qe li{margin:0;padding:0}.qe ul{list-style:none!important}.qe li::marker{content:none}
+.qe a{text-decoration:none!important}
+.qe-in{position:relative;max-width:1320px;margin:0 auto}
+.qe-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.qe-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.qe h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.qe h2 .qe-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qe-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.qe h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.qe-svg{display:block;width:100%;height:100%;overflow:visible}
+.qe-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.qe-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.qe-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.qe-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qe-cta:hover{background:#B92A22}.qe-cta:hover i{transform:translateX(3px)}
+.qe svg path,.qe-cta svg{vector-effect:none}
+.qe-cta svg,.qe-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qe a:focus-visible,.qe button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.qe-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.qe.in .qe-up{opacity:1;transform:none}
+.qe:not(.in) .qe-svg{visibility:hidden}
+.qe-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.qe-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.qe-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.qe{padding:76px 16px!important}.qe h2{font-size:40px}.qe-lead{font-size:16px}.qe h3{font-size:21px}
+.qe-end{flex-direction:column;align-items:stretch;padding:24px 20px}.qe-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.qe *{transition:none!important;animation:none!important}.qe-up{opacity:1;transform:none}}
+.qe button{all:unset;box-sizing:border-box;cursor:pointer}
+.qe button:focus-visible,.qe input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+.qe-head{max-width:780px}.qe-head .qe-lead{margin-top:20px!important}
+.qe-g{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(36px,5vw,80px);align-items:center;margin-top:clamp(40px,4vw,64px)}
+.qe-tx{border-radius:24px;background:#F2EEE6;color:#1A1E24;box-shadow:0 40px 80px -40px rgba(0,0,0,.95),0 0 0 1px rgba(255,255,255,.08);overflow:hidden;transform:perspective(1600px) rotateY(6deg) rotateX(2deg);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.qe-tx:hover{transform:none}
+.qe-txh{display:flex;align-items:center;gap:16px;padding:14px 20px;background:#E4DED3;border-bottom:1px solid rgba(15,18,22,.08)}
+.qe-txh span{display:flex;gap:6px}.qe-txh i{width:10px;height:10px;border-radius:50%;background:#C9C2B4}.qe-txh i:first-child{background:#E46A5F}
+.qe-txh em{font:500 12px "Roboto Mono",monospace;color:#6E695F;font-style:normal}
+.qe-tx dl{margin:0;padding:8px 0}
+.qe-row{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid rgba(15,18,22,.07);transition:background-color .3s}
+.qe-row:last-child{border-bottom:0}
+.qe-row.on{background:rgba(210,51,42,.1)}
+.qe-row dt{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700;color:#5E5A53}
+.qe-row dd{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:15px}
+.qe-pin{flex:none;display:grid;place-items:center;width:26px;height:28px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#1A1E24;color:#fff;font:500 12px "Roboto Mono",monospace;transition:background-color .3s,transform .3s}
+.qe-row.on .qe-pin,.qe-fx.on .qe-pin{background:#D2332A;transform:scale(1.12)}
+.qe-mono{font:500 14px "Roboto Mono",monospace;color:#1A1E24}.qe-dim{color:#8A847A}
+.qe .qe-cpy{font:500 11px "Roboto Mono",monospace;padding:3px 8px;border-radius:6px;background:rgba(15,18,22,.08);color:#5E5A53;cursor:default}
+.qe-ok{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:rgba(43,168,102,.14);color:#1F8A52;font-weight:800;font-size:13px}
+.qe-ok::before{content:"";width:7px;height:7px;border-radius:50%;background:#2BA866}
+.qe-lb{padding:3px 9px;border-radius:999px;background:rgba(15,18,22,.07);font-size:12.5px;font-weight:700;color:#5E5A53}.qe-lr{background:rgba(210,51,42,.12);color:#B92A22}
+.qe-amt{font-size:22px;font-weight:800;letter-spacing:-.02em}.qe-tok{padding:3px 9px;border-radius:6px;background:#26A17B;color:#fff;font-size:12.5px;font-weight:800}
+.qe .qe-fl{display:grid;gap:8px;padding:0;margin:0}
+.qe .qe-fx{display:flex;gap:14px;width:100%;padding:14px 16px;border-radius:16px;border:1px solid transparent;transition:background-color .3s,border-color .3s}
+.qe .qe-fx:hover,.qe .qe-fx.on{background:#161B21;border-color:rgba(255,90,78,.35)}
+.qe-fx .qe-pin{background:#232931;margin-top:2px}
+.qe-fx b{display:block;font-size:17px;font-weight:800;color:#F2EEE6}.qe-fx em{display:block;margin-top:4px;font-style:normal;font-size:14.5px;line-height:1.55;color:#9C978D}
+.qe-gl{margin-top:clamp(56px,6vw,90px);padding-top:clamp(36px,4vw,52px);border-top:1px solid rgba(255,255,255,.08);display:grid;grid-template-columns:260px 1fr;gap:clamp(28px,4vw,64px)}
+.qe-glh p{margin-top:8px!important;font-size:15px;color:#8F8A81;line-height:1.55}
+.qe-terms{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;margin:0}
+.qe-terms>div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.qe-terms dt{display:flex;align-items:center;gap:10px;font-size:16.5px;font-weight:800;color:#F2EEE6}
+.qe-terms dt::before{content:"";width:8px;height:9px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.qe-terms dd{margin:5px 0 0 18px;font-size:14.5px;line-height:1.55;color:#9C978D}
+@media (max-width:1080px){.qe-g{grid-template-columns:1fr}.qe-tx{transform:none}}
+@media (max-width:860px){.qe-row{grid-template-columns:1fr;gap:6px;padding:12px 16px}.qe-mono{font-size:13px}.qe-txh em{font-size:11px}
+.qe-gl{grid-template-columns:1fr;gap:12px}.qe-terms{grid-template-columns:1fr}.qe .qe-fx{padding:12px}}
+</style>
+<section class="qe" id="read-a-transaction" aria-labelledby="qe-title">
+<div class="qe-in"><header class="qe-head qe-up"><span class="qe-kick">Know the terms</span><h2 id="qe-title">How to read a <span class="qe-o">transaction.</span></h2><p class="qe-lead">Your wallet or exchange keeps a record of every transfer. These six details are what we need to trace your funds. Hover or tap a number to see what each one means.</p></header><div class="qe-g"><div class="qe-l qe-up" style="--d:.1s"><div class="qe-tx"><div class="qe-txh"><span><i></i><i></i><i></i></span><em>Sample transaction, shown on a blockchain explorer</em></div><dl><div class="qe-row" data-k="0"><dt><span class="qe-pin">1</span>TXID</dt><dd><span class="qe-mono">7f3c9a1e…e91a4b02</span><button class="qe-cpy" type="button" tabindex="-1" aria-hidden="true">copy</button></dd></div><div class="qe-row" data-k="1"><dt><span class="qe-pin">2</span>Status</dt><dd><span class="qe-ok">Success</span><span class="qe-mono qe-dim">19 confirmations</span></dd></div><div class="qe-row" data-k="2"><dt><span class="qe-pin">3</span>Time</dt><dd><span class="qe-mono">2026-03-14 09:42:17 UTC</span></dd></div><div class="qe-row" data-k="3"><dt><span class="qe-pin">4</span>From</dt><dd><span class="qe-mono">TQ7x…9fKp</span><span class="qe-lb">Your wallet</span></dd></div><div class="qe-row" data-k="4"><dt><span class="qe-pin">5</span>To</dt><dd><span class="qe-mono">TLa2…m4Zq</span><span class="qe-lb qe-lr">Scammer&rsquo;s address</span></dd></div><div class="qe-row" data-k="5"><dt><span class="qe-pin">6</span>Amount</dt><dd><b class="qe-amt">12,500.00</b><span class="qe-tok">USDT</span><span class="qe-mono qe-dim">TRC-20</span></dd></div></dl></div></div><ol class="qe-fl"><li class="qe-up" style="--d:0.10s"><button class="qe-fx" type="button" data-k="0"><span class="qe-pin">1</span><span><b>Transaction ID</b><em>The unique code for one transfer. Send us one for every payment you made; it lets anyone look the transfer up.</em></span></button></li><li class="qe-up" style="--d:0.15s"><button class="qe-fx" type="button" data-k="1"><span class="qe-pin">2</span><span><b>Status and confirmations</b><em>Shows the transfer went through. Once confirmed, it cannot be cancelled or reversed.</em></span></button></li><li class="qe-up" style="--d:0.20s"><button class="qe-fx" type="button" data-k="2"><span class="qe-pin">3</span><span><b>Date and time</b><em>When the transfer was recorded, usually in UTC. Match it to your own payment records.</em></span></button></li><li class="qe-up" style="--d:0.25s"><button class="qe-fx" type="button" data-k="3"><span class="qe-pin">4</span><span><b>From address</b><em>The wallet the crypto left. In your first payment, this is your wallet or your exchange.</em></span></button></li><li class="qe-up" style="--d:0.30s"><button class="qe-fx" type="button" data-k="4"><span class="qe-pin">5</span><span><b>To address</b><em>Where the crypto went. This is the address the scammer gave you, and where tracing starts.</em></span></button></li><li class="qe-up" style="--d:0.35s"><button class="qe-fx" type="button" data-k="5"><span class="qe-pin">6</span><span><b>Amount and token</b><em>How much moved and which coin or token, for example USDT on the Tron network.</em></span></button></li></ol></div><div class="qe-gl qe-up"><div class="qe-glh"><h3>Glossary</h3><p>Words you will see in your case and in our report.</p></div><dl class="qe-terms"><div><dt>Blockchain</dt><dd>A public record of every transfer on a network, which anyone can read and no one can edit.</dd></div><div><dt>Wallet address</dt><dd>A string of letters and numbers that receives crypto, like an account number.</dd></div><div><dt>Seed phrase</dt><dd>The 12 or 24 secret words that control a wallet. Never share it with anyone.</dd></div><div><dt>Exchange</dt><dd>A company where people buy, sell and hold crypto. Many verify their users’ identity.</dd></div><div><dt>KYC</dt><dd>“Know your customer”: the identity checks regulated exchanges do on their users.</dd></div><div><dt>Stablecoin</dt><dd>A token pegged to a currency, such as USDT or USDC pegged to the US dollar.</dd></div><div><dt>Hop</dt><dd>One transfer in a chain of transfers. Scammers often move funds through many hops.</dd></div><div><dt>Mixer</dt><dd>A service that pools and shuffles crypto from many users to hide where it came from.</dd></div><div><dt>Bridge</dt><dd>A service that moves crypto from one blockchain to another.</dd></div><div><dt>IC3</dt><dd>The FBI’s Internet Crime Complaint Center, where US victims report online fraud.</dd></div></dl></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.qe');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const rows = [...root.querySelectorAll('.qe-row')], fx = [...root.querySelectorAll('.qe-fx')]; let lock = -1, t = 0, cyc = 0;
+const on = k => { rows.forEach((r, i) => r.classList.toggle('on', i === k)); fx.forEach((f, i) => f.classList.toggle('on', i === k)); };
+fx.forEach((f, i) => { f.addEventListener('pointerenter', () => on(i)); f.addEventListener('focus', () => on(i)); f.addEventListener('click', () => { lock = i; clearInterval(t); on(i); }); });
+rows.forEach((r, i) => r.addEventListener('pointerenter', () => on(i)));
+root.querySelector('.qe-g').addEventListener('pointerleave', () => on(lock));
+new IntersectionObserver(es => { if (es[0].isIntersecting && !t && lock < 0 && !matchMedia('(prefers-reduced-motion:reduce)').matches) t = setInterval(() => { if (lock < 0) on(cyc++ % rows.length); }, 2400); }, { threshold:.4 }).observe(root.querySelector('.qe-g'));
+})();</script>
+
+<!-- ===== 6. Final CTA ===== -->
+<style>
+.qf{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.qf *,.qf *::before,.qf *::after{box-sizing:border-box}
+.qf h2,.qf h3,.qf p{margin:0;padding:0}
+.qf a{text-decoration:none!important}
+.qf-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.qf h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.qf-lead{margin-top:18px!important;color:#B4AFA5;font-size:18px;line-height:1.6;max-width:34em}
+.qf-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.qf-cta,.qf-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s,color .25s}
+.qf-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.qf-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.qf-cta:hover{background:#B92A22}.qf-cta:hover i{transform:translateX(3px)}
+.qf-ghost{padding:0 26px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}
+.qf-ghost:hover{border-color:#F2EEE6}
+.qf-cta svg,.qf-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.qf-cta:focus-visible,.qf-ghost:focus-visible,.qf-c:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.qf-c{display:flex;align-items:center;gap:16px;min-width:0;color:#F2EEE6!important}
+.qf-hx{position:relative;flex:none;width:52px;height:52px;display:grid;place-items:center;color:#FF5A4E}
+.qf-hx::before{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(210,51,42,.16);transition:background .3s}
+.qf-hx svg{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:color .3s}
+.qf-c:hover .qf-hx::before{background:linear-gradient(160deg,#FF5A4E,#A8241D)}.qf-c:hover .qf-hx{color:#fff}
+.qf-ct{display:flex;flex-direction:column;gap:4px;min-width:0}
+.qf-ct small{font:500 12.5px "Roboto Mono",monospace;color:#A9A49A;letter-spacing:.04em}
+.qf-ct b{font-size:clamp(16px,1.3vw,19px);font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.qf-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.qf.in .qf-rv{opacity:1;transform:none}
+
+.qf-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(600px 500px at 75% 50%,rgba(210,51,42,.16),transparent 70%)}
+.qf-card{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border-radius:32px;overflow:hidden;
+  background:linear-gradient(180deg,#1A1F26,#13161B);border:1px solid rgba(255,255,255,.08);box-shadow:0 50px 100px -50px rgba(0,0,0,.9)}
+.qf-l{padding:clamp(40px,5vw,72px)}
+.qf-r{position:relative;padding:clamp(32px,4vw,56px);background:linear-gradient(150deg,#D2332A,#8E1F19);display:flex;flex-direction:column;justify-content:center;gap:8px}
+.qf-r::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.qf-r h3{position:relative;font:500 13px "Roboto Mono",monospace;letter-spacing:.06em;color:rgba(255,255,255,.75);margin-bottom:10px!important}
+.qf-r .qf-c{position:relative;padding:18px;border-radius:18px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.14);transition:background-color .3s}
+.qf-r .qf-c:hover{background:rgba(0,0,0,.28)}
+.qf-r .qf-hx{color:#fff}.qf-r .qf-hx::before{background:rgba(255,255,255,.16)}
+.qf-r .qf-c:hover .qf-hx::before{background:#fff}.qf-r .qf-c:hover .qf-hx{color:#B92A22}
+.qf-r .qf-ct small{color:rgba(255,255,255,.72)}
+.qf-go{margin-left:auto;flex:none;width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.7;transition:transform .3s}
+.qf-r .qf-c:hover .qf-go{transform:translateX(3px);opacity:1}
+.qf-note{display:flex;align-items:center;gap:10px;margin-top:28px!important;color:#A9A49A;font-size:15px}
+.qf-note::before{content:"";width:8px;height:8px;border-radius:50%;background:#3FCB7E;box-shadow:0 0 0 4px rgba(63,203,126,.18)}
+@media (max-width:980px){.qf-card{grid-template-columns:1fr}}
+@media (max-width:860px){.qf-card{border-radius:24px}.qf-l{padding:34px 22px}.qf-r{padding:26px 16px}.qf-r .qf-c{padding:14px}}
+
+@media (max-width:860px){
+.qf{padding:68px 16px!important}
+.qf h2{font-size:38px}
+.qf-lead{font-size:16.5px}
+.qf-btns{flex-direction:column;margin-top:26px}
+.qf-cta,.qf-ghost{width:100%;justify-content:space-between}
+.qf-ghost{justify-content:center}
+.qf-hx{width:46px;height:46px}
+}
+@media (prefers-reduced-motion:reduce){.qf *{transition:none!important;animation:none!important}.qf-rv{opacity:1;transform:none}}
+</style>
+<section class="qf" id="faq-cta" aria-labelledby="qf-title">
+<div class="qf-floor" aria-hidden="true"></div>
+<div class="qf-glow" aria-hidden="true"></div><div class="qf-card qf-rv"><div class="qf-l"><h2 id="qf-title">Still have a question? Ask an investigator.</h2><p class="qf-lead">Tell us what happened. We review your case and explain what can be traced, what it costs and what to expect, with no false promises.</p><div class="qf-btns"><a class="qf-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div><p class="qf-note">Your information stays confidential.</p></div><div class="qf-r"><h3>Contact an investigator</h3><a class="qf-c" href="tel:+13522195364"><span class="qf-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="qf-ct"><small>Call us</small><b>+1 (352) 219-5364</b></span><svg class="qf-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="qf-c" href="tel:+19342013499"><span class="qf-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="qf-ct"><small>Call us</small><b>+1 (934) 201-3499</b></span><svg class="qf-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="qf-c" href="mailto:support@pcrmg.llc"><span class="qf-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="qf-ct"><small>Email us</small><b>support@pcrmg.llc</b></span><svg class="qf-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="qf-c" href="https://www.google.com/maps/search/?api=1&query=Los+Angeles%2C+CA+90045-6726" target="_blank" rel="noopener"><span class="qf-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="qf-ct"><small>Office</small><b>Los Angeles, CA 90045-6726</b></span><svg class="qf-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.qf'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); return; }
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.1 }).observe(r);
+  const s = r.querySelector('svg[viewBox="0 0 400 400"]');
+  if (s && s.pauseAnimations) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations())).observe(s);
+})();
+</script>
+
+<!-- ===== Elementor HTML block: paste to here ===== -->

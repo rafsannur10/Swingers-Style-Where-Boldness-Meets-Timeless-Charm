@@ -21,4 +21,6 @@ bundle('pcrmg-contact-page-all.txt', 'Contact page', [('Hero', 'pcrmg-contact-he
 bundle('pcrmg-recovery-process-page-all.txt', 'Recovery process page', [('Hero', 'pcrmg-recovery-hero.txt'), ('The six steps', 'pcrmg-recovery-steps.txt'),
        ('The first 72 hours', 'pcrmg-recovery-first-72-hours.txt'), ('Where the trail can lead', 'pcrmg-recovery-outcomes.txt'), ('Get your case ready', 'pcrmg-recovery-checklist.txt'),
        ('FAQ', 'pcrmg-recovery-faq.txt'), ('Final CTA', 'pcrmg-recovery-cta.txt')])
+bundle('pcrmg-faq-page-all.txt', 'FAQ page', [('Hero', 'pcrmg-faq-hero.txt'), ('All questions', 'pcrmg-faq-questions.txt'), ('Myth or fact', 'pcrmg-faq-myths.txt'),
+       ('Scam or legit quiz', 'pcrmg-faq-quiz.txt'), ('How to read a transaction', 'pcrmg-faq-transaction.txt'), ('Final CTA', 'pcrmg-faq-cta.txt')])
 print('ok')
