@@ -7,6 +7,7 @@ def url(p): return SITE + p
 CONTACT = url('/contact-crypto-scam-recovery/')
 SERVICES_URL = url('/cryptocurrency-scam-recovery-services/')
 TEL, PHONE, EMAIL = 'tel:+13522195364', '+1 (352) 219-5364', 'support@pcrmg.llc'
+TEL2, PHONE2 = 'tel:+19342013499', '+1 (934) 201-3499'
 ADDR1, ADDR2 = 'Los Angeles, CA', '<span style="white-space:nowrap">90045-6726</span>'
 BBB = 'https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734'
 HEX = 'polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%)'
@@ -76,6 +77,7 @@ R.querySelectorAll('[data-top]').forEach(b => b.addEventListener('click', e => {
 
 def contact_block():
     return (f'<div class="P-ct"><a href="{TEL}">{I_PHONE}<span><small>Call</small>{PHONE}</span></a>'
+            f'<a href="{TEL2}">{I_PHONE}<span><small>Call</small>{PHONE2}</span></a>'
             f'<a href="mailto:{EMAIL}">{I_MAIL}<span><small>Email</small>{EMAIL}</span></a>'
             f'<div>{I_PIN}<span><small>Office</small>{ADDR1} {ADDR2}</span></div></div>')
 def bbb_card():
@@ -211,7 +213,7 @@ HTML_C = f"""<div class="P-in">
   <div class="P-card">
     <svg class="P-hx" viewBox="0 0 200 230" aria-hidden="true"><path d="M100 4 196 59v112l-96 55-96-55V59z"/><path d="M100 44 161 79v72l-61 35-61-35V79z"/><path d="M100 84 126 99v32l-26 15-26-15V99z"/></svg>
     <div class="P-ct1"><span class="P-k">Case review</span><h2 class="P-h">Tell us what happened. An investigator reviews every case.</h2></div>
-    <div class="P-acts"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a><a class="P-call" href="{TEL}">{I_PHONE}{PHONE}</a></div>
+    <div class="P-acts"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a><div class="P-calls"><a class="P-call" href="{TEL}">{I_PHONE}{PHONE}</a><a class="P-call" href="{TEL2}">{I_PHONE}{PHONE2}</a></div></div>
   </div>
   <div class="P-cols">
     <div class="P-brand">{LOGO_IMG}<p class="P-blurb">{BLURB}</p></div>
@@ -236,7 +238,7 @@ CSS_C = """
 .P-card .P-k{color:#FF8F86}
 .P-h{position:relative;max-width:640px;font-size:clamp(28px,3.4vw,46px)!important;line-height:1.08!important;font-weight:800!important;letter-spacing:-.03em;color:#F2EEE6!important;font-family:inherit!important}
 .P-acts{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
-.P .P-call{display:inline-flex;align-items:center;gap:10px;padding-left:6px;font-weight:700;color:#F2EEE6}.P-call svg{width:18px;height:18px;color:#FF5A4E}
+.P-calls{display:flex;flex-wrap:wrap;gap:8px 20px}.P .P-call{display:inline-flex;align-items:center;gap:10px;padding-left:6px;font-weight:700;color:#F2EEE6}.P .P-call:hover{color:#FF8F86}.P-call svg{width:18px;height:18px;color:#FF5A4E}
 .P-cols{display:grid;grid-template-columns:1.3fr .8fr 1fr 1.05fr;gap:40px clamp(28px,4vw,64px);padding:clamp(52px,5vw,76px) 0 clamp(40px,4vw,56px)}
 .P-brand .P-logo{padding:12px 18px;border-radius:16px;background:#0F1216}.P-blurb{margin:22px 0 0!important;max-width:380px;font-size:15px;line-height:1.7;color:#4D4A45}
 .P .P-ls a{color:#2A2E35}.P .P-ls a:hover{color:#D2332A}
