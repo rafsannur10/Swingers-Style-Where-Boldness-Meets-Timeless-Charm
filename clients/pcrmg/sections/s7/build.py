@@ -3,15 +3,15 @@ import pathlib
 OUT = pathlib.Path(__file__).parent
 CONTACT = '/contact-us/'
 STEPS = [
-    ('Submit your case', 'Share wallet addresses, transaction IDs and screenshots.',
+    ('Submit your case', 'Tell us what happened through our secure case form. Share the wallet addresses, transaction IDs (hashes), dates, amounts and any screenshots or messages from the scammer. The more detail you give, the more we can trace.',
      '<path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/>'),
-    ('Case review', 'An investigator checks what can be traced.',
+    ('Case review', 'A licensed investigator reviews your information and confirms which transactions can be followed on the blockchain. We explain what is realistic for your case before any work begins, with no false promises.',
      '<circle cx="10.5" cy="10.5" r="6"/><path d="m20 20-5-5"/><path d="M8 10.5h5"/>'),
-    ('Blockchain tracing', 'We follow the funds across wallets and chains.',
+    ('Blockchain tracing', 'Using professional blockchain analysis tools, we follow your funds from wallet to wallet and across chains, mixers and bridges. We map where the money went and flag any exchange or service it reached.',
      '<circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/>'),
-    ('Forensic report', 'Clear findings, ready to use as evidence.',
+    ('Forensic report', 'You receive a clear, professional report with a visual fund-flow map, the wallets involved, transaction details and our findings. It is written so police, banks, exchanges and attorneys can understand it.',
      '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6"/><path d="m9 17 1.6 1.6L14 15.2"/>'),
-    ('Next steps', 'Take the report to police, IC3, exchanges or your attorney.',
+    ('Next steps', 'We guide you on where to take your report: local police, the FBI IC3, the exchanges that received the funds, or your attorney. If they need more information, we can support them with our findings.',
      '<path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="M9 12h6M12.5 9l3 3-3 3"/>'),
 ]
 
@@ -24,7 +24,7 @@ BASE = """
   background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
   background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
 .P-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(560px 700px at 50% 55%,rgba(210,51,42,.14),transparent 70%)}
-.P-head{text-align:center;max-width:720px;margin:0 auto clamp(48px,6vw,76px)}
+.P-head{text-align:center;max-width:760px;margin:0 auto clamp(48px,6vw,76px)}
 .P h2{font-weight:800;font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.05em}
 .P-head p{margin-top:16px;color:#A9A49A;font-size:17.5px;line-height:1.55}
 .P-steps{list-style:none!important;display:grid;grid-template-columns:1fr;gap:var(--g);margin:0 auto!important}
@@ -125,7 +125,7 @@ def steps():
 
 HTML = f"""<section class="P" id="process" aria-labelledby="P-title">
 <div class="P-floor" aria-hidden="true"></div><div class="P-glow" aria-hidden="true"></div>
-<header class="P-head"><h2 id="P-title">How it works.</h2><p>Five clear steps, from your first message to a finished report.</p></header>
+<header class="P-head"><h2 id="P-title">How it works.</h2><p>Five clear steps, from your first message to a finished forensic report. Here is exactly what happens after you contact us.</p></header>
 <ol class="P-steps">{steps()}</ol>
 <div class="P-end"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a></div>
 </section>"""
