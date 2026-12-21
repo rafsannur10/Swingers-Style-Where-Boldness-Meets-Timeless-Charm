@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 2 B: Evidence</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.sb *,.sb *::before,.sb *::after{box-sizing:border-box}
+.sb{position:relative;overflow:hidden;isolation:isolate;padding:clamp(72px,9vw,128px) clamp(20px,4vw,56px)}
+.sb-in{position:relative;max-width:1360px;margin:0 auto}
+.sb-grid{display:grid!important;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
+.sb-vid{position:relative;width:100%!important;max-width:none!important;aspect-ratio:16/9;margin:0!important}
+.sb-vid video{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;background:#000}
+.sb-play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;border:0;padding:0;background:transparent;cursor:pointer;transition:opacity .3s ease-out}
+.sb-play:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+.sb-vid.is-playing .sb-play,.sb-vid.is-playing .sb-over{opacity:0;pointer-events:none}
+.sb-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sb-f{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;min-width:0}
+.sb-f label{font-size:13.5px;font-weight:500}
+.sb-f input,.sb-f textarea{width:100%;min-height:46px;padding:10px 13px;font:15px/1.4 inherit;font-family:inherit;border-radius:8px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.sb-f textarea{min-height:88px;height:88px;resize:vertical}
+.sb-money{position:relative}.sb-money input{padding-left:28px}
+.sb-money::before{content:"$";position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.6}
+.sb-err{margin:0;font-size:12.5px}.sb-err:empty{display:none}
+.sb-formhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sb-formhead h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.sb-free{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.sb-send{position:relative;overflow:hidden;width:100%;min-height:50px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:8px;font:600 16px inherit;font-family:inherit;cursor:pointer;transition:background-color .2s ease-out,transform .15s ease-out}
+.sb-send svg{width:17px;height:17px;fill:currentColor;transition:transform .25s ease-out}
+.sb-send:hover svg{transform:translate(3px,-3px)}.sb-send:active{transform:scale(.99)}
+.sb-send:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sb-status{margin:10px 0 0;font-size:14px;font-weight:500}.sb-status:empty{display:none}
+.sb-safe{margin:14px 2px 0;font-size:13px;line-height:1.5;display:flex;gap:8px;align-items:flex-start}
+.sb-safe svg{flex:none;width:16px;height:16px;margin-top:1px}
+.sb [data-rv]{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.sb.in-view [data-rv]{opacity:1;transform:none}
+@media (max-width:980px){.sb-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.sb-row{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){.sb *{animation:none!important;transition:none!important}.sb [data-rv]{opacity:1;transform:none}}
+
+.sb{--bg:#EDF0F4;--ink:#0E1B2C;--mute:#55627A;--line:#CDD5E0;--r:#D2332A;--r2:#B92A22;--card:#fff;
+  background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif}
+.sb-marq{position:absolute;left:0;right:0;top:clamp(30px,4vw,60px);z-index:-1;overflow:hidden;white-space:nowrap;pointer-events:none}
+.sb-marq div{display:inline-block;font:800 clamp(90px,13vw,200px)/1 "Manrope",sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1.5px #D5DCE6;opacity:.8;animation:sb-mq 60s linear infinite}
+.sb-marq span{margin-right:.35em}.sb-marq span.on{-webkit-text-stroke:1.5px rgba(210,51,42,.2)}
+@keyframes sb-mq{to{transform:translateX(-50%)}}
+.sb-head{text-align:center;max-width:860px;margin:0 auto clamp(28px,3vw,40px)}
+.sb h2{margin:0;font-weight:800;font-size:clamp(40px,5.2vw,80px);line-height:.98;letter-spacing:-.045em;text-wrap:balance}
+.sb h2 em{font-style:normal;color:var(--r);position:relative;white-space:nowrap}
+.sb h2 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1em;background:var(--r);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1) .7s}
+.sb.in-view h2 em::after{transform:scaleX(1)}
+.sb-lede{margin:18px auto 0;max-width:34em;font-size:18px;line-height:1.6;color:var(--mute)}
+/* process infographic */
+.sb-steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:0 auto clamp(40px,4.5vw,64px);max-width:1100px;padding:0;list-style:none;counter-reset:s}
+.sb-steps::before,.sb-steps::after{content:"";position:absolute;left:12.5%;right:12.5%;top:21px;height:2px;background:var(--line)}
+.sb-steps::after{background:var(--r);transform:scaleX(0);transform-origin:left;transition:transform 2.4s cubic-bezier(.4,0,.2,1) .6s}
+.sb.in-view .sb-steps::after{transform:scaleX(1)}
+.sb-steps li{position:relative;text-align:center;font-size:14.5px;font-weight:600}
+.sb-steps li small{display:block;margin-top:4px;font-weight:500;font-size:13px;color:var(--mute)}
+.sb-steps i{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;margin:0 auto 12px;border-radius:50%;background:var(--card);border:2px solid var(--line);color:var(--mute);transition:all .4s ease-out}
+.sb-steps i svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sb.in-view .sb-steps i{border-color:var(--r);color:#fff;background:var(--r)}
+.sb.in-view .sb-steps li:nth-child(1) i{transition-delay:.6s}.sb.in-view .sb-steps li:nth-child(2) i{transition-delay:1.3s}.sb.in-view .sb-steps li:nth-child(3) i{transition-delay:2.1s}.sb.in-view .sb-steps li:nth-child(4) i{transition-delay:2.9s}
+/* video */
+.sb-vid{border-radius:18px;background:#000;box-shadow:0 30px 60px -24px rgba(14,27,44,.45),0 0 0 8px #fff}
+.sb-vid video{border-radius:18px}
+.sb-over{position:absolute;inset:0;z-index:2;border-radius:18px;overflow:hidden;pointer-events:none;transition:opacity .3s;background:linear-gradient(0deg,rgba(14,27,44,.7),rgba(14,27,44,0) 50%)}
+.sb-cap{position:absolute;left:24px;bottom:20px;color:#fff;font-size:14px;font-weight:500}
+.sb-cap b{display:block;font-size:22px;font-weight:700;letter-spacing:-.01em}
+.sb-chip{position:absolute;right:20px;top:18px;padding:7px 12px;border-radius:999px;background:#fff;color:var(--ink);font:600 13px "Roboto Mono",monospace}
+.sb-play span{position:relative;width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:var(--r);color:#fff;transition:transform .25s cubic-bezier(.3,.7,.2,1.4)}
+.sb-play span::before,.sb-play span::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #fff;animation:sb-wave 2.4s ease-out infinite}
+.sb-play span::after{animation-delay:1.2s}
+@keyframes sb-wave{from{transform:scale(1);opacity:.8}to{transform:scale(1.8);opacity:0}}
+.sb-play svg{width:34px;height:34px;margin-left:6px;fill:currentColor}
+.sb-play:hover span{transform:scale(1.07)}
+/* form */
+.sb-form{position:relative;background:var(--card);border-radius:18px;padding:24px 24px 22px;box-shadow:0 30px 60px -30px rgba(14,27,44,.35);border-top:4px solid var(--r)}
+.sb-free{color:var(--r);background:#FBE9E7}
+.sb-f label{color:var(--ink)}
+.sb-f input,.sb-f textarea{color:var(--ink);background:#F5F7FA;border:1.5px solid #C3CCD8}
+.sb-f input::placeholder,.sb-f textarea::placeholder{color:#8794A8}
+.sb-f input:hover,.sb-f textarea:hover{border-color:#8E9BB0}
+.sb-f input:focus-visible,.sb-f textarea:focus-visible{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(14,27,44,.14);background:#fff}
+.sb-f [aria-invalid="true"]{border-color:var(--r)}.sb-err{color:var(--r2)}
+.sb-send{color:#fff;background:var(--r)}.sb-send:hover{background:var(--r2)}
+.sb-status.ok{color:#1D7A44}
+.sb-safe{color:var(--mute)}.sb-safe svg{color:var(--r)}
+/* stats bars */
+.sb-stats{margin:clamp(56px,6vw,88px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,48px)}
+.sb-st b{display:block;font-weight:800;font-size:clamp(44px,4.4vw,68px);line-height:1;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+.sb-st span{display:block;margin-top:10px;font-size:15px;font-weight:500;color:var(--mute)}
+.sb-bar{height:4px;margin-top:18px;background:var(--line);border-radius:2px;overflow:hidden}
+.sb-bar i{display:block;height:100%;width:var(--w);background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1) .4s}
+.sb-st:nth-child(1) .sb-bar i{background:var(--r)}
+.sb.in-view .sb-bar i{transform:scaleX(1)}
+@media (max-width:980px){.sb-steps{grid-template-columns:1fr 1fr;row-gap:28px}.sb-steps::before,.sb-steps::after{display:none}.sb-stats{grid-template-columns:1fr 1fr}}
+</style>
+
+<section class="sb" id="contact" aria-labelledby="sb-title">
+ <div class="sb-marq" aria-hidden="true"><div><span>BITCOIN</span><span class="on">ETHEREUM</span><span>USDT</span><span>TRON</span><span class="on">SOLANA</span><span>BNB</span><span>BITCOIN</span><span class="on">ETHEREUM</span><span>USDT</span><span>TRON</span><span class="on">SOLANA</span><span>BNB</span></div></div>
+ <div class="sb-in">
+  <header class="sb-head">
+    <h2 id="sb-title" data-rv="0">Every transfer leaves a trail. <em>Show us yours.</em></h2>
+    <p class="sb-lede" data-rv="150">Watch the briefing, then send your case. We reply with a clear next step, not a sales pitch.</p>
+  </header>
+  <ol class="sb-steps" data-rv="250">
+    <li><i><svg viewBox="0 0 24 24"><path d="M4 4h16v12H8l-4 4z"/></svg></i>Send your case<small>Takes 2 minutes</small></li>
+    <li><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></i>We trace on-chain<small>Wallets, mixers, bridges</small></li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg></i>Written report<small>Evidence you can use</small></li>
+    <li><i><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2 10l10-6 10 6"/></svg></i>Hand-off<small>Police, attorney, exchange</small></li>
+  </ol>
+  <div class="sb-grid">
+    <div class="sb-vid" data-rv="300"><video preload="metadata" playsinline src="https://pcrmg.llc/wp-content/uploads/2026/12/Untitled-design-9.mp4"></video>
+<button class="sb-play" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19.5 12 7 19.5z"/></svg></span></button>
+      <div class="sb-over" aria-hidden="true"><span class="sb-chip">3:15</span><div class="sb-cap"><b>How we trace stolen crypto</b>Frank Henry, principal investigator</div></div></div>
+    <div data-rv="450">
+<form class="sb-form" data-email="info@pcrmg.llc" novalidate>
+  <div class="sb-formhead"><h3>Submit a case</h3><span class="sb-free">Free review</span></div>
+  <div class="sb-row">
+    <div class="sb-f"><label for="sb-name">Name</label><input id="sb-name" name="name" autocomplete="name" required><p class="sb-err" id="sb-name-e"></p></div>
+    <div class="sb-f"><label for="sb-email">Email</label><input id="sb-email" name="email" type="email" autocomplete="email" required><p class="sb-err" id="sb-email-e"></p></div>
+  </div>
+  <div class="sb-row">
+    <div class="sb-f"><label for="sb-phone">Phone</label><input id="sb-phone" name="phone" type="tel" autocomplete="tel" required><p class="sb-err" id="sb-phone-e"></p></div>
+    <div class="sb-f"><label for="sb-amt">Amount lost (USD)</label><div class="sb-money"><input id="sb-amt" name="amount" inputmode="decimal" placeholder="25,000"></div><p class="sb-err" id="sb-amt-e"></p></div>
+  </div>
+  <div class="sb-f"><label for="sb-msg">Message</label><textarea id="sb-msg" name="message" placeholder="What happened, when, and which coin or platform." required></textarea><p class="sb-err" id="sb-msg-e"></p></div>
+  <button class="sb-send" type="submit"><span>Send case</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3z"/></svg></button>
+  <p class="sb-status" role="status" aria-live="polite"></p>
+</form><p class="sb-safe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>We never ask for seed phrases or passwords, and never charge an upfront "recovery fee".</span></p></div>
+  </div>
+  <!-- EDIT: replace ## with real, verifiable numbers (data-count too) -->
+  <div class="sb-stats" data-rv="500">
+    <div class="sb-st"><b data-count="##" data-suffix="+">##</b><span>Cases traced</span><div class="sb-bar"><i style="--w:86%"></i></div></div>
+    <div class="sb-st"><b data-count="##">##</b><span>Countries served</span><div class="sb-bar"><i style="--w:64%"></i></div></div>
+    <div class="sb-st"><b>A+</b><span>BBB rating since 2019</span><div class="sb-bar"><i style="--w:100%"></i></div></div>
+    <div class="sb-st"><b>0</b><span>BBB complaints in 3 years</span><div class="sb-bar"><i style="--w:100%"></i></div></div>
+  </div>
+ </div>
+</section>
+<script>
+(() => {
+  const root = document.querySelector('.sb'); if (!root) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.querySelectorAll('[data-rv]').forEach((el, i) => el.style.transitionDelay = (el.dataset.rv || i * 80) + 'ms');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ root.classList.add('in-view'); io.disconnect(); startCounts(); } }), { threshold:.18 }).observe(root);
+  // video
+  const box = root.querySelector('.sb-vid'), vid = box.querySelector('video');
+  box.querySelector('.sb-play').addEventListener('click', () => { vid.controls = true; vid.play(); box.classList.add('is-playing'); vid.focus(); });
+  // counters: only numeric data-count values animate; "##" placeholders stay as typed
+  function startCounts(){
+    const nums = [...root.querySelectorAll('[data-count]')].filter(b => /^\d+$/.test(b.dataset.count));
+    const fin = b => Number(b.dataset.count).toLocaleString('en-US') + (b.dataset.suffix || '');
+    if (reduce){ nums.forEach(b => b.textContent = fin(b)); return; }
+    const t0 = performance.now(); const tick = t => { const k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+      nums.forEach(b => b.textContent = k === 1 ? fin(b) : Math.round(b.dataset.count * e).toLocaleString('en-US')); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+  // form
+  const f = root.querySelector('.sb-form'), status = f.querySelector('.sb-status');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email like name@example.com.',
+    phone: v => v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number we can call.',
+    amount: v => !v.trim() || /^[\d,]+(\.\d{1,2})?$/.test(v.trim()) ? '' : 'Numbers only, for example 25,000.',
+    message: v => v.trim().length >= 10 ? '' : 'Tell us briefly what happened.'
+  };
+  const check = el => { const m = rules[el.name](el.value), e = document.getElementById(el.id + '-e');
+    e.textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); m ? el.setAttribute('aria-describedby', e.id) : el.removeAttribute('aria-describedby'); return !m; };
+  const fields = [...f.elements].filter(el => rules[el.name]);
+  fields.forEach(el => el.addEventListener('blur', () => el.value && check(el)));
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); status.textContent = ''; status.className = 'sb-status';
+    const bad = fields.filter(el => !check(el)); if (bad.length){ bad[0].focus(); return; }
+    const d = Object.fromEntries(new FormData(f));
+    const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone}\nAmount lost: $${d.amount || 'not given'}\n\n${d.message}`;
+    location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('New case: ' + d.name)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Your email app is opening with the case details. Press send there to submit.'; status.classList.add('ok');
+  });
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>

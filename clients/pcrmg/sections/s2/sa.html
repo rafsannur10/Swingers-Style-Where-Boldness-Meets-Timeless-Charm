@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Section 2 A: Forensic</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.sa *,.sa *::before,.sa *::after{box-sizing:border-box}
+.sa{position:relative;overflow:hidden;isolation:isolate;padding:clamp(72px,9vw,128px) clamp(20px,4vw,56px)}
+.sa-in{position:relative;max-width:1360px;margin:0 auto}
+.sa-grid{display:grid!important;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
+.sa-vid{position:relative;width:100%!important;max-width:none!important;aspect-ratio:16/9;margin:0!important}
+.sa-vid video{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;background:#000}
+.sa-play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;border:0;padding:0;background:transparent;cursor:pointer;transition:opacity .3s ease-out}
+.sa-play:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+.sa-vid.is-playing .sa-play,.sa-vid.is-playing .sa-over{opacity:0;pointer-events:none}
+.sa-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sa-f{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;min-width:0}
+.sa-f label{font-size:13.5px;font-weight:500}
+.sa-f input,.sa-f textarea{width:100%;min-height:46px;padding:10px 13px;font:15px/1.4 inherit;font-family:inherit;border-radius:8px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.sa-f textarea{min-height:88px;height:88px;resize:vertical}
+.sa-money{position:relative}.sa-money input{padding-left:28px}
+.sa-money::before{content:"$";position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.6}
+.sa-err{margin:0;font-size:12.5px}.sa-err:empty{display:none}
+.sa-formhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sa-formhead h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.sa-free{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.sa-send{position:relative;overflow:hidden;width:100%;min-height:50px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:8px;font:600 16px inherit;font-family:inherit;cursor:pointer;transition:background-color .2s ease-out,transform .15s ease-out}
+.sa-send svg{width:17px;height:17px;fill:currentColor;transition:transform .25s ease-out}
+.sa-send:hover svg{transform:translate(3px,-3px)}.sa-send:active{transform:scale(.99)}
+.sa-send:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sa-status{margin:10px 0 0;font-size:14px;font-weight:500}.sa-status:empty{display:none}
+.sa-safe{margin:14px 2px 0;font-size:13px;line-height:1.5;display:flex;gap:8px;align-items:flex-start}
+.sa-safe svg{flex:none;width:16px;height:16px;margin-top:1px}
+.sa [data-rv]{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.sa.in-view [data-rv]{opacity:1;transform:none}
+@media (max-width:980px){.sa-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.sa-row{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){.sa *{animation:none!important;transition:none!important}.sa [data-rv]{opacity:1;transform:none}}
+
+.sa{--bg:#0F1216;--txt:#F2EEE6;--mute:#A9A49A;--line:#2A2F36;--g:#5BD68A;--g2:#7BE3A2;--r:#FF5A4E;--a:#F2A93B;--c:#34C3B0;
+  background:var(--bg);color:var(--txt);font-family:"Inter Tight",system-ui,sans-serif}
+.sa-net{position:absolute;inset:0;z-index:-1;width:100%;height:100%;opacity:.55}
+.sa-glow{position:absolute;z-index:-1;width:900px;height:900px;left:-200px;top:10%;border-radius:50%;background:radial-gradient(closest-side,rgba(91,214,138,.10),transparent);pointer-events:none}
+.sa-head{display:grid;grid-template-columns:auto 1fr;gap:28px 56px;align-items:end;margin-bottom:clamp(36px,4.5vw,60px)}
+.sa-kicker{grid-column:1/-1;display:flex;align-items:center;gap:10px;font:500 13px "JetBrains Mono",monospace;color:var(--g)}
+.sa-kicker i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 0 0 rgba(91,214,138,.6);animation:sa-ping 2s infinite}
+@keyframes sa-ping{70%{box-shadow:0 0 0 10px rgba(91,214,138,0)}100%{box-shadow:0 0 0 0 rgba(91,214,138,0)}}
+.sa h2{margin:0;font-weight:600;font-size:clamp(40px,5.4vw,84px);line-height:.95;letter-spacing:-.04em}
+.sa h2 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.sa h2 .w>span{display:inline-block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.75,.15,1)}
+.sa.in-view h2 .w>span{transform:none}
+.sa h2 .hl{background:linear-gradient(90deg,var(--g) 0%,var(--c) 30%,var(--txt) 55%,var(--txt) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sa-sweep 6s ease-in-out infinite alternate}
+@keyframes sa-sweep{from{background-position:100% 0}to{background-position:0 0}}
+.sa-lede{margin:0 0 6px;max-width:30em;font-size:18px;line-height:1.6;color:var(--mute)}
+/* video HUD */
+.sa-vid{border-radius:6px;background:#000;box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 1px var(--line)}
+.sa-vid video{border-radius:6px}
+.sa-br{position:absolute;z-index:4;width:28px;height:28px;border:2px solid var(--g);pointer-events:none}
+.sa-br.tl{left:-10px;top:-10px;border-right:0;border-bottom:0}.sa-br.tr{right:-10px;top:-10px;border-left:0;border-bottom:0}
+.sa-br.bl{left:-10px;bottom:-10px;border-right:0;border-top:0}.sa-br.brr{right:-10px;bottom:-10px;border-left:0;border-top:0}
+.sa-over{position:absolute;inset:0;z-index:2;border-radius:6px;overflow:hidden;pointer-events:none;transition:opacity .3s;background:linear-gradient(0deg,rgba(15,18,22,.75) 0%,rgba(15,18,22,0) 45%)}
+.sa-scan{position:absolute;left:0;right:0;height:120px;top:-120px;background:linear-gradient(180deg,transparent,rgba(91,214,138,.16) 85%,rgba(91,214,138,.55) 100%);animation:sa-scan 3.6s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes sa-scan{to{top:100%}}
+.sa-tag{position:absolute;left:18px;top:16px;display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:6px;background:rgba(15,18,22,.72);backdrop-filter:blur(6px);font:500 12px "JetBrains Mono",monospace;color:var(--txt)}
+.sa-tag i{width:7px;height:7px;border-radius:50%;background:var(--r);animation:sa-blink 1.2s steps(2) infinite}
+@keyframes sa-blink{50%{opacity:.2}}
+.sa-cap{position:absolute;left:22px;bottom:18px;right:22px;display:flex;justify-content:space-between;align-items:end;font:500 12.5px "JetBrains Mono",monospace;color:#DAD5CB}
+.sa-cap b{display:block;font:600 20px "Inter Tight",sans-serif;color:#fff;margin-bottom:4px}
+.sa-play span{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--g);color:#05200F;box-shadow:0 0 0 12px rgba(91,214,138,.16),0 0 0 26px rgba(91,214,138,.07);transition:transform .25s cubic-bezier(.3,.7,.2,1.4)}
+.sa-play svg{width:32px;height:32px;margin-left:5px;fill:currentColor}
+.sa-play:hover span{transform:scale(1.08)}
+.sa-hash{position:relative;margin-top:16px;overflow:hidden;font:500 12px "JetBrains Mono",monospace;color:#6F7680;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.sa-hash div{display:inline-block;animation:sa-tick 38s linear infinite}
+.sa-hash em{font-style:normal;color:var(--g);margin:0 6px}
+@keyframes sa-tick{to{transform:translateX(-50%)}}
+/* form */
+.sa-card{position:relative;padding:1.5px;border-radius:14px;background:conic-gradient(from var(--ang,0deg),var(--line) 0 70%,var(--g) 82%,var(--c) 88%,var(--line) 96%);animation:sa-spin 6s linear infinite}
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes sa-spin{to{--ang:360deg}}
+.sa-form{border-radius:13px;background:#14181D;padding:24px 24px 22px}
+.sa-free{color:var(--g);background:rgba(91,214,138,.12)}
+.sa-f label{color:#DAD5CB}
+.sa-f input,.sa-f textarea{color:var(--txt);background:#1B1F25;border:1.5px solid #3A3F47}
+.sa-f input::placeholder,.sa-f textarea::placeholder{color:#7E7A72}
+.sa-f input:hover,.sa-f textarea:hover{border-color:#5A6068}
+.sa-f input:focus-visible,.sa-f textarea:focus-visible{outline:none;border-color:var(--g);box-shadow:0 0 0 3px rgba(91,214,138,.22)}
+.sa-f [aria-invalid="true"]{border-color:var(--r)}.sa-err{color:#FF8A7A}
+.sa-send{color:#05200F;background:var(--g)}.sa-send:hover{background:var(--g2)}
+.sa-send::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-100%);animation:sa-shine 3.5s ease-in-out infinite 1s}
+@keyframes sa-shine{40%,100%{transform:translateX(100%)}}
+.sa-status.ok{color:var(--g)}
+.sa-safe{color:var(--mute)}.sa-safe svg{color:var(--g)}
+/* infographic */
+.sa-stats{margin:clamp(56px,6vw,88px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:14px;background:rgba(20,24,29,.6)}
+.sa-st{position:relative;padding:28px 28px 26px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center}
+.sa-st+.sa-st{border-left:1px solid var(--line)}
+.sa-st b{font-weight:600;font-size:clamp(38px,3.6vw,54px);line-height:1;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.sa-st span{grid-column:1/-1;font-size:14.5px;color:var(--mute);margin-top:8px}
+.sa-st svg{grid-row:1;grid-column:2;width:64px;height:64px;overflow:visible}
+.sa-ring{fill:none;stroke-width:5;stroke-linecap:round}
+.sa-ring.bg{stroke:#262B32}.sa-ring.fg{stroke-dasharray:176;stroke-dashoffset:176;transition:stroke-dashoffset 1.8s cubic-bezier(.2,.7,.2,1) .4s;transform:rotate(-90deg);transform-origin:center}
+.sa.in-view .sa-ring.fg{stroke-dashoffset:var(--to)}
+.sa-spark{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:200;stroke-dashoffset:200;transition:stroke-dashoffset 2s ease-out .5s}
+.sa.in-view .sa-spark{stroke-dashoffset:0}
+.sa-tl{grid-column:1/-1;position:relative;height:6px;margin-top:14px;border-radius:3px;background:#262B32}
+.sa-tl i{position:absolute;inset:0;border-radius:3px;background:linear-gradient(90deg,var(--c),var(--g));transform-origin:left;transform:scaleX(0);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) .5s}
+.sa.in-view .sa-tl i{transform:scaleX(1)}
+.sa-tl small{position:absolute;top:12px;font:500 11.5px "JetBrains Mono",monospace;color:#7E7A72}
+@media (max-width:980px){.sa-head{grid-template-columns:1fr}.sa-stats{grid-template-columns:1fr 1fr}.sa-st:nth-child(3){border-left:0}.sa-st:nth-child(n+3){border-top:1px solid var(--line)}}
+</style>
+
+<section class="sa" id="contact" aria-labelledby="sa-title">
+ <canvas class="sa-net" aria-hidden="true"></canvas><div class="sa-glow" aria-hidden="true"></div>
+ <div class="sa-in">
+  <header class="sa-head">
+    <p class="sa-kicker" data-rv="0"><i></i>Free case review by licensed investigators</p>
+    <h2 id="sa-title"><span class="w"><span style="transition-delay:0ms">Tell</span></span> <span class="w"><span style="transition-delay:70ms">us</span></span> <span class="w"><span style="transition-delay:140ms">what</span></span> <span class="w"><span style="transition-delay:210ms" class="hl">happened.</span></span></h2>
+    <p class="sa-lede" data-rv="300">Watch how a trace works, then send your case. Frank Henry's team reviews every submission personally.</p>
+  </header>
+  <div class="sa-grid">
+   <div data-rv="200">
+    <div class="sa-vid">
+      <i class="sa-br tl"></i><i class="sa-br tr"></i><i class="sa-br bl"></i><i class="sa-br brr"></i>
+      <video preload="metadata" playsinline src="https://pcrmg.llc/wp-content/uploads/2026/12/Untitled-design-9.mp4"></video>
+<button class="sa-play" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19.5 12 7 19.5z"/></svg></span></button>
+      <div class="sa-over" aria-hidden="true"><div class="sa-scan"></div>
+        <span class="sa-tag"><i></i>Case briefing</span>
+        <div class="sa-cap"><div><b>How we trace stolen crypto</b>Frank Henry, principal investigator</div><span>3:15</span></div></div>
+    </div>
+    <div class="sa-hash" aria-hidden="true"><div>TX 0x9b4e…02de <em>→</em> 0x77a1…e4f1 <em>→</em> mixer <em>→</em> bridge ETH/TRON <em>→</em> TQ8v…n41k <em>→</em> exchange deposit &nbsp;&nbsp;&nbsp; TX 3f1c…a9b0 <em>→</em> bc1q…7f3a <em>→</em> 0x21c0…9b07 <em>→</em> peel chain x4 <em>→</em> OTC wallet &nbsp;&nbsp;&nbsp; TX 0x9b4e…02de <em>→</em> 0x77a1…e4f1 <em>→</em> mixer <em>→</em> bridge ETH/TRON <em>→</em> TQ8v…n41k <em>→</em> exchange deposit &nbsp;&nbsp;&nbsp; TX 3f1c…a9b0 <em>→</em> bc1q…7f3a <em>→</em> 0x21c0…9b07 <em>→</em> peel chain x4 <em>→</em> OTC wallet &nbsp;&nbsp;&nbsp;</div></div>
+   </div>
+   <div data-rv="350"><div class="sa-card">
+<form class="sa-form" data-email="info@pcrmg.llc" novalidate>
+  <div class="sa-formhead"><h3>Submit a case</h3><span class="sa-free">Free review</span></div>
+  <div class="sa-row">
+    <div class="sa-f"><label for="sa-name">Name</label><input id="sa-name" name="name" autocomplete="name" required><p class="sa-err" id="sa-name-e"></p></div>
+    <div class="sa-f"><label for="sa-email">Email</label><input id="sa-email" name="email" type="email" autocomplete="email" required><p class="sa-err" id="sa-email-e"></p></div>
+  </div>
+  <div class="sa-row">
+    <div class="sa-f"><label for="sa-phone">Phone</label><input id="sa-phone" name="phone" type="tel" autocomplete="tel" required><p class="sa-err" id="sa-phone-e"></p></div>
+    <div class="sa-f"><label for="sa-amt">Amount lost (USD)</label><div class="sa-money"><input id="sa-amt" name="amount" inputmode="decimal" placeholder="25,000"></div><p class="sa-err" id="sa-amt-e"></p></div>
+  </div>
+  <div class="sa-f"><label for="sa-msg">Message</label><textarea id="sa-msg" name="message" placeholder="What happened, when, and which coin or platform." required></textarea><p class="sa-err" id="sa-msg-e"></p></div>
+  <button class="sa-send" type="submit"><span>Send case</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3z"/></svg></button>
+  <p class="sa-status" role="status" aria-live="polite"></p>
+</form></div><p class="sa-safe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>We never ask for seed phrases or passwords, and never charge an upfront "recovery fee".</span></p></div>
+  </div>
+  <!-- EDIT: replace ## with real, verifiable numbers (data-count too) -->
+  <div class="sa-stats" data-rv="500">
+    <div class="sa-st"><b data-count="##" data-suffix="+">##</b>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><polyline class="sa-spark" stroke="#5BD68A" points="2,54 12,46 22,49 32,34 42,37 52,20 62,8"/><circle cx="62" cy="8" r="4" fill="#5BD68A"/></svg>
+      <span>Cases traced</span></div>
+    <div class="sa-st"><b data-count="##">##</b>
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="#34C3B0" stroke-width="2"><circle cx="32" cy="32" r="28"/><ellipse cx="32" cy="32" rx="12" ry="28"/><path d="M4 32h56M8 18h48M8 46h48"/></svg>
+      <span>Countries served</span></div>
+    <div class="sa-st"><b>A+</b>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle class="sa-ring bg" cx="32" cy="32" r="28"/><circle class="sa-ring fg" cx="32" cy="32" r="28" stroke="#F2A93B" style="--to:0"/></svg>
+      <span>BBB rating, accredited since 2019</span></div>
+    <div class="sa-st"><b>2019</b><div class="sa-tl"><i></i></div>
+      <span style="margin-top:22px">State-licensed, CA BSIS #188693</span></div>
+  </div>
+ </div>
+</section>
+<script>
+(() => {
+  const root = document.querySelector('.sa'); if (!root) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.querySelectorAll('[data-rv]').forEach((el, i) => el.style.transitionDelay = (el.dataset.rv || i * 80) + 'ms');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ root.classList.add('in-view'); io.disconnect(); startCounts(); } }), { threshold:.18 }).observe(root);
+  // video
+  const box = root.querySelector('.sa-vid'), vid = box.querySelector('video');
+  box.querySelector('.sa-play').addEventListener('click', () => { vid.controls = true; vid.play(); box.classList.add('is-playing'); vid.focus(); });
+  // counters: only numeric data-count values animate; "##" placeholders stay as typed
+  function startCounts(){
+    const nums = [...root.querySelectorAll('[data-count]')].filter(b => /^\d+$/.test(b.dataset.count));
+    const fin = b => Number(b.dataset.count).toLocaleString('en-US') + (b.dataset.suffix || '');
+    if (reduce){ nums.forEach(b => b.textContent = fin(b)); return; }
+    const t0 = performance.now(); const tick = t => { const k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+      nums.forEach(b => b.textContent = k === 1 ? fin(b) : Math.round(b.dataset.count * e).toLocaleString('en-US')); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+  // form
+  const f = root.querySelector('.sa-form'), status = f.querySelector('.sa-status');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email like name@example.com.',
+    phone: v => v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number we can call.',
+    amount: v => !v.trim() || /^[\d,]+(\.\d{1,2})?$/.test(v.trim()) ? '' : 'Numbers only, for example 25,000.',
+    message: v => v.trim().length >= 10 ? '' : 'Tell us briefly what happened.'
+  };
+  const check = el => { const m = rules[el.name](el.value), e = document.getElementById(el.id + '-e');
+    e.textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); m ? el.setAttribute('aria-describedby', e.id) : el.removeAttribute('aria-describedby'); return !m; };
+  const fields = [...f.elements].filter(el => rules[el.name]);
+  fields.forEach(el => el.addEventListener('blur', () => el.value && check(el)));
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); status.textContent = ''; status.className = 'sa-status';
+    const bad = fields.filter(el => !check(el)); if (bad.length){ bad[0].focus(); return; }
+    const d = Object.fromEntries(new FormData(f));
+    const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone}\nAmount lost: $${d.amount || 'not given'}\n\n${d.message}`;
+    location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('New case: ' + d.name)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Your email app is opening with the case details. Press send there to submit.'; status.classList.add('ok');
+  });
+})();
+
+(() => {
+  const root = document.querySelector('.sa'), cv = root.querySelector('.sa-net'), ctx = cv.getContext('2d');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W, H, pts = [];
+  const size = () => { const r = devicePixelRatio > 1 ? 2 : 1; W = root.clientWidth; H = root.clientHeight; cv.width = W*r; cv.height = H*r; ctx.setTransform(r,0,0,r,0,0);
+    pts = Array.from({length: Math.round(W*H/26000)}, () => ({ x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.18, vy:(Math.random()-.5)*.18, g:Math.random()<.08 })); };
+  size(); addEventListener('resize', size);
+  let on = true; new IntersectionObserver(e => on = e[0].isIntersecting).observe(root);
+  const draw = () => { if (on || reduce){ ctx.clearRect(0,0,W,H);
+    for (const p of pts){ if (!reduce){ p.x += p.vx; p.y += p.vy; if (p.x<0||p.x>W) p.vx*=-1; if (p.y<0||p.y>H) p.vy*=-1; } }
+    for (let i=0;i<pts.length;i++) for (let j=i+1;j<pts.length;j++){ const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y); if (d<140){ ctx.strokeStyle=`rgba(${a.g&&b.g?'91,214,138':'120,128,138'},${(1-d/140)*.35})`; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); } }
+    for (const p of pts){ ctx.fillStyle = p.g ? '#5BD68A' : '#4A5058'; ctx.beginPath(); ctx.arc(p.x,p.y,p.g?2.4:1.6,0,7); ctx.fill(); } }
+    if (!reduce) requestAnimationFrame(draw); };
+  draw();
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>
