@@ -1,0 +1,164 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.sb2 *,.sb2 *::before,.sb2 *::after{box-sizing:border-box}
+.sb2{position:relative;overflow:hidden;isolation:isolate;padding:clamp(72px,9vw,128px) clamp(20px,4vw,56px)}
+.sb2-in{position:relative;max-width:1360px;margin:0 auto}
+.sb2-grid{display:grid!important;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:center}
+.sb2-vid{position:relative;width:100%!important;max-width:none!important;aspect-ratio:16/9;margin:0!important}
+.sb2-vid video{position:absolute;inset:0;display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;background:#000}
+.sb2-play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;border:0;padding:0;background:transparent;cursor:pointer;transition:opacity .3s ease-out}
+.sb2-play:focus-visible{outline:3px solid currentColor;outline-offset:-8px}
+.sb2-vid.is-playing .sb2-play,.sb2-vid.is-playing .sb2-over{opacity:0;pointer-events:none}
+.sb2-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sb2-f{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;min-width:0}
+.sb2-f label{font-size:13.5px;font-weight:500}
+.sb2-f input,.sb2-f textarea{width:100%;min-height:46px;padding:10px 13px;font:15px/1.4 inherit;font-family:inherit;border-radius:8px;transition:border-color .15s ease-out,box-shadow .15s ease-out}
+.sb2-f textarea{min-height:88px;height:88px;resize:vertical}
+.sb2-money{position:relative}.sb2-money input{padding-left:28px}
+.sb2-money::before{content:"$";position:absolute;left:13px;top:50%;transform:translateY(-50%);opacity:.6}
+.sb2-err{margin:0;font-size:12.5px}.sb2-err:empty{display:none}
+.sb2-formhead{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.sb2-formhead h3{margin:0;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.sb2-free{font-size:12.5px;font-weight:600;padding:5px 10px;border-radius:999px}
+.sb2-send{position:relative;overflow:hidden;width:100%;min-height:50px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:8px;font:600 16px inherit;font-family:inherit;cursor:pointer;transition:background-color .2s ease-out,transform .15s ease-out}
+.sb2-send svg{width:17px;height:17px;fill:currentColor;transition:transform .25s ease-out}
+.sb2-send:hover svg{transform:translate(3px,-3px)}.sb2-send:active{transform:scale(.99)}
+.sb2-send:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.sb2-status{margin:10px 0 0;font-size:14px;font-weight:500}.sb2-status:empty{display:none}
+.sb2-safe{margin:14px 2px 0;font-size:13px;line-height:1.5;display:flex;gap:8px;align-items:flex-start}
+.sb2-safe svg{flex:none;width:16px;height:16px;margin-top:1px}
+.sb2 [data-rv]{opacity:0;transform:translateY(18px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.sb2.in-view [data-rv]{opacity:1;transform:none}
+@media (max-width:980px){.sb2-grid{grid-template-columns:1fr}}
+@media (max-width:520px){.sb2-row{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){.sb2 *{animation:none!important;transition:none!important}.sb2 [data-rv]{opacity:1;transform:none}}
+
+.sb2{--bg:#EDF0F4;--ink:#0E1B2C;--mute:#55627A;--line:#CDD5E0;--r:#D2332A;--r2:#B92A22;--card:#fff;
+  background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;padding-left:max(20px,10%);padding-right:max(20px,10%)}
+.sb2-in{max-width:none}
+.sb2-grid{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);align-items:stretch}
+.sb2-side{display:flex;flex-direction:column;justify-content:center}
+.sb2-side h3{margin:0;font-weight:800;font-size:clamp(30px,2.9vw,46px);line-height:1;letter-spacing:-.04em}
+.sb2-side h3+p{margin:10px 0 18px;font-size:15px;line-height:1.5;color:var(--mute)}
+.sb2-side h3+p a{color:var(--ink);font-weight:700;text-underline-offset:3px}
+/* compact form */
+.sb2-form{background:var(--card);border-radius:16px;padding:20px 20px 18px;box-shadow:0 24px 50px -28px rgba(14,27,44,.35)}
+.sb2-row{gap:10px}.sb2-f{gap:5px;margin-bottom:10px}
+.sb2-f label{font-size:12.5px;font-weight:600;color:var(--ink)}
+.sb2-f input,.sb2-f textarea{min-height:42px;padding:8px 12px;font-size:14.5px;color:var(--ink);background:#F5F7FA;border:1.5px solid #C3CCD8}
+.sb2-f textarea{min-height:72px;height:72px}
+.sb2-f input::placeholder,.sb2-f textarea::placeholder{color:#8794A8}
+.sb2-f input:hover,.sb2-f textarea:hover{border-color:#8E9BB0}
+.sb2-f input:focus-visible,.sb2-f textarea:focus-visible{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(14,27,44,.14);background:#fff}
+.sb2-f [aria-invalid="true"]{border-color:var(--r)}.sb2-err{color:var(--r2)}
+.sb2-money input{padding-left:28px!important}
+.sb2-send{min-height:46px;font-size:15px;color:#fff;background:var(--r)}.sb2-send:hover{background:var(--r2)}
+.sb2-send::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-100%);animation:sb2-shine 4s ease-in-out infinite 1.5s}
+@keyframes sb2-shine{35%,100%{transform:translateX(100%)}}
+.sb2-status.ok{color:#1D7A44}
+.sb2-safe{margin-top:12px;font-size:12.5px;color:var(--mute)}.sb2-safe svg{color:var(--r)}
+/* video */
+.sb2-vid{align-self:center;background:#000}
+.sb2-cap{position:absolute;left:24px;bottom:20px;color:#fff;font-size:14px;font-weight:500}
+.sb2-cap b{display:block;font-size:clamp(18px,1.6vw,24px);font-weight:700;letter-spacing:-.01em}
+.sb2-chip{position:absolute;right:20px;top:18px;padding:7px 12px;border-radius:999px;background:#fff;color:var(--ink);font:600 13px "Roboto Mono",monospace}
+.sb2-over{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none;transition:opacity .3s;background:linear-gradient(0deg,rgba(14,27,44,.72),rgba(14,27,44,0) 50%)}
+.sb2-play span{position:relative;width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:var(--r);color:#fff;transition:transform .25s cubic-bezier(.3,.7,.2,1.4)}
+.sb2-play span::before,.sb2-play span::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #fff;animation:sb2-wave 2.4s ease-out infinite}
+.sb2-play span::after{animation-delay:1.2s}
+@keyframes sb2-wave{from{transform:scale(1);opacity:.8}to{transform:scale(1.8);opacity:0}}
+.sb2-play svg{width:36px;height:36px;margin-left:6px;fill:currentColor}
+.sb2-play:hover span{transform:scale(1.07)}
+/* partners */
+.sb2-partners{margin:clamp(56px,6vw,88px) 0 0}
+.sb2-partners h4{margin:0 0 22px;font-size:15px;font-weight:600;color:var(--mute)}
+.sb2-logos{list-style:none;margin:0;padding:0}
+.sb2-logos img{display:block;height:34px;width:auto;max-width:150px;object-fit:contain}
+@media (max-width:980px){.sb2{padding-left:20px;padding-right:20px}}
+
+.sb2-head{display:grid;grid-template-columns:1.7fr 1fr;gap:clamp(24px,3vw,48px);align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+.sb2 h2{margin:0;font-weight:800;font-size:clamp(40px,4.8vw,76px);line-height:.96;letter-spacing:-.045em}
+.sb2 h2 .ln{display:block;overflow:hidden}.sb2 h2 .ln>span{display:block;transform:translateY(105%);transition:transform .9s cubic-bezier(.2,.75,.15,1)}
+.sb2 h2 .ln:nth-child(2)>span{transition-delay:.1s;color:var(--r)}.sb2.in-view h2 .ln>span{transform:none}
+.sb2-head p{margin:0;font-size:17px;line-height:1.6;color:var(--mute)}
+.sb2-vid{border-radius:4px}.sb2-vid video,.sb2-over{border-radius:4px}
+.sb2-vid::before{content:"";position:absolute;z-index:-1;inset:0;border-radius:4px;background:var(--r);transform:translate(0,0);transition:transform 1s cubic-bezier(.2,.7,.2,1) .5s}
+.sb2.in-view .sb2-vid::before{transform:translate(18px,18px)}
+.sb2-vid::after{content:"";position:absolute;z-index:-2;left:-28px;top:-28px;width:42%;height:60%;background-image:radial-gradient(#B8C3D2 1.4px,transparent 1.6px);background-size:14px 14px}
+.sb2-partners{margin-left:calc(-1 * 12.5%);margin-right:calc(-1 * 12.5%);padding:30px 0;background:var(--ink);display:flex;align-items:center;gap:40px}
+.sb2-partners h4{flex:none;margin:0;padding-left:max(20px,10%);color:#fff;font-size:16px}
+.sb2-track{flex:1;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.sb2-logos{display:flex;width:max-content;gap:72px;animation:sb2-mq 30s linear infinite}
+.sb2-logos img{filter:brightness(0) invert(1);opacity:.75}
+.sb2-partners:hover .sb2-logos{animation-play-state:paused}
+@keyframes sb2-mq{to{transform:translateX(-50%)}}
+@media (max-width:980px){.sb2-head{grid-template-columns:1fr}}
+.sb2{padding-bottom:0}.sb2-partners{margin-top:clamp(64px,7vw,100px)}</style>
+
+<section class="sb2" id="contact" aria-labelledby="sb2-title">
+ <div class="sb2-in">
+  <header class="sb2-head"><h2 id="sb2-title" data-rv="0"><span class="ln"><span>Every transfer</span></span><span class="ln"><span>leaves a trail.</span></span></h2>
+   <p data-rv="200">Watch how Frank Henry's team follows stolen crypto, then tell us what happened. A licensed investigator reads every case.</p></header>
+  <div class="sb2-grid"><div class="sb2-vid" data-rv="200"><video preload="metadata" playsinline src="https://pcrmg.llc/wp-content/uploads/2026/12/Untitled-design-9.mp4"></video>
+<button class="sb2-play" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5 19.5 12 7 19.5z"/></svg></span></button><div class="sb2-over" aria-hidden="true"><span class="sb2-chip">3:15</span><div class="sb2-cap"><b>How we trace stolen crypto</b>Frank Henry, principal investigator</div></div></div><div class="sb2-side" data-rv="350"><h3>Submit a case</h3><p>Free and confidential. Prefer to talk? Call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
+<form class="sb2-form" data-email="info@pcrmg.llc" novalidate>
+    <div class="sb2-row">
+    <div class="sb2-f"><label for="sb2-name">Name</label><input id="sb2-name" name="name" autocomplete="name" required><p class="sb2-err" id="sb2-name-e"></p></div>
+    <div class="sb2-f"><label for="sb2-email">Email</label><input id="sb2-email" name="email" type="email" autocomplete="email" required><p class="sb2-err" id="sb2-email-e"></p></div>
+  </div>
+  <div class="sb2-row">
+    <div class="sb2-f"><label for="sb2-phone">Phone</label><input id="sb2-phone" name="phone" type="tel" autocomplete="tel" required><p class="sb2-err" id="sb2-phone-e"></p></div>
+    <div class="sb2-f"><label for="sb2-amt">Amount lost (USD)</label><div class="sb2-money"><input id="sb2-amt" name="amount" inputmode="decimal" placeholder="25,000"></div><p class="sb2-err" id="sb2-amt-e"></p></div>
+  </div>
+  <div class="sb2-f"><label for="sb2-msg">Message</label><textarea id="sb2-msg" name="message" placeholder="What happened, when, and which coin or platform." required></textarea><p class="sb2-err" id="sb2-msg-e"></p></div>
+  <button class="sb2-send" type="submit"><span>Send case</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3z"/></svg></button>
+  <p class="sb2-status" role="status" aria-live="polite"></p>
+</form><p class="sb2-safe"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>We never ask for seed phrases or passwords, and never charge an upfront "recovery fee".</span></p></div></div>
+ </div>
+ <div class="sb2-partners" data-rv="400"><h4>Our partners</h4><div class="sb2-track"><ul class="sb2-logos"><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/lpr-logo.svg" alt="Lpr" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/ellipal-logo.svg" alt="Ellipal" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/primerio-logo.svg" alt="Primerio" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/semto-logo.svg" alt="Semto" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/nordic-logo.svg" alt="Nordic" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/lpr-logo.svg" aria-hidden="true" alt="Lpr" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/ellipal-logo.svg" aria-hidden="true" alt="Ellipal" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/primerio-logo.svg" aria-hidden="true" alt="Primerio" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/semto-logo.svg" aria-hidden="true" alt="Semto" loading="lazy" decoding="async"></li><li><img src="https://pcrmg.llc/wp-content/uploads/2026/12/nordic-logo.svg" aria-hidden="true" alt="Nordic" loading="lazy" decoding="async"></li></ul></div></div>
+</section>
+<script>
+(() => {
+  const root = document.querySelector('.sb2'); if (!root) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.querySelectorAll('[data-rv]').forEach((el, i) => el.style.transitionDelay = (el.dataset.rv || i * 80) + 'ms');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ root.classList.add('in-view'); io.disconnect(); startCounts(); } }), { threshold:.18 }).observe(root);
+  // video
+  const box = root.querySelector('.sb2-vid'), vid = box.querySelector('video');
+  box.querySelector('.sb2-play').addEventListener('click', () => { vid.controls = true; vid.play(); box.classList.add('is-playing'); vid.focus(); });
+  // counters: only numeric data-count values animate; "##" placeholders stay as typed
+  function startCounts(){
+    const nums = [...root.querySelectorAll('[data-count]')].filter(b => /^\d+$/.test(b.dataset.count));
+    const fin = b => Number(b.dataset.count).toLocaleString('en-US') + (b.dataset.suffix || '');
+    if (reduce){ nums.forEach(b => b.textContent = fin(b)); return; }
+    const t0 = performance.now(); const tick = t => { const k = Math.min(1, (t - t0) / 1600), e = 1 - Math.pow(1 - k, 3);
+      nums.forEach(b => b.textContent = k === 1 ? fin(b) : Math.round(b.dataset.count * e).toLocaleString('en-US')); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  }
+  // form
+  const f = root.querySelector('.sb2-form'), status = f.querySelector('.sb2-status');
+  const rules = {
+    name: v => v.trim() ? '' : 'Enter your name.',
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email like name@example.com.',
+    phone: v => v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number we can call.',
+    amount: v => !v.trim() || /^[\d,]+(\.\d{1,2})?$/.test(v.trim()) ? '' : 'Numbers only, for example 25,000.',
+    message: v => v.trim().length >= 10 ? '' : 'Tell us briefly what happened.'
+  };
+  const check = el => { const m = rules[el.name](el.value), e = document.getElementById(el.id + '-e');
+    e.textContent = m; el.setAttribute('aria-invalid', m ? 'true' : 'false'); m ? el.setAttribute('aria-describedby', e.id) : el.removeAttribute('aria-describedby'); return !m; };
+  const fields = [...f.elements].filter(el => rules[el.name]);
+  fields.forEach(el => el.addEventListener('blur', () => el.value && check(el)));
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); status.textContent = ''; status.className = 'sb2-status';
+    const bad = fields.filter(el => !check(el)); if (bad.length){ bad[0].focus(); return; }
+    const d = Object.fromEntries(new FormData(f));
+    const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone}\nAmount lost: $${d.amount || 'not given'}\n\n${d.message}`;
+    location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('New case: ' + d.name)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Your email app is opening with the case details. Press send there to submit.'; status.classList.add('ok');
+  });
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
