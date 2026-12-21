@@ -75,7 +75,12 @@ CSS_A = """
 .P-bbb i{width:9px;height:10px;clip-path:""" + HEX + """;background:#FF5A4E}
 .P-uc{display:inline-flex;gap:22px}.P-uc>*{display:inline-flex;align-items:center;gap:7px}.P-uc a:hover{color:#fff}.P-uc svg{width:14px;height:14px}
 .P.scrolled .P-util{height:0;opacity:0}
-.P-bar{position:relative;transition:background-color .35s,box-shadow .35s,backdrop-filter .35s}
+.P-bar{position:relative;background:#0F1216;box-shadow:0 1px 0 rgba(255,255,255,.07);transition:background-color .35s,box-shadow .35s,backdrop-filter .35s}
+body:has(section.xa,section.xb,section.xc) .P:not(.scrolled):not(.open) .P-bar{background:transparent;box-shadow:none}
+.P-sp{display:block;height:124px;background:#0F1216}
+body:has(section.xa,section.xb,section.xc) .P-sp{display:none}
+@media (max-width:1180px){.P-sp{height:72px}}
+.P .P-nav a{color:#D9D4CB!important}.P .P-nav a:hover,.P .P-nav a.on{color:#fff!important}.P .P-tel,.P .P-uc a,.P .P-menu a{color:#F2EEE6!important}.P .P-menu nav a.on{color:#FF5A4E!important}
 .P-bar .P-w{height:86px;transition:height .35s cubic-bezier(.2,.7,.2,1)}
 .P.scrolled .P-bar,.P.open .P-bar{background:rgba(13,16,20,.82);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.07),0 20px 40px -30px rgba(0,0,0,.9)}
 .P.scrolled .P-bar .P-w{height:70px}.P.scrolled .P-logo img{height:40px!important}
@@ -270,6 +275,7 @@ def page(P, html, css, js):
 <header class="P" id="site-header">
 {html}
 </header>
+<div class="P-sp" aria-hidden="true"></div>
 <script>(()=>{{{js}}})();</script>
 <!-- ===== Elementor HTML block: paste to here ===== -->"""
     for a, b in [('.P-', f'.{P}-'), ('"P-', f'"{P}-'), ("'P-", f"'{P}-"), ("'.P'", f"'.{P}'"), ('.P ', f'.{P} '), ('.P{', f'.{P}{{'), ('.P.', f'.{P}.'), ('.P:', f'.{P}:'),
