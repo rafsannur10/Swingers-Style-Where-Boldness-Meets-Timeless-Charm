@@ -74,6 +74,7 @@ BASE_JS = """
 """
 GRID = '\n.P{background-color:#0F1216!important}\n.P::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;\n  background:radial-gradient(420px 320px at 10% 30%,rgba(91,130,214,.28),transparent 70%),radial-gradient(460px 340px at 55% 8%,rgba(210,51,42,.26),transparent 70%),radial-gradient(380px 300px at 92% 70%,rgba(242,169,59,.16),transparent 70%)}\n.P-grid{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(150,165,185,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.11) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}\n.P-grid i{position:absolute;width:6px;height:6px;border-radius:50%;background:#6E7A8A;opacity:.6}\n@media (max-width:980px){.P-grid{background-size:32px 32px}}\n'
 DOTS = '<div class="P-grid" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:46%;top:12%"></i><i style="left:72%;top:40%"></i><i style="left:20%;top:78%"></i><i style="left:88%;top:86%"></i><i style="left:60%;top:64%"></i></div>'
+FLOOR = '\n.P{background:#0F1216!important}\n.P-grid{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-1;pointer-events:none;\n  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);\n  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;\n  mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}\n@media (max-width:980px){.P-grid{background-size:64px 64px,64px 64px,10px 10px,10px 10px}}\n'
 DATA = ''.join(f'<i hidden data-cert data-src="{s}" data-name="{n}" data-sub="{t}"></i>' for s, n, t, _ in CERTS)
 
 def page(P, title, css, html, js='', bg=None):
@@ -215,7 +216,6 @@ C2_JS = """
     dots.forEach((d, j) => d.classList.toggle('on', j === k)); }, { passive:true });
 })();
 """
-FLOOR = '\n.P{background:#0F1216!important}\n.P-grid{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-1;pointer-events:none;\n  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);\n  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;\n  mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}\n@media (max-width:980px){.P-grid{background-size:64px 64px,64px 64px,10px 10px,10px 10px}}\n'
 page('cb', 'Certificates 2: Gallery', C2_CSS, C2, bg=FLOOR)
 
 # ===================================================== 3. Wall: red band, plaque tiles, compact list on mobile
@@ -262,5 +262,5 @@ C3 = f"""
   <header class="P-head" data-rv="0">{HEAD}<p>The licenses and certifications behind every trace we deliver.</p></header>
   <ul class="P-wall">{tiles}</ul>
 </section>"""
-page('cc', 'Certificates 3: Wall', C3_CSS, C3)
+page('cc', 'Certificates 3: Wall', C3_CSS, C3, bg=FLOOR)
 print('ok')
