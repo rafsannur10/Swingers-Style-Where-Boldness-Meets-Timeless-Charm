@@ -61,6 +61,7 @@ def nav_links(cls=''):
 HTML_A = (f'<div class="P-util"><div class="P-w"><span class="P-bbb"><i></i>BBB accredited since 2019, A+ rating</span><span class="P-uc"><a href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><span>{I_PIN}Los Angeles, CA</span></span></div></div>'
           f'<div class="P-bar"><div class="P-w">{LOGO_IMG}<nav class="P-nav" aria-label="Main"><ul>{nav_links()}</ul><span class="P-ind" aria-hidden="true"></span></nav>'
           f'<div class="P-right"><a class="P-tel P-desk" href="{TEL}" aria-label="Call {PHONE}">{I_PHONE}<span><small>Call us</small>{PHONE}</span></a><span class="P-desk">{CTA}</span>'
+          f'<a class="P-cta P-mcta" href="{CONTACT}"><span class="P-lg">Submit your case</span><span class="P-sm">Submit case</span> <i>{ARROW}</i></a>'
           '<button class="P-burger" type="button" aria-expanded="false" aria-controls="P-menu" aria-label="Open menu"><i></i><i></i></button></div></div></div>'
           f'<div class="P-scrim" aria-hidden="true"></div><div class="P-menu" id="P-menu"><nav aria-label="Mobile"><ul>' + ''.join(
               f'<li style="--i:{i}"><a data-nav href="{url(p)}">{t}<em>{ARROW}</em></a></li>' for i, (t, p) in enumerate(NAV + [('Contact', '/contact-crypto-scam-recovery/')])) +
@@ -104,6 +105,10 @@ CSS_A = """
 .P-mb{display:flex;align-items:center;gap:12px;margin-top:6px;font-size:13.5px;color:#B4AFA5}
 .P-mb b{display:grid;place-items:center;width:38px;height:42px;clip-path:""" + HEX + """;background:#D2332A;color:#fff;font-size:13px}
 @media (max-width:1180px){.P-util{display:none}.P-bar .P-w{height:72px}.P.scrolled .P-bar .P-w{height:64px}.P-logo img{height:40px!important}.P.scrolled .P-logo img{height:36px!important}}
+.P .P-mcta{display:none}.P-mcta .P-sm{display:none}
+@media (max-width:1180px){.P .P-mcta{display:inline-flex}.P-right{gap:10px}}
+@media (max-width:560px){.P .P-mcta{height:44px;padding:0 4px 0 16px;gap:8px;font-size:14px}.P-mcta i{width:34px;height:34px}.P-mcta .P-lg{display:none}.P-mcta .P-sm{display:inline}.P .P-burger{width:44px;height:44px}.P .P-burger i{left:13px;right:13px}.P .P-burger i:first-child{top:17px}.P .P-burger i:last-child{top:25px}.P.open .P-burger i:first-child,.P.open .P-burger i:last-child{top:21px}.P-bar .P-w{gap:10px}.P-logo img{height:34px!important;max-width:calc(100vw - 210px)!important;object-fit:contain;object-position:left}.P.scrolled .P-logo img{height:32px!important}}
+@media (max-width:370px){.P .P-mcta{padding:0 16px}.P-mcta i{display:none}}
 """
 JS_A = COMMON_JS + """
 const nav = root.querySelector('.P-nav'), ind = root.querySelector('.P-ind');
