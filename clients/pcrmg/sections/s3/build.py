@@ -76,9 +76,9 @@ GRID = '\n.P{background-color:#0F1216!important}\n.P::after{content:"";position:
 DOTS = '<div class="P-grid" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:46%;top:12%"></i><i style="left:72%;top:40%"></i><i style="left:20%;top:78%"></i><i style="left:88%;top:86%"></i><i style="left:60%;top:64%"></i></div>'
 DATA = ''.join(f'<i hidden data-cert data-src="{s}" data-name="{n}" data-sub="{t}"></i>' for s, n, t, _ in CERTS)
 
-def page(P, title, css, html, js=''):
-    css = css + GRID
-    html = html.replace('aria-labelledby="P-title">', 'aria-labelledby="P-title">' + DOTS, 1)
+def page(P, title, css, html, js='', bg=None):
+    css = css + (bg or GRID)
+    html = html.replace('aria-labelledby="P-title">', 'aria-labelledby="P-title">' + (DOTS if bg is None else '<div class="P-grid" aria-hidden="true"></div>'), 1)
     block = f"""<!-- ===== Elementor HTML block: paste from here ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -215,7 +215,8 @@ C2_JS = """
     dots.forEach((d, j) => d.classList.toggle('on', j === k)); }, { passive:true });
 })();
 """
-page('cb', 'Certificates 2: Gallery', C2_CSS, C2)
+FLOOR = '\n.P{background:#0F1216!important}\n.P-grid{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-1;pointer-events:none;\n  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);\n  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;\n  mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}\n@media (max-width:980px){.P-grid{background-size:64px 64px,64px 64px,10px 10px,10px 10px}}\n'
+page('cb', 'Certificates 2: Gallery', C2_CSS, C2, bg=FLOOR)
 
 # ===================================================== 3. Wall: red band, plaque tiles, compact list on mobile
 C3_CSS = """
