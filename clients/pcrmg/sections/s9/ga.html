@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;background:#0F1216">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.ga{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.ga *,.ga *::before,.ga *::after{box-sizing:border-box}
+.ga h2,.ga h3,.ga p{margin:0;padding:0}
+.ga a{text-decoration:none!important}
+.ga-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.ga h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.ga-lead{margin-top:18px!important;color:#B4AFA5;font-size:18px;line-height:1.6;max-width:34em}
+.ga-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.ga-cta,.ga-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s,color .25s}
+.ga-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.ga-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.ga-cta:hover{background:#B92A22}.ga-cta:hover i{transform:translateX(3px)}
+.ga-ghost{padding:0 26px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}
+.ga-ghost:hover{border-color:#F2EEE6}
+.ga-cta svg,.ga-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ga-cta:focus-visible,.ga-ghost:focus-visible,.ga-c:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ga-c{display:flex;align-items:center;gap:16px;min-width:0;color:#F2EEE6!important}
+.ga-hx{position:relative;flex:none;width:52px;height:52px;display:grid;place-items:center;color:#FF5A4E}
+.ga-hx::before{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(210,51,42,.16);transition:background .3s}
+.ga-hx svg{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:color .3s}
+.ga-c:hover .ga-hx::before{background:linear-gradient(160deg,#FF5A4E,#A8241D)}.ga-c:hover .ga-hx{color:#fff}
+.ga-ct{display:flex;flex-direction:column;gap:4px;min-width:0}
+.ga-ct small{font:500 12.5px "Roboto Mono",monospace;color:#A9A49A;letter-spacing:.04em}
+.ga-ct b{font-size:clamp(16px,1.3vw,19px);font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.ga-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.ga.in .ga-rv{opacity:1;transform:none}
+
+.ga-panel{position:relative;overflow:hidden;max-width:1240px;margin:0 auto;border-radius:32px;padding:clamp(40px,5vw,72px);
+  background:radial-gradient(700px 420px at 85% 20%,#FF5A4E 0,transparent 60%),linear-gradient(140deg,#D2332A,#8E1F19);box-shadow:0 50px 100px -50px rgba(210,51,42,.7);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;align-items:center}
+.ga-panel::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,transparent 30%,#000);pointer-events:none}
+.ga-panel h2,.ga-panel .ga-lead{color:#fff}.ga-panel .ga-lead{color:rgba(255,255,255,.85)}
+.ga-panel .ga-cta{background:#fff;color:#B92A22!important;box-shadow:0 20px 40px -20px rgba(0,0,0,.5)}
+.ga-panel .ga-cta i{background:rgba(185,42,34,.12)}.ga-panel .ga-cta:hover{background:#F2EEE6}
+.ga-panel .ga-ghost{border-color:rgba(255,255,255,.45);color:#fff!important}.ga-panel .ga-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.ga-txt{position:relative}
+.ga-art{position:relative;width:100%;aspect-ratio:1/1;max-width:420px;justify-self:end}
+.ga-art svg{width:100%;height:100%;overflow:visible}
+.ga-strip{max-width:1240px;margin:20px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ga-strip .ga-c{padding:22px 24px;border-radius:20px;background:linear-gradient(180deg,#1A1F26,#13161B);border:1px solid rgba(255,255,255,.08);transition:border-color .3s}
+.ga-strip .ga-c:hover{border-color:rgba(255,90,78,.45)}
+@media (max-width:980px){.ga-panel{grid-template-columns:1fr}.ga-art{display:none}.ga-strip{grid-template-columns:1fr}}
+@media (max-width:860px){.ga-panel{border-radius:24px;padding:34px 22px}.ga-strip{margin-top:12px;gap:10px}.ga-strip .ga-c{padding:18px}}
+
+@media (max-width:860px){
+.ga{padding:68px 16px!important}
+.ga h2{font-size:38px}
+.ga-lead{font-size:16.5px}
+.ga-btns{flex-direction:column;margin-top:26px}
+.ga-cta,.ga-ghost{width:100%;justify-content:space-between}
+.ga-ghost{justify-content:center}
+.ga-hx{width:46px;height:46px}
+}
+@media (prefers-reduced-motion:reduce){.ga *{transition:none!important;animation:none!important}.ga-rv{opacity:1;transform:none}}
+</style>
+<section class="ga" id="get-help" aria-labelledby="ga-title">
+<div class="ga-floor" aria-hidden="true"></div>
+<div class="ga-panel ga-rv"><div class="ga-txt"><h2 id="ga-title">Lost crypto to a scam? Start with the facts.</h2><p class="ga-lead">Talk to a licensed investigator. We review your case and explain what can be traced, with no false promises.</p><div class="ga-btns"><a class="ga-cta" href="/contact-us/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="ga-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div></div><div class="ga-art" aria-hidden="true"><svg viewBox="0 0 400 400">
+<g fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5"><path id="ga-p" d="M60 300 L150 210 L250 250 L330 120"/><path d="M150 210 L170 90 M250 250 L300 330"/></g>
+<g fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="1.5">
+<polygon points="60,282 76,291 76,309 60,318 44,309 44,291"/><polygon points="150,190 167,200 167,220 150,230 133,220 133,200"/>
+<polygon points="250,232 266,241 266,259 250,268 234,259 234,241"/><polygon points="170,76 182,83 182,97 170,104 158,97 158,83"/><polygon points="300,318 311,324 311,336 300,342 289,336 289,324"/></g>
+<g class="ga-tgt"><circle cx="330" cy="120" r="34" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 6"/><polygon points="330,96 351,108 351,132 330,144 309,132 309,108" fill="#fff"/>
+<path d="M322 120l6 6 11-12" fill="none" stroke="#B92A22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle r="6" fill="#fff"><animateMotion dur="3.2s" repeatCount="indefinite" calcMode="linear"><mpath href="#ga-p"/></animateMotion></circle>
+<g font-family="Roboto Mono,monospace" font-size="12" fill="rgba(255,255,255,.85)"><text x="80" y="345">0x7a3…e91c</text><text x="262" y="78">Exchange identified</text></g>
+</svg></div></div><div class="ga-strip ga-rv" style="transition-delay:.15s"><a class="ga-c" href="tel:+13522195364"><span class="ga-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="ga-ct"><small>Call us</small><b>+1 (352) 219-5364</b></span></a><a class="ga-c" href="mailto:support@pcrmg.llc"><span class="ga-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="ga-ct"><small>Email us</small><b>support@pcrmg.llc</b></span></a><a class="ga-c" href="https://www.google.com/maps/search/?api=1&query=Los+Angeles%2C+CA+90045-6726" target="_blank" rel="noopener"><span class="ga-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="ga-ct"><small>Office</small><b>Los Angeles, CA 90045-6726</b></span></a></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.ga'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); return; }
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.1 }).observe(r);
+  const s = r.querySelector('svg[viewBox="0 0 400 400"]');
+  if (s && s.pauseAnimations) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations())).observe(s);
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body></html>

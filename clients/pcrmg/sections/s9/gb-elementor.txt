@@ -1,0 +1,77 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.gb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.gb *,.gb *::before,.gb *::after{box-sizing:border-box}
+.gb h2,.gb h3,.gb p{margin:0;padding:0}
+.gb a{text-decoration:none!important}
+.gb-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.gb h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.gb-lead{margin-top:18px!important;color:#B4AFA5;font-size:18px;line-height:1.6;max-width:34em}
+.gb-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.gb-cta,.gb-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s,color .25s}
+.gb-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.gb-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.gb-cta:hover{background:#B92A22}.gb-cta:hover i{transform:translateX(3px)}
+.gb-ghost{padding:0 26px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}
+.gb-ghost:hover{border-color:#F2EEE6}
+.gb-cta svg,.gb-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.gb-cta:focus-visible,.gb-ghost:focus-visible,.gb-c:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.gb-c{display:flex;align-items:center;gap:16px;min-width:0;color:#F2EEE6!important}
+.gb-hx{position:relative;flex:none;width:52px;height:52px;display:grid;place-items:center;color:#FF5A4E}
+.gb-hx::before{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(210,51,42,.16);transition:background .3s}
+.gb-hx svg{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:color .3s}
+.gb-c:hover .gb-hx::before{background:linear-gradient(160deg,#FF5A4E,#A8241D)}.gb-c:hover .gb-hx{color:#fff}
+.gb-ct{display:flex;flex-direction:column;gap:4px;min-width:0}
+.gb-ct small{font:500 12.5px "Roboto Mono",monospace;color:#A9A49A;letter-spacing:.04em}
+.gb-ct b{font-size:clamp(16px,1.3vw,19px);font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.gb-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.gb.in .gb-rv{opacity:1;transform:none}
+
+.gb-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(700px 460px at 50% 40%,rgba(210,51,42,.2),transparent 70%)}
+.gb-head{text-align:center;max-width:900px;margin:0 auto}
+.gb-head .gb-lead{margin-left:auto;margin-right:auto}
+.gb-head .gb-btns{justify-content:center}
+.gb-mark{position:relative;width:88px;height:88px;margin:0 auto 32px;display:grid;place-items:center}
+.gb-mark i{position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:linear-gradient(160deg,#FF5A4E,#A8241D)}
+.gb-mark svg{position:relative;width:34px;height:34px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.gb-mark::before,.gb-mark::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:1.5px solid rgba(255,90,78,.6);opacity:0}
+.gb.in .gb-mark::before{animation:gb-ring 3s cubic-bezier(.2,.7,.2,1) infinite}.gb.in .gb-mark::after{animation:gb-ring 3s 1.5s cubic-bezier(.2,.7,.2,1) infinite}
+@keyframes gb-ring{0%{transform:scale(.7);opacity:.9}70%,100%{transform:scale(1.5);opacity:0}}
+.gb-row{max-width:1140px;margin:clamp(48px,6vw,80px) auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.1)}
+.gb-row .gb-c{flex-direction:column;align-items:center;text-align:center;gap:14px;padding:36px 20px 6px}
+.gb-row .gb-c+.gb-c{border-left:1px solid rgba(255,255,255,.1)}
+.gb-row .gb-ct{align-items:center}
+@media (max-width:860px){.gb-mark{width:72px;height:72px;margin-bottom:24px}.gb-mark svg{width:28px;height:28px}
+.gb-row{grid-template-columns:1fr;margin-top:40px}.gb-row .gb-c{flex-direction:row;text-align:left;padding:20px 4px}.gb-row .gb-ct{align-items:flex-start}
+.gb-row .gb-c+.gb-c{border-left:0;border-top:1px solid rgba(255,255,255,.1)}}
+
+@media (max-width:860px){
+.gb{padding:68px 16px!important}
+.gb h2{font-size:38px}
+.gb-lead{font-size:16.5px}
+.gb-btns{flex-direction:column;margin-top:26px}
+.gb-cta,.gb-ghost{width:100%;justify-content:space-between}
+.gb-ghost{justify-content:center}
+.gb-hx{width:46px;height:46px}
+}
+@media (prefers-reduced-motion:reduce){.gb *{transition:none!important;animation:none!important}.gb-rv{opacity:1;transform:none}}
+</style>
+<section class="gb" id="get-help" aria-labelledby="gb-title">
+<div class="gb-floor" aria-hidden="true"></div>
+<div class="gb-glow" aria-hidden="true"></div><div class="gb-head gb-rv"><div class="gb-mark" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h2 id="gb-title">Lost crypto to a scam? Start with the facts.</h2><p class="gb-lead">Talk to a licensed investigator. We review your case and explain what can be traced, with no false promises.</p><div class="gb-btns"><a class="gb-cta" href="/contact-us/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="gb-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div></div><div class="gb-row gb-rv" style="transition-delay:.15s"><a class="gb-c" href="tel:+13522195364"><span class="gb-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="gb-ct"><small>Call us</small><b>+1 (352) 219-5364</b></span></a><a class="gb-c" href="mailto:support@pcrmg.llc"><span class="gb-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="gb-ct"><small>Email us</small><b>support@pcrmg.llc</b></span></a><a class="gb-c" href="https://www.google.com/maps/search/?api=1&query=Los+Angeles%2C+CA+90045-6726" target="_blank" rel="noopener"><span class="gb-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="gb-ct"><small>Office</small><b>Los Angeles, CA 90045-6726</b></span></a></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.gb'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); return; }
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.1 }).observe(r);
+  const s = r.querySelector('svg[viewBox="0 0 400 400"]');
+  if (s && s.pauseAnimations) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations())).observe(s);
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
