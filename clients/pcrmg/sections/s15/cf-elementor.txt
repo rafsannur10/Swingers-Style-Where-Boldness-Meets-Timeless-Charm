@@ -1,0 +1,87 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.cf{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.cf *,.cf *::before,.cf *::after{box-sizing:border-box}
+.cf h2,.cf h3,.cf p{margin:0;padding:0}
+.cf h2{font-weight:800;font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.05em;color:#F2EEE6}
+.cf-lead{margin-top:16px!important;color:#A9A49A;font-size:17.5px;line-height:1.55}
+.cf-q{margin:0!important;border:0!important;padding:0!important;background:none!important}
+.cf-q summary{list-style:none!important;display:flex;align-items:center;gap:18px;cursor:pointer;outline:none;padding:24px 28px;color:#F2EEE6;font-weight:700;font-size:clamp(18px,1.45vw,21px);line-height:1.35;letter-spacing:-.015em;-webkit-tap-highlight-color:transparent}
+.cf-q summary::-webkit-details-marker{display:none}.cf-q summary::marker{content:none}
+.cf-q summary:focus-visible{outline:2px solid #FF5A4E;outline-offset:-2px;border-radius:14px}
+.cf-qt{flex:1;min-width:0}
+.cf-pm{position:relative;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);transition:background-color .3s,border-color .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
+.cf-pm::before,.cf-pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:#F2EEE6;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.cf-pm::after{transform:rotate(90deg)}
+.cf-q[open] .cf-pm{background:#D2332A;border-color:#D2332A;transform:rotate(180deg)}
+.cf-q[open] .cf-pm::after{transform:rotate(0)}
+.cf-q summary:hover .cf-pm{border-color:#FF5A4E}
+.cf-a{overflow:hidden}
+.cf-a p{padding:0 28px 26px;color:#B4AFA5;font-size:16.5px;line-height:1.7;max-width:62em}
+.cf-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 28px;border-radius:999px;background:#D2332A;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:16px;box-shadow:0 20px 40px -18px rgba(210,51,42,.8);transition:background-color .25s}
+.cf-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.cf-cta svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.cf-cta:hover{background:#B92A22}.cf-cta:hover i{transform:translateX(3px)}
+.cf-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.cf-ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cf-rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.cf.in .cf-rv{opacity:1;transform:none}
+
+.cf-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.cf-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(620px 520px at 50% 30%,rgba(210,51,42,.13),transparent 70%)}
+
+.cf-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,80px);max-width:1240px;margin:0 auto;align-items:start}
+.cf-side{position:sticky;top:100px}
+.cf-help{margin-top:36px;padding:28px;border-radius:22px;background:linear-gradient(160deg,#D2332A,#8E1F19);box-shadow:0 30px 60px -30px rgba(210,51,42,.6);position:relative;overflow:hidden}
+.cf-help h3{font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.cf-help p{margin-top:8px!important;color:rgba(255,255,255,.82);font-size:16px;line-height:1.6}
+.cf-help .cf-cta{margin-top:22px;background:#fff;color:#B92A22!important;box-shadow:none}
+.cf-help .cf-cta i{background:rgba(185,42,34,.12)}
+.cf-help .cf-cta:hover{background:#F2EEE6}
+.cf-list{display:grid;gap:12px}
+.cf-q{border-radius:18px!important;background:linear-gradient(180deg,#1A1F26,#13161B)!important;border:1px solid rgba(255,255,255,.08)!important;transition:border-color .3s}
+.cf-q[open]{border-color:rgba(255,90,78,.45)!important}
+.cf-q:hover{border-color:rgba(255,255,255,.16)!important}
+.cf-q[open]:hover{border-color:rgba(255,90,78,.6)!important}
+@media (max-width:980px){.cf-wrap{grid-template-columns:1fr;gap:32px}.cf-side{position:static;text-align:center}.cf-help{text-align:left}}
+@media (max-width:860px){.cf-help{margin-top:28px;padding:22px}.cf-list{gap:10px}.cf-q{border-radius:16px!important}}
+
+@media (max-width:860px){
+.cf{padding:68px 16px!important}
+.cf-lead{font-size:16px}
+.cf-q summary{padding:20px 18px;gap:14px;font-size:17px}
+.cf-pm{width:34px;height:34px}
+.cf-a p{padding:0 18px 22px;font-size:16px}
+.cf-cta{width:100%;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){.cf *{transition:none!important;animation:none!important}.cf-rv{opacity:1;transform:none}}
+</style>
+<section class="cf" id="contact-faq" aria-labelledby="cf-title">
+<div class="cf-floor" aria-hidden="true"></div><div class="cf-glow" aria-hidden="true"></div>
+<div class="cf-wrap"><aside class="cf-side cf-rv"><h2 id="cf-title">Before you reach out.</h2><p class="cf-lead">Quick answers about contacting us, what to send and what happens next.</p><div class="cf-help"><h3>Still have questions?</h3><p>Tell us about your case. An investigator will review it and reply with clear next steps.</p><a class="cf-cta" href="#submit-case">Talk to an investigator <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></aside><div class="cf-list"><details class="cf-q cf-rv" data-cat="report" style="transition-delay:0.10s" open><summary><span class="cf-qt">What should I include when I contact you?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>Tell us what happened and when. If you have them, include wallet addresses, transaction IDs, dates and amounts, and screenshots of chats, emails or the platform. Send what you have; we will tell you what else helps.</p></div></details><details class="cf-q cf-rv" data-cat="report" style="transition-delay:0.16s"><summary><span class="cf-qt">What happens after I submit the form?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>An investigator reviews your case and contacts you by email or phone. We may ask follow-up questions, then explain what can be traced, the cost and the timeline before any work begins.</p></div></details><details class="cf-q cf-rv" data-cat="safety" style="transition-delay:0.22s"><summary><span class="cf-qt">Do I have to pay to talk to you?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>You can send us your case and ask questions before you decide anything. If you choose to go ahead, you receive a written quote first, so you know the cost up front.</p></div></details><details class="cf-q cf-rv" data-cat="safety" style="transition-delay:0.28s"><summary><span class="cf-qt">Is my information kept confidential?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>Yes. Your case details are handled confidentially and used only for your investigation.</p></div></details><details class="cf-q cf-rv" data-cat="trace" style="transition-delay:0.34s"><summary><span class="cf-qt">Should I report to the police before contacting you?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>You can contact us at any time. We still recommend filing with the FBI at ic3.gov and with your local police as soon as you can, and keeping every reference number.</p></div></details><details class="cf-q cf-rv" data-cat="trace" style="transition-delay:0.40s"><summary><span class="cf-qt">I am not in Los Angeles. Can you still help?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>Blockchain tracing works from public records, so many cases do not depend on where you live. Tell us where you are and what happened, and we will confirm whether we can take your case.</p></div></details><details class="cf-q cf-rv" data-cat="safety" style="transition-delay:0.46s"><summary><span class="cf-qt">Someone contacted me saying they are from PCRMG. How do I check?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>Only use the phone number and email on this website. If anyone reaches out first offering to recover your funds, call us on the number here before you share anything or pay.</p></div></details><details class="cf-q cf-rv" data-cat="report" style="transition-delay:0.52s"><summary><span class="cf-qt">Can I send documents or screenshots?</span><span class="cf-pm" aria-hidden="true"></span></summary><div class="cf-a"><p>Yes. Describe them in the form, and after we reply you can send files to support@pcrmg.llc.</p></div></details></div></div>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What should I include when I contact you?", "acceptedAnswer": {"@type": "Answer", "text": "Tell us what happened and when. If you have them, include wallet addresses, transaction IDs, dates and amounts, and screenshots of chats, emails or the platform. Send what you have; we will tell you what else helps."}}, {"@type": "Question", "name": "What happens after I submit the form?", "acceptedAnswer": {"@type": "Answer", "text": "An investigator reviews your case and contacts you by email or phone. We may ask follow-up questions, then explain what can be traced, the cost and the timeline before any work begins."}}, {"@type": "Question", "name": "Do I have to pay to talk to you?", "acceptedAnswer": {"@type": "Answer", "text": "You can send us your case and ask questions before you decide anything. If you choose to go ahead, you receive a written quote first, so you know the cost up front."}}, {"@type": "Question", "name": "Is my information kept confidential?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your case details are handled confidentially and used only for your investigation."}}, {"@type": "Question", "name": "Should I report to the police before contacting you?", "acceptedAnswer": {"@type": "Answer", "text": "You can contact us at any time. We still recommend filing with the FBI at ic3.gov and with your local police as soon as you can, and keeping every reference number."}}, {"@type": "Question", "name": "I am not in Los Angeles. Can you still help?", "acceptedAnswer": {"@type": "Answer", "text": "Blockchain tracing works from public records, so many cases do not depend on where you live. Tell us where you are and what happened, and we will confirm whether we can take your case."}}, {"@type": "Question", "name": "Someone contacted me saying they are from PCRMG. How do I check?", "acceptedAnswer": {"@type": "Answer", "text": "Only use the phone number and email on this website. If anyone reaches out first offering to recover your funds, call us on the number here before you share anything or pay."}}, {"@type": "Question", "name": "Can I send documents or screenshots?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Describe them in the form, and after we reply you can send files to support@pcrmg.llc."}}]}</script>
+<script>
+(() => { const r = document.querySelector('.cf'); if (!r) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) r.classList.add('in'); else new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.08 }).observe(r);
+  const qs = [...r.querySelectorAll('.cf-q')];
+  const anim = (d, open) => { const a = d.querySelector('.cf-a');
+    if (reduce || !a.animate){ d.open = open; return; }
+    if (open){ d.open = true; const h = a.scrollHeight; a.animate([{height:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'}); }
+    else { const h = a.scrollHeight; const k = a.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],{duration:280,easing:'cubic-bezier(.4,0,.2,1)'}); k.onfinish = () => { d.open = false; }; } };
+  qs.forEach(d => d.querySelector('summary').addEventListener('click', ev => { ev.preventDefault();
+    const open = !d.open; if (open) qs.forEach(o => { if (o !== d && o.open) anim(o, false); }); anim(d, open); }));
+  r.querySelectorAll('.cf-tab').forEach(t => t.addEventListener('click', () => {
+    r.querySelectorAll('.cf-tab').forEach(b => b.setAttribute('aria-selected', b === t ? 'true' : 'false'));
+    const f = t.dataset.f; qs.forEach(d => { d.hidden = !(f === 'all' || d.dataset.cat === f); });
+  }));
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
