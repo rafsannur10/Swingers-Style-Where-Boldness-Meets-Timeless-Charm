@@ -1,0 +1,136 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.pcs{--bg:#0F1216;--panel:#161A1F;--txt:#F2EEE6;--mute:#A9A49A;--line:#2A2F36;--field:#1B1F25;--cta:#5BD68A;--cta-2:#7BE3A2;--err:#FF8A7A;
+  background:var(--bg);color:var(--txt);font-family:"Inter Tight",system-ui,sans-serif;padding:clamp(64px,9vw,120px) clamp(20px,4.5vw,64px)}
+.pcs *,.pcs *::before,.pcs *::after{box-sizing:border-box}
+.pcs__in{max-width:1280px;margin:0 auto}
+.pcs__head{text-align:center;max-width:720px;margin:0 auto clamp(40px,5vw,64px)}
+.pcs h2{margin:0;font-weight:600;font-size:clamp(32px,3.6vw,52px);line-height:1.05;letter-spacing:-.025em;text-wrap:balance}
+.pcs__head p{margin:16px auto 0;font-size:18px;line-height:1.6;color:var(--mute);max-width:36em}
+.pcs__grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(28px,4vw,56px);align-items:center}
+/* video */
+.pcs__video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.pcs__video video{display:block;width:100%;height:100%;object-fit:cover}
+.pcs__play{position:absolute;inset:0;display:grid;place-items:center;border:0;padding:0;background:linear-gradient(0deg,rgba(15,18,22,.55),rgba(15,18,22,.15));cursor:pointer;transition:opacity .25s ease-out}
+.pcs__play span{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:var(--cta);box-shadow:0 0 0 10px rgba(91,214,138,.18);transition:transform .2s ease-out,background-color .2s ease-out}
+.pcs__play svg{width:30px;height:30px;margin-left:5px;fill:#05200F}
+.pcs__play:hover span{transform:scale(1.06);background:var(--cta-2)}
+.pcs__play:focus-visible{outline:3px solid var(--txt);outline-offset:-6px}
+.pcs__video.is-playing .pcs__play{opacity:0;pointer-events:none}
+/* form */
+.pcs__form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,2.6vw,34px)}
+.pcs__form h3{margin:0 0 20px;font-size:22px;font-weight:600;letter-spacing:-.01em}
+.pcs__row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pcs__f{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.pcs__f label{font-size:14px;font-weight:500;color:#DAD5CB}
+.pcs__f input,.pcs__f textarea{width:100%;min-height:50px;padding:12px 14px;font:15.5px "Inter Tight",sans-serif;color:var(--txt);background:var(--field);border:1.5px solid #3A3F47;border-radius:8px;transition:border-color .15s ease-out}
+.pcs__f textarea{min-height:132px;resize:vertical;line-height:1.5}
+.pcs__f input::placeholder,.pcs__f textarea::placeholder{color:#7E7A72}
+.pcs__f input:hover,.pcs__f textarea:hover{border-color:#5A6068}
+.pcs__f input:focus-visible,.pcs__f textarea:focus-visible{outline:none;border-color:var(--cta);box-shadow:0 0 0 3px rgba(91,214,138,.25)}
+.pcs__f [aria-invalid="true"]{border-color:var(--err)}
+.pcs__err{min-height:0;font-size:13px;color:var(--err)}
+.pcs__err:empty{display:none}
+.pcs__money{position:relative}.pcs__money input{padding-left:30px}
+.pcs__money::before{content:"$";position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mute);font-size:15.5px}
+.pcs__send{width:100%;min-height:54px;margin-top:4px;font:600 16px "Inter Tight",sans-serif;color:#05200F;background:var(--cta);border:0;border-radius:8px;cursor:pointer;transition:background-color .2s ease-out}
+.pcs__send:hover{background:var(--cta-2)}.pcs__send:focus-visible{outline:3px solid var(--txt);outline-offset:3px}
+.pcs__send[disabled]{opacity:.6;cursor:progress}
+.pcs__note{margin:12px 0 0;font-size:13px;line-height:1.5;color:var(--mute)}
+.pcs__status{margin:12px 0 0;font-size:14.5px;font-weight:500}.pcs__status:empty{display:none}
+.pcs__status.ok{color:var(--cta)}.pcs__status.bad{color:var(--err)}
+/* stats */
+.pcs__stats{margin:clamp(48px,6vw,80px) 0 0;padding:clamp(28px,3vw,40px) 0 0;border-top:1px solid var(--line);list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.pcs__stats li{padding-left:20px;border-left:2px solid var(--line)}
+.pcs__stats b{display:block;font-weight:600;font-size:clamp(34px,3.4vw,48px);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.pcs__stats span{display:block;margin-top:10px;font-size:15px;color:var(--mute)}
+@media (max-width:960px){.pcs__grid{grid-template-columns:1fr}.pcs__stats{grid-template-columns:1fr 1fr;row-gap:32px}}
+@media (max-width:520px){.pcs__row{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce){.pcs *{transition:none!important}}
+</style>
+
+<section class="pcs" id="contact" aria-labelledby="pcs-title">
+ <div class="pcs__in">
+  <header class="pcs__head">
+    <h2 id="pcs-title">Lost crypto to a scam? Tell us what happened.</h2>
+    <p>Watch how we trace stolen funds, then send us your case. A licensed investigator reviews every submission.</p>
+  </header>
+
+  <div class="pcs__grid">
+    <div class="pcs__video">
+      <video id="pcs-vid" preload="metadata" playsinline src="https://pcrmg.llc/wp-content/uploads/2026/12/Untitled-design-9.mp4"></video>
+      <button class="pcs__play" type="button" aria-label="Play video"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4l14 8-14 8z"/></svg></span></button>
+    </div>
+
+    <!-- EDIT: set data-email to the inbox that should receive cases -->
+    <form class="pcs__form" data-email="info@pcrmg.llc" novalidate>
+      <h3>Submit a case</h3>
+      <div class="pcs__row">
+        <div class="pcs__f"><label for="pcs-name">Name</label><input id="pcs-name" name="name" autocomplete="name" required><p class="pcs__err" id="pcs-name-e"></p></div>
+        <div class="pcs__f"><label for="pcs-email">Email</label><input id="pcs-email" name="email" type="email" autocomplete="email" required><p class="pcs__err" id="pcs-email-e"></p></div>
+      </div>
+      <div class="pcs__row">
+        <div class="pcs__f"><label for="pcs-phone">Phone</label><input id="pcs-phone" name="phone" type="tel" autocomplete="tel" required><p class="pcs__err" id="pcs-phone-e"></p></div>
+        <div class="pcs__f"><label for="pcs-amt">Amount lost (USD)</label><div class="pcs__money"><input id="pcs-amt" name="amount" inputmode="decimal" placeholder="25,000"></div><p class="pcs__err" id="pcs-amt-e"></p></div>
+      </div>
+      <div class="pcs__f"><label for="pcs-msg">Message</label><textarea id="pcs-msg" name="message" placeholder="What happened, when, and which coin or platform was used." required></textarea><p class="pcs__err" id="pcs-msg-e"></p></div>
+      <button class="pcs__send" type="submit">Send case</button>
+      <p class="pcs__status" role="status" aria-live="polite"></p>
+      <p class="pcs__note">We never ask for wallet passwords or seed phrases, and we never charge a "recovery fee" upfront.</p>
+    </form>
+  </div>
+
+  <!-- EDIT: replace ## with your real, verifiable numbers -->
+  <ul class="pcs__stats">
+    <li><b data-count="##">##</b><span>Cases traced</span></li>
+    <li><b data-count="##">##</b><span>Countries served</span></li>
+    <li><b>A+</b><span>BBB rating since 2019</span></li>
+    <li><b>#188693</b><span>CA BSIS license</span></li>
+  </ul>
+ </div>
+</section>
+
+<script>
+(() => {
+  const root = document.querySelector('.pcs'); if (!root) return;
+  // video
+  const box = root.querySelector('.pcs__video'), vid = box.querySelector('video'), btn = box.querySelector('.pcs__play');
+  btn.addEventListener('click', () => { vid.controls = true; vid.play(); box.classList.add('is-playing'); vid.focus(); });
+  vid.addEventListener('ended', () => box.classList.remove('is-playing'));
+
+  // count-up for numeric stats (skips placeholders)
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nums = [...root.querySelectorAll('[data-count]')].filter(b => /^\d+$/.test(b.dataset.count));
+  nums.forEach(b => b.textContent = reduce ? Number(b.dataset.count).toLocaleString('en-US') + '+' : '0');
+  if (!reduce && nums.length) new IntersectionObserver((es, io) => es.forEach(e => { if (!e.isIntersecting) return; io.disconnect();
+    const t0 = performance.now(); const tick = t => { const k = Math.min(1, (t - t0) / 1400), ease = 1 - Math.pow(1 - k, 3);
+      nums.forEach(b => b.textContent = Math.round(b.dataset.count * ease).toLocaleString('en-US') + (k === 1 ? '+' : '')); if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick); }), { threshold:.4 }).observe(root.querySelector('.pcs__stats'));
+
+  // form
+  const f = root.querySelector('.pcs__form'), status = f.querySelector('.pcs__status');
+  const rules = {
+    name:   v => v.trim() ? '' : 'Enter your name.',
+    email:  v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Enter an email like name@example.com.',
+    phone:  v => v.replace(/\D/g, '').length >= 7 ? '' : 'Enter a phone number we can call.',
+    amount: v => !v.trim() || /^[\d,]+(\.\d{1,2})?$/.test(v.trim()) ? '' : 'Use numbers only, for example 25,000.',
+    message:v => v.trim().length >= 10 ? '' : 'Tell us briefly what happened.'
+  };
+  const check = el => { const msg = rules[el.name](el.value), e = document.getElementById(el.id + '-e');
+    e.textContent = msg; el.setAttribute('aria-invalid', msg ? 'true' : 'false'); msg ? el.setAttribute('aria-describedby', e.id) : el.removeAttribute('aria-describedby'); return !msg; };
+  [...f.elements].filter(el => rules[el.name]).forEach(el => el.addEventListener('blur', () => el.value && check(el)));
+  f.addEventListener('submit', ev => {
+    ev.preventDefault(); status.textContent = ''; status.className = 'pcs__status';
+    const fields = [...f.elements].filter(el => rules[el.name]), bad = fields.filter(el => !check(el));
+    if (bad.length){ bad[0].focus(); return; }
+    const d = Object.fromEntries(new FormData(f));
+    const body = `Name: ${d.name}\nEmail: ${d.email}\nPhone: ${d.phone}\nAmount lost: $${d.amount || 'not given'}\n\n${d.message}`;
+    location.href = `mailto:${f.dataset.email}?subject=${encodeURIComponent('New case: ' + d.name)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Your email app is opening with the case details. Press send there to submit.'; status.classList.add('ok');
+  });
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
