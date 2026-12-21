@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCRMG hero: Fund flow</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.pfx{--bg:#0F1216;--txt:#F2EEE6;--mute:#A9A49A;--cta:#F2B441;--cta-2:#F7C866;
+  position:relative;min-height:max(100svh,780px);background:var(--bg);color:var(--txt);font-family:"Schibsted Grotesk",system-ui,sans-serif;overflow:hidden;isolation:isolate}
+.pfx *,.pfx *::before,.pfx *::after{box-sizing:border-box}
+.pfx__stage{position:absolute;inset:0;z-index:-1}
+.pfx__stage canvas{display:block;width:100%;height:100%}
+.pfx__shade{position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(15,18,22,.96) 0%,rgba(15,18,22,.86) 30%,rgba(15,18,22,0) 50%)}
+.pfx__bar{display:flex;align-items:center;justify-content:space-between;padding:26px clamp(20px,4.5vw,64px)}
+.pfx__brand{color:var(--txt);text-decoration:none;font-weight:700;font-size:18px;line-height:1.2}
+.pfx__brand span{display:block;font-weight:500;font-size:12.5px;color:var(--mute)}
+.pfx__nav{display:flex;gap:clamp(18px,2.4vw,36px);font-size:15px;font-weight:500}
+.pfx__nav a{color:var(--txt);text-decoration:none;padding:10px 0}.pfx__nav a:hover{color:var(--cta-2)}
+.pfx__copy{position:relative;padding:clamp(24px,8vh,96px) clamp(20px,4.5vw,64px) 48px;max-width:640px}
+.pfx h1{margin:0;font-weight:600;font-size:clamp(42px,5vw,74px);line-height:1;letter-spacing:-.035em;text-wrap:balance}
+.pfx__lede{margin:24px 0 0;font-size:18.5px;line-height:1.6;color:var(--mute);max-width:31em}
+.pfx__form{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px}
+.pfx__form label{flex-basis:100%;font-size:14.5px;font-weight:600}
+.pfx__form input{flex:1 1 220px;min-width:0;min-height:54px;padding:0 16px;font:14.5px "IBM Plex Mono",monospace;color:var(--txt);background:#181C22;border:1.5px solid #3A3F47;border-radius:6px}
+.pfx__form input::placeholder{color:#8A867E}
+.pfx__form input:focus-visible{outline:3px solid var(--cta);outline-offset:2px}
+.pfx__form button{min-height:54px;padding:0 24px;font:600 16px "Schibsted Grotesk",sans-serif;color:#1E1503;background:var(--cta);border:0;border-radius:6px;cursor:pointer;transition:background-color .2s ease-out}
+.pfx__form button:hover{background:var(--cta-2)}.pfx__form button:focus-visible{outline:3px solid var(--txt);outline-offset:3px}
+.pfx__hint{flex-basis:100%;margin:2px 0 0;font-size:13.5px;color:var(--mute)}.pfx__hint a{color:var(--txt);font-weight:600}
+.pfx__proof{margin:36px 0 0;padding:0;list-style:none;display:flex;gap:32px;font-size:14px;color:var(--mute)}
+.pfx__proof b{display:block;color:var(--txt);font-size:15px;font-weight:600}
+.pfx__note{position:absolute;right:clamp(20px,4.5vw,64px);bottom:26px;margin:0;max-width:520px;text-align:right;font-size:12.5px;line-height:1.5;color:var(--mute)}
+.pfx-l{font:500 12px/1.35 "IBM Plex Mono",monospace;color:#CFC9BD;white-space:nowrap;pointer-events:none;text-shadow:0 1px 10px #0F1216,0 0 3px #0F1216}
+.pfx-l b{display:block;font:600 13.5px "Schibsted Grotesk",sans-serif;color:#fff}
+.pfx-l--hot b{color:#FF8A70}.pfx-l--end b{color:#7EE0A4}
+@media (max-width:960px){.pfx__nav a:not(:last-child){display:none}.pfx__shade{background:rgba(15,18,22,.8)}.pfx__note{position:static;text-align:left;padding:0 20px 24px}}
+</style>
+
+<section class="pfx" aria-labelledby="pfx-title">
+  <div class="pfx__stage" aria-hidden="true"></div>
+  <div class="pfx__shade"></div>
+  <header class="pfx__bar">
+    <a class="pfx__brand" href="/">Premier Consulting<span>& Risk Management Group</span></a>
+    <nav class="pfx__nav" aria-label="Main"><a href="#services">Services</a><a href="#how">How tracing works</a><a href="#about">About</a><a href="tel:+13235285393">(323) 528-5393</a></nav>
+  </header>
+  <div class="pfx__copy">
+    <h1 id="pfx-title">See where every dollar of your crypto went.</h1>
+    <p class="pfx__lede">Scammers split stolen funds across dozens of wallets. Our licensed investigators follow each split and show you, in a written report, where the money landed.</p>
+    <form class="pfx__form" action="#contact" method="get">
+      <label for="pfx-tx">Start with one transaction</label>
+      <input id="pfx-tx" name="tx" type="text" autocomplete="off" spellcheck="false" placeholder="Transaction ID or wallet">
+      <button type="submit">Request a tracing review</button>
+      <p class="pfx__hint">Or call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
+    </form>
+    <ul class="pfx__proof"><li><b>CA BSIS License #188693</b>State-licensed investigators</li><li><b>BBB A+ accredited</b>Since 2019</li></ul>
+  </div>
+  <p class="pfx__note">Illustrative trace. A report shows where funds moved; recovery depends on exchanges, courts and law enforcement.</p>
+</section>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const root = document.querySelector('.pfx'), stage = root.querySelector('.pfx__stage');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({ antialias:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+stage.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer(); labels.domElement.style.cssText = 'position:absolute;inset:0;pointer-events:none';
+stage.appendChild(labels.domElement);
+
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#0F1216');
+scene.fog = new THREE.Fog('#0F1216', 3200, 5600);
+const camera = new THREE.PerspectiveCamera(30, 1, 10, 6000);
+const world = new THREE.Group(); scene.add(world);
+
+// floor of dots
+{ const g = new THREE.BufferGeometry(), a = [];
+  for (let x = -1400; x <= 1600; x += 40) for (let z = -900; z <= 900; z += 40) a.push(x, -2, z);
+  g.setAttribute('position', new THREE.Float32BufferAttribute(a, 3));
+  world.add(new THREE.Points(g, new THREE.PointsMaterial({ color:'#2C3138', size:2.2, sizeAttenuation:false }))); }
+
+// amounts (USDT)
+const TOTAL = 48200, K = 110 / TOTAL;
+const PEELS = [ // u on main, side, amount, label, end offset
+  { u:.26, s:-1, amt:3100, name:'Wallet 0x91c…4e2', dx:300, dz:330 },
+  { u:.40, s: 1, amt:5400, name:'Wallet 0x3fa…b07', dx:320, dz:360 },
+  { u:.55, s:-1, amt:2750, name:'Wallet 0xd18…9a1', dx:280, dz:300 },
+  { u:.68, s: 1, amt:8000, name:'OTC broker wallet', dx:300, dz:330 },
+];
+const main = new THREE.CatmullRomCurve3([
+  new THREE.Vector3(-560, 0, 40), new THREE.Vector3(-300, 0, -20), new THREE.Vector3(-40, 0, 30),
+  new THREE.Vector3(220, 0, -10), new THREE.Vector3(450, 0, 20), new THREE.Vector3(660, 0, 0)]);
+const remain = u => { let w = TOTAL; for (const p of PEELS) w -= p.amt * THREE.MathUtils.smoothstep(u, p.u - .02, p.u + .05); return w; };
+
+// ribbon shader: draw-on + directional flow streaks
+const ribVert = `attribute float aU; varying float vU; varying vec2 vUv; void main(){ vU = aU; vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`;
+const ribFrag = `uniform vec3 uCol; uniform float uP, uT, uA; varying float vU; varying vec2 vUv;
+  void main(){ if (vUv.x > uP) discard;
+    float edge = smoothstep(0., .12, vUv.y) * smoothstep(1., .88, vUv.y);
+    float streak = pow(.5 + .5*sin((vUv.x*40. - uT*1.6) * 6.2831), 6.);
+    float rim = 1. - smoothstep(.0, .06, min(vUv.y, 1.-vUv.y));
+    vec3 c = uCol * (.42 + .5*streak) + uCol * rim * .9;
+    float head = smoothstep(uP - .03, uP, vUv.x);
+    gl_FragColor = vec4(c + head*.6, (.55 + .45*edge) * uA); }`;
+function ribbon(curve, widthAt, col, n = 220){
+  const pos = [], uv = [], idx = [], up = new THREE.Vector3(0,1,0);
+  for (let i = 0; i <= n; i++){
+    const u = i/n, p = curve.getPointAt(u), t = curve.getTangentAt(u), s = new THREE.Vector3().crossVectors(up, t).normalize(), w = widthAt(u)/2;
+    pos.push(p.x + s.x*w, p.y, p.z + s.z*w, p.x - s.x*w, p.y, p.z - s.z*w); uv.push(u, 0, u, 1);
+    if (i < n){ const a = i*2; idx.push(a, a+1, a+2, a+1, a+3, a+2); }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setAttribute('aU', new THREE.Float32BufferAttribute(uv.filter((_, k) => k%2===0), 1)); g.setIndex(idx);
+  const m = new THREE.ShaderMaterial({ vertexShader:ribVert, fragmentShader:ribFrag, transparent:true, depthWrite:false, side:THREE.DoubleSide,
+    uniforms:{ uCol:{ value:new THREE.Color(col) }, uP:{ value: reduce ? 1 : 0 }, uT:{ value:0 }, uA:{ value:1 } } });
+  const mesh = new THREE.Mesh(g, m); world.add(mesh); return m;
+}
+const flows = [];
+flows.push({ m: ribbon(main, u => remain(u)*K, '#E9862F'), curve:main, start:0, dur:2.6, n:70, w:u => remain(u)*K });
+// victim → scam feeder
+const feed = new THREE.CatmullRomCurve3([new THREE.Vector3(-660, 0, -330), new THREE.Vector3(-640, 0, -140), new THREE.Vector3(-560, 0, 40)]);
+flows.unshift({ m: ribbon(feed, () => TOTAL*K, '#6E8FD8'), curve:feed, start:-.9, dur:.9, n:18, w:() => TOTAL*K });
+
+const labelAt = (p, html, cls, dx, dy) => { const el = document.createElement('div');
+  el.innerHTML = `<div class="pfx-l ${cls||''}" style="transform:translate(${dx}px,${dy}px)">${html}</div>`; el.style.opacity = reduce ? 1 : 0;
+  const o = new CSS2DObject(el); o.position.copy(p); world.add(o); return el; };
+
+const nodeMat = c => new THREE.MeshStandardMaterial({ color:c, emissive:c, emissiveIntensity:.35, roughness:.5, transparent:true, opacity: reduce ? 1 : 0 });
+const ends = [];
+PEELS.forEach(p => {
+  const a = main.getPointAt(p.u), t = main.getTangentAt(p.u), s = new THREE.Vector3(-t.z, 0, t.x).normalize();
+  const w0 = remain(p.u - .03)*K/2, start = a.clone().addScaledVector(s, p.s*(w0 - p.amt*K/2));
+  const end = new THREE.Vector3(a.x + p.dx, 0, a.z + p.s*p.dz);
+  const c = new THREE.CatmullRomCurve3([start, start.clone().add(new THREE.Vector3(120, 0, p.s*30)), end.clone().add(new THREE.Vector3(-90, 0, -p.s*120)), end]);
+  const startT = 2.6*p.u - .1;
+  flows.push({ m: ribbon(c, () => p.amt*K, '#F2B441', 120), curve:c, start:startT, dur:1.1, n:Math.round(p.amt/600)+4, w:() => p.amt*K });
+  const node = new THREE.Mesh(new THREE.CylinderGeometry(18, 18, 14, 6), nodeMat('#C9C2B4')); node.position.copy(end).setY(7); world.add(node);
+  ends.push({ mesh:node, at:startT + 1.1, el: labelAt(end, `<b>${p.name}</b>${p.amt.toLocaleString('en-US')} USDT`, '', p.s>0?-60:-60, p.s>0?26:-62) });
+});
+// nodes: victim, scam, exchange
+const vic = new THREE.Mesh(new THREE.CylinderGeometry(26, 26, 16, 6), nodeMat('#7EA2F0')); vic.position.set(-660, 8, -330); world.add(vic);
+ends.push({ mesh:vic, at:-1.2, el: labelAt(vic.position, '<b>Your wallet</b>48,200 USDT', '', -50, -72) });
+const scam = new THREE.Mesh(new THREE.CylinderGeometry(30, 30, 18, 6), nodeMat('#FF5B45')); scam.position.set(-560, 9, 40); world.add(scam);
+ends.push({ mesh:scam, at:-.2, el: labelAt(scam.position, '<b>Scam address</b>0x8b2…e61', 'pfx-l--hot', -10, 44) });
+const exEnd = main.getPointAt(1);
+const ex = new THREE.Group(); ex.position.copy(exEnd).add(new THREE.Vector3(70, 0, 0)); world.add(ex);
+const exMat = nodeMat('#3FBF78'); exMat.emissiveIntensity = .25;
+const exBox = new THREE.Mesh(new THREE.BoxGeometry(110, 150, 150), exMat); exBox.position.y = 75; ex.add(exBox);
+const exEdge = new THREE.LineSegments(new THREE.EdgesGeometry(exBox.geometry), new THREE.LineBasicMaterial({ color:'#9FF0C2', transparent:true, opacity: reduce ? .9 : 0 })); exEdge.position.y = 75; ex.add(exEdge);
+ends.push({ mesh:exBox, line:exEdge, at:2.6, el: labelAt(ex.position.clone().setY(150), '<b>Exchange deposit</b>28,950 USDT<br>KYC account identified', 'pfx-l--end', -70, -110) });
+// main remaining label at mid
+
+scene.add(new THREE.HemisphereLight('#FFF4E2', '#0F1216', 1.6));
+const dl = new THREE.DirectionalLight('#ffffff', 1.4); dl.position.set(300, 800, 500); scene.add(dl);
+
+// flowing particles
+const dot = new THREE.SphereGeometry(2.6, 8, 6);
+const pCount = flows.reduce((n, f) => n + f.n, 0);
+const parts = new THREE.InstancedMesh(dot, new THREE.MeshBasicMaterial({ color:'#FFF1D6' }), pCount); world.add(parts);
+const pData = []; flows.forEach((f, fi) => { for (let i = 0; i < f.n; i++) pData.push({ fi, o:Math.random(), lane:Math.random()-.5, sp:.9 + Math.random()*.3 }); });
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+composer.addPass(new UnrealBloomPass(new THREE.Vector2(1,1), .55, .55, .5));
+composer.addPass(new OutputPass());
+
+let W = 1, H = 1;
+function resize(){
+  W = root.clientWidth; H = root.clientHeight;
+  renderer.setSize(W, H); labels.setSize(W, H); composer.setSize(W, H);
+  camera.aspect = W/H; camera.updateProjectionMatrix();
+  const wide = W > 960, d = wide ? 3300 * Math.max(1, 1.6 / (W/H)) : 4200;
+  camera.position.set(wide ? -60 : 0, d*.62, d*.78); camera.lookAt(wide ? -60 : 0, 0, 40);
+  world.position.x = wide ? 380 : 0;
+}
+resize(); addEventListener('resize', resize);
+
+const ptr = new THREE.Vector2();
+if (!reduce) root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); ptr.set((e.clientX-r.left)/r.width-.5, (e.clientY-r.top)/r.height-.5); });
+const clock = new THREE.Clock(), M = new THREE.Matrix4(), T0 = 1.3;
+renderer.setAnimationLoop(() => {
+  const t = clock.getElapsedTime(), s = t - T0;
+  flows.forEach(f => { f.m.uniforms.uT.value = t; if (!reduce) f.m.uniforms.uP.value = THREE.MathUtils.clamp((s - f.start) / f.dur, 0, 1); });
+  ends.forEach(e => { const a = reduce ? 1 : THREE.MathUtils.clamp((s - e.at) / .5, 0, 1);
+    if (e.mesh) e.mesh.material.opacity = a; if (e.line) e.line.material.opacity = a*.9; e.el.style.opacity = a; });
+  pData.forEach((d, i) => { const f = flows[d.fi], P = f.m.uniforms.uP.value;
+    const u = reduce ? d.o : ((t*.07*d.sp + d.o) % 1);
+    if (u > P){ M.makeScale(0,0,0); parts.setMatrixAt(i, M); return; }
+    const p = f.curve.getPointAt(u), tg = f.curve.getTangentAt(u), w = f.w(u);
+    M.makeTranslation(p.x - tg.z*d.lane*w*.8, 3, p.z + tg.x*d.lane*w*.8); parts.setMatrixAt(i, M); });
+  parts.instanceMatrix.needsUpdate = true;
+  if (!reduce){ world.rotation.y = THREE.MathUtils.lerp(world.rotation.y, ptr.x*.06, .04); }
+  composer.render(); labels.render(scene, camera);
+});
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>
