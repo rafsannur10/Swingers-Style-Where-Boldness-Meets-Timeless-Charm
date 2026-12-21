@@ -3,8 +3,8 @@ import pathlib, math
 OUT = pathlib.Path(__file__).parent
 LOGO = 'https://pcrmg.llc/wp-content/uploads/2026/12/a_clean_transparent_background_png_logo_graphic_de.png'
 SITE = 'https://pcrmg.llc'
-NAV = [('Home', '/home/'), ('About', '/about-crypto-recovery-company/'), ('Services', '/cryptocurrency-scam-recovery-services/'),
-       ('Recovery process', '/crypto-fraud-recovery-process/'), ('Blog', '/crypto-scam-recovery-blog/'), ('FAQ', '/crypto-scam-recovery-faqs/')]
+NAV = [('Home', '/home/'), ('About company', '/about-crypto-recovery-company/'), ('Our services', '/cryptocurrency-scam-recovery-services/'),
+       ('Recovery process', '/crypto-fraud-recovery-process/'), ('Blog', '/crypto-scam-recovery-blog/'), ('FAQ', '/crypto-scam-recovery-faqs/'), ('Contact us', '/contact-crypto-scam-recovery/')]
 CONTACT = SITE + '/contact-crypto-scam-recovery/'
 TEL, PHONE, EMAIL = 'tel:+13522195364', '+1 (352) 219-5364', 'support@pcrmg.llc'
 TEL2, PHONE2 = 'tel:+19342013499', '+1 (934) 201-3499'
@@ -61,11 +61,11 @@ def nav_links(cls=''):
 # ---------------- HA ----------------
 HTML_A = (f'<div class="P-util"><div class="P-w"><span class="P-bbb"><i></i>BBB accredited since 2019, A+ rating</span><span class="P-uc"><a href="{TEL}">{I_PHONE}{PHONE}</a><a href="{TEL2}">{I_PHONE}{PHONE2}</a><a href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><span>{I_PIN}Los Angeles, CA</span></span></div></div>'
           f'<div class="P-bar"><div class="P-w">{LOGO_IMG}<nav class="P-nav" aria-label="Main"><ul>{nav_links()}</ul><span class="P-ind" aria-hidden="true"></span></nav>'
-          f'<div class="P-right"><a class="P-tel P-desk" href="{TEL}" aria-label="Call {PHONE}">{I_PHONE}<span><small>Call us</small>{PHONE}</span></a><span class="P-desk">{CTA}</span>'
+          f'<div class="P-right"><span class="P-tel P-desk">{I_PHONE}<span><a href="{TEL}" aria-label="Call {PHONE}">{PHONE}</a><a href="{TEL2}" aria-label="Call {PHONE2}">{PHONE2}</a></span></span><span class="P-desk">{CTA}</span>'
           f'<a class="P-cta P-mcta" href="{CONTACT}"><span class="P-lg">Submit your case</span><span class="P-sm">Submit case</span> <i>{ARROW}</i></a>'
           '<button class="P-burger" type="button" aria-expanded="false" aria-controls="P-menu" aria-label="Open menu"><i></i><i></i></button></div></div></div>'
           f'<div class="P-scrim" aria-hidden="true"></div><div class="P-menu" id="P-menu"><nav aria-label="Mobile"><ul>' + ''.join(
-              f'<li style="--i:{i}"><a data-nav href="{url(p)}">{t}<em>{ARROW}</em></a></li>' for i, (t, p) in enumerate(NAV + [('Contact', '/contact-crypto-scam-recovery/')])) +
+              f'<li style="--i:{i}"><a data-nav href="{url(p)}">{t}<em>{ARROW}</em></a></li>' for i, (t, p) in enumerate(NAV)) +
           f'</ul></nav><div class="P-mf">{CTA}<a class="P-mc" href="{TEL}">{I_PHONE}{PHONE}</a><a class="P-mc" href="{TEL2}">{I_PHONE}{PHONE2}</a><a class="P-mc" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a>'
           f'<a class="P-mb" href="{BBB}" target="_blank" rel="noopener"><b>A+</b><span>BBB accredited since 2019</span></a></div></div>')
 CSS_A = """
@@ -88,6 +88,7 @@ body:has(section.xa,section.xb,section.xc) .P-sp{display:none}
 .P-nav{position:relative;margin:0 auto}
 .P-nav ul{display:flex;gap:4px}
 .P-nav a{position:relative;display:block;padding:12px 14px;font-size:15px;font-weight:600;color:#D9D4CB;transition:color .25s}
+.P .P-nav a{white-space:nowrap}@media (max-width:1560px){.P .P-tel.P-desk{display:none}}@media (max-width:1320px){.P .P-nav a{padding:12px 10px;font-size:14.5px}.P .P-nav ul{gap:0}}
 .P-nav a:hover,.P-nav a.on{color:#fff}
 .P-ind{position:absolute;left:0;bottom:2px;height:2px;width:0;border-radius:2px;background:#FF5A4E;box-shadow:0 0 12px rgba(255,90,78,.8);transition:transform .45s cubic-bezier(.2,.7,.2,1),width .45s cubic-bezier(.2,.7,.2,1),opacity .3s;opacity:0}
 .P-ind::after{content:"";position:absolute;left:50%;top:-4px;width:8px;height:9px;margin-left:-4px;clip-path:""" + HEX + """;background:#FF5A4E}
@@ -97,6 +98,7 @@ body:has(section.xa,section.xb,section.xc) .P-sp{display:none}
 .P-tel svg{width:40px;height:40px;padding:11px;border-radius:50%;border:1px solid rgba(255,255,255,.2);transition:background-color .25s,border-color .25s}
 .P-tel:hover svg{background:#D2332A;border-color:#D2332A}
 .P-tel small{display:block;font:500 11px "Roboto Mono",monospace;color:#8F8A81}
+.P .P-tel>span{display:flex;flex-direction:column;gap:1px;line-height:1.25}.P .P-tel>span a{font-size:14px;font-weight:700;white-space:nowrap;color:#F2EEE6!important;text-decoration:none}.P .P-tel>span a:hover{color:#FF5A4E!important}
 .P-scrim{position:fixed;inset:0;z-index:-1;background:rgba(5,6,8,.6);opacity:0;pointer-events:none;transition:opacity .4s}
 .P.open .P-scrim{opacity:1;pointer-events:auto}
 .P-menu{position:fixed;top:0;right:0;bottom:0;width:min(88vw,420px);z-index:-1;display:flex;flex-direction:column;padding:110px 24px 28px;background:#12161B;border-left:1px solid rgba(255,255,255,.08);transform:translateX(102%);transition:transform .5s cubic-bezier(.2,.7,.2,1);overflow-y:auto}
@@ -149,7 +151,7 @@ HTML_B = (f'<div class="P-pill">{LOGO_IMG}<nav class="P-nav" aria-label="Main"><
           f'<div class="P-right"><a class="P-tel P-desk" href="{TEL}" aria-label="Call {PHONE}">{I_PHONE}</a><span class="P-desk">{CTA}</span>'
           '<button class="P-burger" type="button" aria-expanded="false" aria-controls="P-menu" aria-label="Open menu"><i></i><i></i></button></div></div>'
           '<div class="P-menu" id="P-menu"><nav aria-label="Mobile"><ul>' + ''.join(
-              f'<li style="--i:{i}"><a data-nav href="{url(p)}"><span>{t}</span></a></li>' for i, (t, p) in enumerate(NAV + [('Contact', '/contact-crypto-scam-recovery/')])) +
+              f'<li style="--i:{i}"><a data-nav href="{url(p)}"><span>{t}</span></a></li>' for i, (t, p) in enumerate(NAV)) +
           f'</ul></nav><div class="P-mf">{CTA}<a class="P-mc" href="{TEL}">{I_PHONE}Call {PHONE}</a></div></div>')
 CSS_B = """
 .P{padding:16px max(12px,2vw) 0;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
@@ -197,14 +199,14 @@ SVC = [('Crypto fraud', ['Crypto tracing', 'Forensic reports', 'Exchange identif
 def roll(t): return f'<span class="P-rl"><span>{t}</span><span aria-hidden="true">{t}</span></span>'
 NAV_C = ''
 for t, p in NAV:
-    if t == 'Services':
+    if t == 'Our services':
         NAV_C += (f'<li class="P-has"><a data-nav href="{url(p)}">{roll(t)}</a><button class="P-dd" type="button" aria-expanded="false" aria-controls="P-mega" aria-label="Show services">{I_DOWN}</button>'
                   '<div class="P-mega" id="P-mega"><div class="P-mg">' + ''.join(
                       f'<div><span class="P-mh">{h}</span><ul>' + ''.join(f'<li><a href="{url(p)}">{s}</a></li>' for s in items) + '</ul></div>' for h, items in SVC) +
                   f'<a class="P-mcard" href="{CONTACT}"><span class="P-mk"></span><b>Not sure which service fits?</b><span>Tell us what happened. An investigator reviews your case and recommends the next step.</span><em>Submit your case {ARROW}</em></a></div></div></li>')
     else:
         NAV_C += f'<li><a data-nav href="{url(p)}">{roll(t)}</a></li>'
-BIG = NAV + [('Contact', '/contact-crypto-scam-recovery/')]
+BIG = NAV
 HTML_C = (f'<div class="P-bar"><div class="P-w">{LOGO_IMG}<nav class="P-nav" aria-label="Main"><ul>{NAV_C}</ul></nav>'
           f'<div class="P-right"><a class="P-tel P-desk" href="{TEL}"><small>Talk to an investigator</small><b>{PHONE}</b></a><span class="P-desk">{CTA}</span>'
           '<button class="P-burger" type="button" aria-expanded="false" aria-controls="P-menu" aria-label="Open menu"><i></i><i></i></button></div></div><i class="P-prog" aria-hidden="true"></i></div>'
