@@ -1,0 +1,120 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.ca{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  position:relative;overflow:hidden;isolation:isolate;padding:clamp(64px,9vw,128px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif}
+.ca *,.ca *::before,.ca *::after{box-sizing:border-box}
+.ca button{font:inherit;color:inherit}
+.ca [data-rv]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.ca.in-view [data-rv]{opacity:1;transform:none}
+.ca h2{margin:0;font-weight:800;line-height:.96;letter-spacing:-.045em}
+.ca-lb{position:fixed;inset:0;z-index:99999;display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:72px 88px 56px;background:rgba(8,14,24,.94);backdrop-filter:blur(6px);opacity:0;transition:opacity .25s;font-family:"Manrope",system-ui,sans-serif}
+.ca-lb.open{display:flex}.ca-lb.show{opacity:1}
+.ca-lb figure{margin:0;flex:1;min-height:0;width:100%;display:flex;align-items:center;justify-content:center}
+.ca-lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:3px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.96);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ca-lb.show img{transform:none}
+.ca-lb-cap{color:#fff;text-align:center;font-weight:700;font-size:18px}.ca-lb-cap small{display:block;margin-top:4px;font-weight:500;font-size:13.5px;color:#AFBBCC}
+.ca-lb button{position:absolute;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.ca-lb button:hover{background:rgba(255,255,255,.16)}.ca-lb button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ca-lb button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ca-x{top:16px;right:16px}.ca-prev{left:20px;top:50%;margin-top:-26px}.ca-next{right:20px;top:50%;margin-top:-26px}
+@media (max-width:760px){.ca-lb{padding:76px 14px 92px}.ca-prev,.ca-next{top:auto;bottom:18px;margin:0}.ca-prev{left:16px}.ca-next{right:16px}.ca-lb-cap{font-size:16px}}
+@media (prefers-reduced-motion:reduce){.ca *{transition:none!important;animation:none!important}.ca [data-rv]{opacity:1;transform:none}}
+
+.ca{--ink:#0E1B2C;--r:#D2332A;--mute:#9DAAC0;--line:#24354E;color:#fff;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
+.P::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.ca h2{font-size:clamp(40px,4.6vw,72px)}.ca-red{color:var(--r)}.ca h2 span{display:block}
+.ca-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'h s' 't s';column-gap:clamp(28px,5vw,80px);row-gap:8px;align-items:center}
+.ca-wrap>div{grid-area:h;align-self:end}.ca-stage{grid-area:s}.ca-tabs{grid-area:t;align-self:start}
+.ca-lede{margin:18px 0 32px;max-width:26em;font-size:17px;line-height:1.6;color:var(--mute)}
+.ca-tabs{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ca-tab{position:relative;display:grid;grid-template-columns:44px 1fr auto;gap:16px;align-items:center;width:100%;padding:18px 4px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer;text-align:left;transition:padding .3s ease-out}
+.ca-tab .ic{width:44px;height:44px;padding:10px;border-radius:12px;background:#132339;color:var(--mute);transition:background-color .3s,color .3s}
+.ca-tab b{display:block;font-size:17px;font-weight:700;color:#C9D3E2;transition:color .3s}
+.ca-tab small{display:block;margin-top:2px;font-size:13.5px;color:#7C8AA3}
+.ca-tab em{font:500 12.5px "Roboto Mono",monospace;font-style:normal;color:#5E6E88}
+.ca-tab::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--r);transform:scaleX(var(--p,0));transform-origin:left}
+.ca-tab[aria-selected="true"] .ic{background:var(--r);color:#fff}.ca-tab[aria-selected="true"] b{color:#fff}.ca-tab[aria-selected="true"]{padding-left:12px}
+.ca-tab:hover b{color:#fff}.ca-tab:focus-visible{outline:3px solid #fff;outline-offset:2px;border-radius:6px}
+.ca-stage{position:relative;aspect-ratio:4/3.1;border-radius:18px;background:linear-gradient(160deg,#17283F,#0F1D30);border:1px solid var(--line);display:block;width:100%;padding:0;cursor:zoom-in;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.ca-stage:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ca-stage img{position:absolute;left:7%;top:7%;width:86%!important;height:72%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55));opacity:0;transform:translateY(14px) scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.ca-stage img.on{opacity:1;transform:none}
+.ca-meta{position:absolute;left:24px;right:24px;bottom:18px;display:flex;justify-content:space-between;align-items:end;gap:12px;text-align:left}
+.ca-meta b{display:block;font-size:clamp(17px,1.6vw,22px);font-weight:800;letter-spacing:-.01em}
+.ca-meta small{display:block;margin-top:3px;font-size:13.5px;color:var(--mute)}
+.ca-zoom{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--ink)}.ca-zoom svg{width:18px;height:18px}
+@media (max-width:980px){
+.ca{padding:64px 20px!important}
+.ca-wrap{grid-template-columns:1fr!important;grid-template-areas:'h' 's' 't'!important;gap:24px}
+.ca-lede{margin:14px 0 0;font-size:16px}
+.ca-tabs{order:3;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;border:0;margin:0 -20px;padding:2px 20px 6px;scrollbar-width:none}
+.ca-tabs::-webkit-scrollbar{display:none}
+.ca-tabs li{flex:none;scroll-snap-align:start}
+.ca-tab{grid-template-columns:32px auto;gap:10px;padding:10px 14px 10px 10px!important;border:1px solid var(--line);border-radius:999px;background:#132339}
+.ca-tab .ic{width:32px;height:32px;padding:7px;border-radius:50%}
+.ca-tab b{font-size:14px;white-space:nowrap}.ca-tab b .w{display:none}.ca-tab small,.ca-tab em{display:none}.ca-tab::after{display:none}
+.ca-tab[aria-selected="true"]{background:#fff;border-color:#fff}.ca-tab[aria-selected="true"] b{color:var(--ink)}
+.ca-stage{aspect-ratio:4/4.2}
+.ca-stage img{height:70%!important}
+.ca-meta{left:16px;right:16px;bottom:14px}
+}
+</style>
+
+<section class="ca" id="credentials" aria-labelledby="ca-title">
+ <div class="ca-wrap">
+  <div data-rv="0"><h2 id="ca-title" data-rv="0"><span>Licensed.</span> <span class="ca-red">Certified.</span></h2><p class="ca-lede">The licenses and certifications behind every trace we deliver.</p></div>
+  <button class="ca-stage" type="button" data-open="0" data-rv="150" aria-label="View California Company Certificate full size"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/California-company-certificate-.jpeg" alt="California Company Certificate" class="on" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/Crypto-agent-certificate-.jpeg" alt="Crypto Agent Certificate" class="" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/Blockchain-Analyst-Certificate.jpeg.jpeg" alt="Blockchain Analyst Certificate" class="" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/BBB-Business-certificate.jpeg" alt="BBB Business Certificate" class="" loading="lazy" decoding="async">
+    <span class="ca-meta"><span><b>California Company Certificate</b><small>State registration</small></span><span class="ca-zoom"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M11 8.5v5M8.5 11h5"/></svg></span></span></button>
+  <ul class="ca-tabs" role="tablist" aria-label="Certificates" data-rv="250"><li><button class="ca-tab" type="button" role="tab" aria-selected="true" data-i="0"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 10h.01M15 10h.01"/></svg><span><b>California Company<span class="w"> Certificate</span></b><small>State registration</small></span><em>01</em></button></li><li><button class="ca-tab" type="button" role="tab" aria-selected="false" data-i="1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 8.5h3.8a2 2 0 0 1 0 4H9.5m0 0h4.3a2 2 0 0 1 0 4H9.5zm2-6V7m0 10.5V16"/></svg><span><b>Crypto Agent<span class="w"> Certificate</span></b><small>Crypto investigations</small></span><em>02</em></button></li><li><button class="ca-tab" type="button" role="tab" aria-selected="false" data-i="2"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg><span><b>Blockchain Analyst<span class="w"> Certificate</span></b><small>On-chain analysis</small></span><em>03</em></button></li><li><button class="ca-tab" type="button" role="tab" aria-selected="false" data-i="3"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m12 8 1.3 2.6 2.9.4-2.1 2 .5 2.9L12 14.6l-2.6 1.3.5-2.9-2.1-2 2.9-.4z"/></svg><span><b>BBB Business<span class="w"> Certificate</span></b><small>Better Business Bureau</small></span><em>04</em></button></li></ul>
+ </div>
+<i hidden data-cert data-src="https://pcrmg.llc/wp-content/uploads/2026/12/California-company-certificate-.jpeg" data-name="California Company Certificate" data-sub="State registration"></i><i hidden data-cert data-src="https://pcrmg.llc/wp-content/uploads/2026/12/Crypto-agent-certificate-.jpeg" data-name="Crypto Agent Certificate" data-sub="Crypto investigations"></i><i hidden data-cert data-src="https://pcrmg.llc/wp-content/uploads/2026/12/Blockchain-Analyst-Certificate.jpeg.jpeg" data-name="Blockchain Analyst Certificate" data-sub="On-chain analysis"></i><i hidden data-cert data-src="https://pcrmg.llc/wp-content/uploads/2026/12/BBB-Business-certificate.jpeg" data-name="BBB Business Certificate" data-sub="Better Business Bureau"></i><div class="ca-lb" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+  <figure><img alt=""></figure><p class="ca-lb-cap" aria-live="polite"></p>
+  <button class="ca-x" type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <button class="ca-prev" type="button" aria-label="Previous certificate"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+  <button class="ca-next" type="button" aria-label="Next certificate"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+</div></section>
+<script>
+(() => {
+  const root = document.querySelector('.ca'); if (!root) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  root.querySelectorAll('[data-rv]').forEach(el => el.style.transitionDelay = (el.dataset.rv || 0) + 'ms');
+  new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ root.classList.add('in-view'); io.disconnect(); } }), { threshold:.12 }).observe(root);
+  const data = [...root.querySelectorAll('[data-cert]')].map(el => ({ src:el.dataset.src, name:el.dataset.name, sub:el.dataset.sub }));
+  const lb = root.querySelector('.ca-lb'), img = lb.querySelector('img'), cap = lb.querySelector('.ca-lb-cap');
+  document.body.appendChild(lb);
+  let i = 0, last = null;
+  const show = n => { i = (n + data.length) % data.length; img.src = data[i].src; img.alt = data[i].name;
+    cap.innerHTML = data[i].name + '<small>' + data[i].sub + ' \u2014 ' + (i+1) + ' of ' + data.length + '</small>'; };
+  const open = n => { last = document.activeElement; show(n); lb.classList.add('open'); requestAnimationFrame(() => lb.classList.add('show'));
+    document.documentElement.style.overflow = 'hidden'; lb.querySelector('.ca-x').focus(); };
+  const close = () => { lb.classList.remove('show'); setTimeout(() => lb.classList.remove('open'), reduce ? 0 : 250); document.documentElement.style.overflow = ''; last && last.focus(); };
+  root.addEventListener('click', e => { const t = e.target.closest('[data-open]'); if (t) open(+t.dataset.open); });
+  lb.querySelector('.ca-x').addEventListener('click', close);
+  lb.querySelector('.ca-prev').addEventListener('click', () => show(i - 1));
+  lb.querySelector('.ca-next').addEventListener('click', () => show(i + 1));
+  lb.addEventListener('click', e => { if (e.target === lb || e.target.tagName === 'FIGURE') close(); });
+  document.addEventListener('keydown', e => { if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft') show(i - 1); else if (e.key === 'ArrowRight') show(i + 1);
+    else if (e.key === 'Tab'){ const f = [...lb.querySelectorAll('button')], a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } });
+  let sx = 0; lb.addEventListener('touchstart', e => sx = e.touches[0].clientX, { passive:true });
+  lb.addEventListener('touchend', e => { const d = e.changedTouches[0].clientX - sx; if (Math.abs(d) > 50) show(i + (d < 0 ? 1 : -1)); });
+  window.__ca = { root, reduce, open };
+})();
+
+(() => {
+  const { root, reduce } = window.__ca, tabs = [...root.querySelectorAll('.ca-tab')], stage = root.querySelector('.ca-stage'), pics = [...stage.querySelectorAll('img')];
+  const D = [...root.querySelectorAll('[data-cert]')].map(e => e.dataset), nm = stage.querySelector('.ca-meta b'), sb = stage.querySelector('.ca-meta small');
+  let cur = 0, t0 = performance.now(), paused = reduce; const DUR = 5000;
+  const pick = (k, user) => { cur = k; t0 = performance.now(); if (user) paused = true;
+    tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === k); t.style.setProperty('--p', 0); }); pics.forEach((p, j) => p.classList.toggle('on', j === k));
+    nm.textContent = D[k].name; sb.textContent = D[k].sub; stage.dataset.open = k; stage.setAttribute('aria-label', 'View ' + D[k].name + ' full size'); };
+  tabs.forEach((t, k) => t.addEventListener('click', () => { pick(k, true); if (matchMedia('(max-width:980px)').matches) t.scrollIntoView({ block:'nearest', inline:'center', behavior:'smooth' }); }));
+  root.addEventListener('pointerenter', () => paused = true); root.addEventListener('focusin', () => paused = true);
+  const loop = now => { if (!paused && root.classList.contains('in-view')){ const p = (now - t0) / DUR; tabs[cur].style.setProperty('--p', Math.min(p, 1)); if (p >= 1) pick((cur + 1) % tabs.length); } else t0 = now - (parseFloat(tabs[cur].style.getPropertyValue('--p')) || 0) * DUR; requestAnimationFrame(loop); };
+  requestAnimationFrame(loop);
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
