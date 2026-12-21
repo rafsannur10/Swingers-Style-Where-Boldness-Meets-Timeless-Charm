@@ -194,7 +194,7 @@ CSS_CB = """
 """
 JS_CB = REVEAL
 LD_CB = json.dumps({"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Premier Consulting & Risk Management Group, LLC",
-                    "url": "https://pcrmg.llc/", "telephone": "+1-352-219-5364", "email": EMAIL,
+                    "url": "https://pcrmg.llc/", "telephone": "+1-934-201-3499", "email": EMAIL,
                     "address": {"@type": "PostalAddress", "addressLocality": "Los Angeles", "addressRegion": "CA", "postalCode": "90045-6726", "addressCountry": "US"},
                     "sameAs": [BBB]}, ensure_ascii=False)
 HTML_CB += f'\n<script type="application/ld+json">{LD_CB}</script>'

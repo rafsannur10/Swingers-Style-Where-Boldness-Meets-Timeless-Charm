@@ -6,7 +6,7 @@ SITE = 'https://pcrmg.llc'
 def url(p): return SITE + p
 CONTACT = url('/contact-crypto-scam-recovery/')
 SERVICES_URL = url('/cryptocurrency-scam-recovery-services/')
-TEL, PHONE, EMAIL = 'tel:+13522195364', '+1 (352) 219-5364', 'support@pcrmg.llc'
+TEL, PHONE, EMAIL = 'tel:+19342013499', '+1 (934) 201-3499', 'support@pcrmg.llc'
 TEL2, PHONE2 = 'tel:+19342013499', '+1 (934) 201-3499'
 ADDR1, ADDR2 = 'Los Angeles, CA', '<span style="white-space:nowrap">90045-6726</span>'
 BBB = 'https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734'
@@ -77,7 +77,6 @@ R.querySelectorAll('[data-top]').forEach(b => b.addEventListener('click', e => {
 
 def contact_block():
     return (f'<div class="P-ct"><a href="{TEL}">{I_PHONE}<span><small>Call</small>{PHONE}</span></a>'
-            f'<a href="{TEL2}">{I_PHONE}<span><small>Call</small>{PHONE2}</span></a>'
             f'<a href="mailto:{EMAIL}">{I_MAIL}<span><small>Email</small>{EMAIL}</span></a>'
             f'<div>{I_PIN}<span><small>Office</small>{ADDR1} {ADDR2}</span></div></div>')
 def bbb_card():
@@ -213,7 +212,7 @@ HTML_C = f"""<div class="P-in">
   <div class="P-card">
     <svg class="P-hx" viewBox="0 0 200 230" aria-hidden="true"><path d="M100 4 196 59v112l-96 55-96-55V59z"/><path d="M100 44 161 79v72l-61 35-61-35V79z"/><path d="M100 84 126 99v32l-26 15-26-15V99z"/></svg>
     <div class="P-ct1"><span class="P-k">Case review</span><h2 class="P-h">Tell us what happened. An investigator reviews every case.</h2></div>
-    <div class="P-acts"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a><div class="P-calls"><a class="P-call" href="{TEL}">{I_PHONE}{PHONE}</a><a class="P-call" href="{TEL2}">{I_PHONE}{PHONE2}</a></div></div>
+    <div class="P-acts"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a><div class="P-calls"><a class="P-call" href="{TEL}">{I_PHONE}{PHONE}</a></div></div>
   </div>
   <div class="P-cols">
     <div class="P-brand">{LOGO_IMG}<p class="P-blurb">{BLURB}</p></div>

@@ -2,7 +2,7 @@
 import pathlib
 OUT = pathlib.Path(__file__).parent
 CONTACT = '/contact-crypto-scam-recovery/'
-TEL, PHONE = 'tel:+13522195364', '+1 (352) 219-5364'
+TEL, PHONE = 'tel:+19342013499', '+1 (934) 201-3499'
 ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 I_PHONE = '<path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>'
 HEX = 'polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%)'

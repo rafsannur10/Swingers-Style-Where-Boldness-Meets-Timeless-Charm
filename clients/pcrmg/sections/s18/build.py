@@ -399,7 +399,6 @@ def cta():
     s9 = (SEC / 's9' / 'build.py').read_text(); ns = {'__file__': str(SEC / 's9' / 'build.py')}
     exec(s9[:s9.index("page('ga'")], ns)
     ns['OUT'] = HERE
-    ns['ITEMS'].insert(1, ('Call us', '+1 (934) 201-3499', 'tel:+19342013499', ns['I_PHONE'], ''))
     ns['H2'] = 'The sooner you start, the more evidence survives.'
     ns['LEAD'] = 'Tell us what happened. An investigator reviews your case and explains what can be traced, what it costs and what to expect, with no false promises.'
     ns['BASE'] = ns['BASE'].replace('position:relative;overflow:hidden;isolation', 'box-sizing:border-box!important;position:relative;overflow:hidden;isolation', 1)

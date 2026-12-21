@@ -6,7 +6,7 @@ SITE = 'https://pcrmg.llc'
 NAV = [('Home', '/home/'), ('About company', '/about-crypto-recovery-company/'), ('Our services', '/cryptocurrency-scam-recovery-services/'),
        ('Recovery process', '/crypto-fraud-recovery-process/'), ('Blog', '/crypto-scam-recovery-blog/'), ('FAQ', '/crypto-scam-recovery-faqs/'), ('Contact us', '/contact-crypto-scam-recovery/')]
 CONTACT = SITE + '/contact-crypto-scam-recovery/'
-TEL, PHONE, EMAIL = 'tel:+13522195364', '+1 (352) 219-5364', 'support@pcrmg.llc'
+TEL, PHONE, EMAIL = 'tel:+19342013499', '+1 (934) 201-3499', 'support@pcrmg.llc'
 TEL2, PHONE2 = 'tel:+19342013499', '+1 (934) 201-3499'
 BBB = 'https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734'
 HEX = 'polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%)'
@@ -59,14 +59,14 @@ def nav_links(cls=''):
     return ''.join(f'<li><a data-nav href="{url(p)}"{cls}>{t}</a></li>' for t, p in NAV)
 
 # ---------------- HA ----------------
-HTML_A = (f'<div class="P-util"><div class="P-w"><span class="P-bbb"><i></i>BBB accredited since 2019, A+ rating</span><span class="P-uc"><a href="{TEL}">{I_PHONE}{PHONE}</a><a href="{TEL2}">{I_PHONE}{PHONE2}</a><a href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><span>{I_PIN}Los Angeles, CA</span></span></div></div>'
+HTML_A = (f'<div class="P-util"><div class="P-w"><span class="P-bbb"><i></i>BBB accredited since 2019, A+ rating</span><span class="P-uc"><a href="{TEL}">{I_PHONE}{PHONE}</a><a href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a><span>{I_PIN}Los Angeles, CA</span></span></div></div>'
           f'<div class="P-bar"><div class="P-w">{LOGO_IMG}<nav class="P-nav" aria-label="Main"><ul>{nav_links()}</ul><span class="P-ind" aria-hidden="true"></span></nav>'
-          f'<div class="P-right"><span class="P-tel P-desk">{I_PHONE}<span><a href="{TEL}" aria-label="Call {PHONE}">{PHONE}</a><a href="{TEL2}" aria-label="Call {PHONE2}">{PHONE2}</a></span></span><span class="P-desk">{CTA}</span>'
+          f'<div class="P-right"><span class="P-tel P-desk">{I_PHONE}<span><a href="{TEL}" aria-label="Call {PHONE}">{PHONE}</a></span></span><span class="P-desk">{CTA}</span>'
           f'<a class="P-cta P-mcta" href="{CONTACT}"><span class="P-lg">Submit your case</span><span class="P-sm">Submit case</span> <i>{ARROW}</i></a>'
           '<button class="P-burger" type="button" aria-expanded="false" aria-controls="P-menu" aria-label="Open menu"><i></i><i></i></button></div></div></div>'
           f'<div class="P-scrim" aria-hidden="true"></div><div class="P-menu" id="P-menu"><nav aria-label="Mobile"><ul>' + ''.join(
               f'<li style="--i:{i}"><a data-nav href="{url(p)}">{t}<em>{ARROW}</em></a></li>' for i, (t, p) in enumerate(NAV)) +
-          f'</ul></nav><div class="P-mf">{CTA}<a class="P-mc" href="{TEL}">{I_PHONE}{PHONE}</a><a class="P-mc" href="{TEL2}">{I_PHONE}{PHONE2}</a><a class="P-mc" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a>'
+          f'</ul></nav><div class="P-mf">{CTA}<a class="P-mc" href="{TEL}">{I_PHONE}{PHONE}</a><a class="P-mc" href="mailto:{EMAIL}">{I_MAIL}{EMAIL}</a>'
           f'<a class="P-mb" href="{BBB}" target="_blank" rel="noopener"><b>A+</b><span>BBB accredited since 2019</span></a></div></div>')
 CSS_A = """
 .P-w{max-width:1320px;margin:0 auto;padding:0 max(20px,4vw);display:flex;align-items:center;gap:24px}

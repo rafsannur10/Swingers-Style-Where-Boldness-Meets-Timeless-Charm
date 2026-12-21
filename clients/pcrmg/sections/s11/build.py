@@ -2,7 +2,7 @@
 import pathlib
 OUT = pathlib.Path(__file__).parent
 CONTACT = '/contact-crypto-scam-recovery/'
-TEL, PHONE = 'tel:+13522195364', '+1 (352) 219-5364'
+TEL, PHONE = 'tel:+19342013499', '+1 (934) 201-3499'
 H1 = 'Investigation services built on evidence.'
 LEAD = ('From blockchain tracing for crypto fraud victims to investigations, background checks and risk management. '
         'A licensed Los Angeles firm, BBB accredited with an A+ rating since 2019.')

@@ -15,7 +15,7 @@ SERVICES = SITE + '/cryptocurrency-scam-recovery-services/'
 ABOUT = SITE + '/about-crypto-recovery-company/'
 PRIVACY = SITE + '/privacy-policy/'
 BBB = 'https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734'
-P1, T1, P2, T2, EMAIL = '+1 (352) 219-5364', 'tel:+13522195364', '+1 (934) 201-3499', 'tel:+19342013499', 'support@pcrmg.llc'
+P1, T1, P2, T2, EMAIL = '+1 (934) 201-3499', 'tel:+19342013499', '+1 (934) 201-3499', 'tel:+19342013499', 'support@pcrmg.llc'
 BTN_RESET = '.P button{all:unset;box-sizing:border-box;cursor:pointer}\n.P button:focus-visible,.P input:focus-visible{outline:3px solid #fff;outline-offset:3px}\n'
 def A(href, text, ext=False): return f'<a href="{href}"' + (' target="_blank" rel="noopener"' if ext else '') + f'>{text}</a>'
 
@@ -35,7 +35,7 @@ FAQ = [
  ('start', 'What should I do first if I have been scammed?',
   f'Stop sending money, even if you are asked for a fee to release your funds. Save every wallet address, transaction ID, screenshot and message. Then report the crime at {A("https://www.ic3.gov", "ic3.gov", True)} and to your local police, and tell the exchange you sent the funds from.'),
  ('start', 'How do I submit my case?',
-  f'Use the form on our {A(CONTACT, "contact page")}, email {A("mailto:" + EMAIL, EMAIL)} or call {A(T1, P1)} or {A(T2, P2)}. Tell us what happened and send whatever evidence you have.'),
+  f'Use the form on our {A(CONTACT, "contact page")}, email {A("mailto:" + EMAIL, EMAIL)} or call {A(T1, P1)}. Tell us what happened and send whatever evidence you have.'),
  ('start', 'What happens after I submit my case?',
   'An investigator reviews what you sent and explains what can be traced, what it will cost and what to expect. You get a written quote before any work begins.'),
  ('start', 'What information do you need from me?',
@@ -97,7 +97,7 @@ FAQ = [
  ('about', 'What other services do you offer?',
   f'Private investigations, background checks, risk management and threat and fraud assessments for individuals and businesses. See {A(SERVICES, "our services")}.'),
  ('about', 'Where are you located and how do I reach you?',
-  f'Our office is in Los Angeles, CA 90045-6726. Call {A(T1, P1)} or {A(T2, P2)}, or email {A("mailto:" + EMAIL, EMAIL)}.'),
+  f'Our office is in Los Angeles, CA 90045-6726. Call {A(T1, P1)}, or email {A("mailto:" + EMAIL, EMAIL)}.'),
 ]
 def slug(q): return 'faq-' + re.sub(r'[^a-z0-9]+', '-', H.unescape(q).lower()).strip('-')[:60]
 COUNT = {k: sum(1 for c, _, _ in FAQ if c == k) for k, *_ in TOPICS}
@@ -233,7 +233,7 @@ HTML_QB = (f'<div class="P-in"><header class="P-head P-up"><span class="P-kick">
   f'<div class="P-sb">{SEARCH_I}<input id="P-q" type="search" placeholder="Search questions" aria-label="Search questions" autocomplete="off"><button class="P-x" type="button" aria-label="Clear search" hidden>&times;</button></div>'
   '<nav class="P-cats" aria-label="Topics"><button class="P-cat on" type="button" data-c="all" aria-pressed="true"><span>All questions</span><b>' + str(len(FAQ)) + '</b></button>' + ''.join(
       f'<button class="P-cat" type="button" data-c="{k}" aria-pressed="false">{ic(p)}<span>{n}</span><b>{COUNT[k]}</b></button>' for k, n, s, p in TOPICS) + '</nav>'
-  f'<div class="P-help"><b>Still not sure?</b><p>Ask an investigator directly.</p><a href="{T1}">{ic(I_PH)}{P1}</a><a href="{T2}">{ic(I_PH)}{P2}</a><a href="mailto:{EMAIL}">{ic(I_ML)}{EMAIL}</a></div>'
+  f'<div class="P-help"><b>Still not sure?</b><p>Ask an investigator directly.</p><a href="{T1}">{ic(I_PH)}{P1}</a><a href="mailto:{EMAIL}">{ic(I_ML)}{EMAIL}</a></div>'
   '</aside><div class="P-main"><p class="P-count" aria-live="polite"></p>' + items()
   + f'<div class="P-empty" hidden><b>No answers match <span class="P-eq"></span>.</b><p>Try a shorter word, or ask us directly and an investigator will answer.</p><a class="P-cta" href="{CONTACT}">Ask your question <i>{ARROW}</i></a></div>'
   '</div></div></div>')
@@ -555,7 +555,6 @@ def cta():
     s9 = (SEC / 's9' / 'build.py').read_text(); ns = {'__file__': str(SEC / 's9' / 'build.py')}
     exec(s9[:s9.index("page('ga'")], ns)
     ns['OUT'] = HERE
-    ns['ITEMS'].insert(1, ('Call us', P2, T2, ns['I_PHONE'], ''))
     ns['H2'] = 'Still have a question? Ask an investigator.'
     ns['LEAD'] = 'Tell us what happened. We review your case and explain what can be traced, what it costs and what to expect, with no false promises.'
     ns['BASE'] = ns['BASE'].replace('position:relative;overflow:hidden;isolation', 'box-sizing:border-box!important;position:relative;overflow:hidden;isolation', 1)
