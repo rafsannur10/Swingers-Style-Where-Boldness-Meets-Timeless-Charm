@@ -27,7 +27,7 @@
 @media (prefers-reduced-motion:reduce){.ca *{transition:none!important;animation:none!important}.ca [data-rv]{opacity:1;transform:none}}
 
 .ca{--ink:#0F1216;--r:#D2332A;--mute:#A9A49A;--line:#2A3038;color:#F2EEE6;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
-.P::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.P::before{display:none;content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .ca h2{font-size:clamp(40px,4.6vw,72px)}.ca-red{color:var(--r)}.ca h2 span{display:block}
 .ca-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'h s' 't s';column-gap:clamp(28px,5vw,80px);row-gap:8px;align-items:center}
 .ca-wrap>div{grid-area:h;align-self:end}.ca-stage{grid-area:s}.ca-tabs{grid-area:t;align-self:start}
@@ -64,9 +64,16 @@
 .ca-stage img{height:70%!important}
 .ca-meta{left:16px;right:16px;bottom:14px}
 }
+
+.ca{background-color:#0F1216!important}
+.P::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(420px 320px at 10% 30%,rgba(91,130,214,.28),transparent 70%),radial-gradient(460px 340px at 55% 8%,rgba(210,51,42,.26),transparent 70%),radial-gradient(380px 300px at 92% 70%,rgba(242,169,59,.16),transparent 70%)}
+.ca-grid{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(150,165,185,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.11) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}
+.ca-grid i{position:absolute;width:6px;height:6px;border-radius:50%;background:#6E7A8A;opacity:.6}
+@media (max-width:980px){.ca-grid{background-size:32px 32px}}
 </style>
 
-<section class="ca" id="credentials" aria-labelledby="ca-title">
+<section class="ca" id="credentials" aria-labelledby="ca-title"><div class="ca-grid" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:46%;top:12%"></i><i style="left:72%;top:40%"></i><i style="left:20%;top:78%"></i><i style="left:88%;top:86%"></i><i style="left:60%;top:64%"></i></div>
  <div class="ca-wrap">
   <div data-rv="0"><h2 id="ca-title" data-rv="0"><span>Licensed.</span> <span class="ca-red">Certified.</span></h2><p class="ca-lede">The licenses and certifications behind every trace we deliver.</p></div>
   <button class="ca-stage" type="button" data-open="0" data-rv="150" aria-label="View California Company Certificate full size"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/California-company-certificate-.jpeg" alt="California Company Certificate" class="on" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/Crypto-agent-certificate-.jpeg" alt="Crypto Agent Certificate" class="" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/Blockchain-Analyst-Certificate.jpeg.jpeg" alt="Blockchain Analyst Certificate" class="" loading="lazy" decoding="async"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/BBB-Business-certificate.jpeg" alt="BBB Business Certificate" class="" loading="lazy" decoding="async">

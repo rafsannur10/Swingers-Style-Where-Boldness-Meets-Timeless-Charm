@@ -72,9 +72,13 @@ BASE_JS = """
   window.__P = { root, reduce, open };
 })();
 """
+GRID = '\n.P{background-color:#0F1216!important}\n.P::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;\n  background:radial-gradient(420px 320px at 10% 30%,rgba(91,130,214,.28),transparent 70%),radial-gradient(460px 340px at 55% 8%,rgba(210,51,42,.26),transparent 70%),radial-gradient(380px 300px at 92% 70%,rgba(242,169,59,.16),transparent 70%)}\n.P-grid{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(150,165,185,.11) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.11) 1px,transparent 1px);background-size:58px 58px;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent)}\n.P-grid i{position:absolute;width:6px;height:6px;border-radius:50%;background:#6E7A8A;opacity:.6}\n@media (max-width:980px){.P-grid{background-size:32px 32px}}\n'
+DOTS = '<div class="P-grid" aria-hidden="true"><i style="left:8%;top:22%"></i><i style="left:46%;top:12%"></i><i style="left:72%;top:40%"></i><i style="left:20%;top:78%"></i><i style="left:88%;top:86%"></i><i style="left:60%;top:64%"></i></div>'
 DATA = ''.join(f'<i hidden data-cert data-src="{s}" data-name="{n}" data-sub="{t}"></i>' for s, n, t, _ in CERTS)
 
 def page(P, title, css, html, js=''):
+    css = css + GRID
+    html = html.replace('aria-labelledby="P-title">', 'aria-labelledby="P-title">' + DOTS, 1)
     block = f"""<!-- ===== Elementor HTML block: paste from here ===== -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -95,7 +99,7 @@ HEAD = '<h2 id="P-title" data-rv="0"><span>Licensed.</span> <span class="P-red">
 # ===================================================== 1. Dossier: dark, tabbed viewer, auto-cycling
 C1_CSS = """
 .P{--ink:#0F1216;--r:#D2332A;--mute:#A9A49A;--line:#2A3038;color:#F2EEE6;background:radial-gradient(800px 500px at 85% 10%,rgba(210,51,42,.16),transparent 60%),var(--ink)}
-.P::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.P::before{display:none;content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
 .P h2{font-size:clamp(40px,4.6vw,72px)}.P-red{color:var(--r)}.P h2 span{display:block}
 .P-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);grid-template-areas:'h s' 't s';column-gap:clamp(28px,5vw,80px);row-gap:8px;align-items:center}
 .P-wrap>div{grid-area:h;align-self:end}.P-stage{grid-area:s}.P-tabs{grid-area:t;align-self:start}
