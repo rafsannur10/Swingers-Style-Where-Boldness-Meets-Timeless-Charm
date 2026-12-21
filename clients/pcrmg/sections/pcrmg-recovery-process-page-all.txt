@@ -1,0 +1,792 @@
+<!-- ===== Elementor HTML block: PCRMG Recovery process page (all sections) - paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+
+<!-- ===== 1. Hero ===== -->
+<style>
+.pa{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pa *,.pa *::before,.pa *::after{box-sizing:border-box}
+.pa h1,.pa p,.pa ul,.pa li{margin:0;padding:0}.pa ul{list-style:none!important}.pa li::marker{content:none}
+.pa a{text-decoration:none!important}
+.pa-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.pa-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.pa.gl .pa-stage{opacity:1}
+.pa-stage canvas{display:block;width:100%!important;height:100%!important}
+.pa-labels{position:absolute!important;inset:0;pointer-events:none}
+.pa-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.pa-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.pa-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pa-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:pa-pulse 2s ease-in-out infinite}
+@keyframes pa-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.pa h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.pa-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.pa-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.pa.in .pa-ln>span{transform:none}
+.pa-ln .pa-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pa-ln .pa-r{color:#FF5A4E}
+.pa-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.pa-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.pa-cta,.pa-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.pa-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.pa-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pa-cta:hover{background:#B92A22}.pa-cta:hover i{transform:translateX(3px)}
+.pa-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.pa-ghost:hover{border-color:#F2EEE6}
+.pa-cta svg,.pa-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pa a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.pa-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.pa.in .pa-fade{opacity:1;transform:none}
+.pa-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.pa-tag.on{opacity:1}
+.pa-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.pa-tag.r{border-color:rgba(255,90,78,.5)}.pa-tag.r::before{background:#FF5A4E}
+.pa-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.pa-tag.a::before{background:#F2A93B}
+
+.pa-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.92) 30%,rgba(15,18,22,.3) 52%,transparent 64%),linear-gradient(0deg,#0F1216 0,transparent 18%)}
+.pa-txt{max-width:620px}
+.pa .pa-stp{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 0;padding:0;list-style:none}
+.pa-stp li{display:inline-flex;align-items:center;gap:9px;height:38px;padding:0 14px 0 6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(15,18,22,.55);backdrop-filter:blur(6px);font-size:13.5px;font-weight:700;color:#AEB5BF;transition:border-color .4s,background-color .4s,color .4s}
+.pa-stp b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.06);font:500 11.5px "Roboto Mono",monospace;color:#8D97A5;transition:background-color .4s,color .4s}
+.pa-stp li.on{color:#F2EEE6;border-color:rgba(255,90,78,.45)}.pa-stp li.on b{color:#FF8A80;background:rgba(255,90,78,.14)}
+.pa-stp li.cur{background:rgba(210,51,42,.2);border-color:#FF5A4E}.pa-stp li.cur b{background:#D2332A;color:#fff}
+@media (max-width:860px){.pa-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 56%,rgba(15,18,22,.2) 64%,transparent 70%)}.pa{padding-bottom:480px!important}
+.pa .pa-stp{margin-top:26px;gap:6px}.pa-stp li{height:34px;font-size:12.5px;padding:0 11px 0 4px}.pa-stp b{width:26px;height:26px}}
+
+@media (max-width:860px){
+.pa{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.pa h1{font-size:46px}
+.pa-lead{font-size:16.5px}
+.pa-btns{flex-direction:column}.pa-cta,.pa-ghost{width:100%;justify-content:space-between}.pa-ghost{justify-content:center}
+.pa-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.pa *{transition:none!important;animation:none!important}.pa-ln>span,.pa-fade{transform:none;opacity:1}}
+</style>
+<section class="pa" id="recovery-hero" aria-labelledby="pa-title">
+<div class="pa-floor" aria-hidden="true"></div>
+<div class="pa-stage" aria-hidden="true"></div><div class="pa-shade" aria-hidden="true"></div>
+<div class="pa-in"><div class="pa-txt"><span class="pa-kick">Recovery process</span><h1 id="pa-title"><span class="pa-ln"><span style="transition-delay:0.15s">From scam</span></span><span class="pa-ln"><span style="transition-delay:0.27s">to <span class="pa-r">evidence.</span></span></span><span class="pa-ln"><span style="transition-delay:0.39s"><span class="pa-o">Step by step.</span></span></span></h1><p class="pa-lead pa-fade">Acting fast and keeping the evidence gives your case its best chance. Here is what happens from the first hour to the final forensic report: what you do, what we do, and what the authorities can do with it. No guaranteed outcomes, just a clear process.</p><div class="pa-fade"><div class="pa-btns"><a class="pa-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="pa-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div></div><ol class="pa-stp pa-fade" aria-label="The six steps"><li><b>01</b>Secure</li><li><b>02</b>Evidence</li><li><b>03</b>Report</li><li><b>04</b>Trace</li><li><b>05</b>Identify</li><li><b>06</b>Act</li></ol></div></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.pa'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stage = root.querySelector('.pa-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'pa-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .45, .5, .38); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'pa-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+scene.fog = new THREE.Fog(0x0F1216, 20, 52);
+scene.add(new THREE.AmbientLight(0xffffff, .5));
+const key = new THREE.DirectionalLight(0xffffff, 1.05); key.position.set(-6, 8, 12); scene.add(key);
+const rim = new THREE.DirectionalLight(0x7FB2FF, .55); rim.position.set(8, -4, -8); scene.add(rim);
+const glow = new THREE.PointLight(0xff4b3e, 26, 8, 1.8); scene.add(glow);
+const G = new THREE.Group(); scene.add(G);
+const NAMES = ["Secure", "Evidence", "Report", "Trace", "Identify", "Act"]; const N = 6, R = 4.3;
+const ang = c => Math.PI / 2 - c * Math.PI * 2 / N;
+const at = (c, r = R) => new THREE.Vector3(Math.cos(ang(c)) * r, Math.sin(ang(c)) * r, 0);
+const faces = [];
+const draw = (i, on) => { const f = faces[i]; const g = f.g; g.clearRect(0, 0, 256, 256);
+  g.textAlign = 'center'; g.font = '500 30px "Roboto Mono", monospace'; g.fillStyle = on ? '#FF5A4E' : '#8D97A5'; g.fillText('0' + (i + 1), 128, 104);
+  g.font = '800 40px Manrope, sans-serif'; g.fillStyle = on ? '#F2EEE6' : '#AEB5BF'; g.fillText(NAMES[i], 128, 156); f.t.needsUpdate = true; f.on = on; };
+const hGeo = new THREE.CylinderGeometry(1.22, 1.22, .5, 6, 1); hGeo.rotateX(Math.PI / 2);
+const eGeo = new THREE.EdgesGeometry(hGeo);
+const hexes = NAMES.map((n, i) => {
+  const g = new THREE.Group(); g.position.copy(at(i));
+  const m = new THREE.Mesh(hGeo, new THREE.MeshPhysicalMaterial({ color:0x1a1f27, metalness:.35, roughness:.5, clearcoat:.35, clearcoatRoughness:.5, emissive:0x000000 }));
+  const e = new THREE.LineSegments(eGeo, new THREE.LineBasicMaterial({ color:0x55606e, transparent:true, opacity:.75 }));
+  const c = document.createElement('canvas'); c.width = c.height = 256; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  faces[i] = { g:c.getContext('2d'), t, on:null }; draw(i, false);
+  const f = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 1.7), new THREE.MeshBasicMaterial({ map:t, transparent:true, toneMapped:false })); f.position.z = .26;
+  g.add(m, e, f); g.scale.setScalar(.0001); G.add(g); return { g, m, e }; });
+document.fonts && document.fonts.ready.then(() => faces.forEach((f, i) => draw(i, f.on)));
+const ring = new THREE.Mesh(new THREE.TorusGeometry(R, .03, 8, 200), new THREE.MeshBasicMaterial({ color:0x2c333c })); G.add(ring);
+const outer = new THREE.Points((() => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 180; i++) { const a = i / 180 * Math.PI * 2; p.push(Math.cos(a) * (R + 1.9), Math.sin(a) * (R + 1.9), 0); } g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); return g; })(),
+  new THREE.PointsMaterial({ color:0x55606e, size:.06 })); G.add(outer);
+const spokes = hexes.map((h, i) => { const g = new THREE.BufferGeometry().setFromPoints([at(i, 1.5), at(i, R - 1.25)]);
+  const l = new THREE.Line(g, new THREE.LineDashedMaterial({ color:0x3a424d, dashSize:.18, gapSize:.14 })); l.computeLineDistances(); G.add(l); return l; });
+const core = new THREE.Mesh(new THREE.IcosahedronGeometry(1.15, 1), new THREE.MeshBasicMaterial({ color:0xff4b3e, wireframe:true, transparent:true, opacity:.35 })); G.add(core);
+const coreIn = new THREE.Mesh(new THREE.IcosahedronGeometry(.55, 2), new THREE.MeshPhysicalMaterial({ color:0x2a1414, emissive:0xff4b3e, emissiveIntensity:.5, roughness:.3 })); G.add(coreIn);
+const coreGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.35, blending:THREE.AdditiveBlending, depthWrite:false })); coreGlow.scale.setScalar(3.6); G.add(coreGlow);
+const comet = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff6a5e, transparent:true, opacity:.95, blending:THREE.AdditiveBlending, depthWrite:false })); comet.scale.setScalar(.85); G.add(comet);
+const trail = Array.from({ length:16 }, (_, k) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff4b3e, transparent:true, opacity:.5 * (1 - k / 16), blending:THREE.AdditiveBlending, depthWrite:false })); s.scale.setScalar(.9 * (1 - k / 20)); G.add(s); return s; });
+const dust = new THREE.Points((() => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 40, (rnd() - .5) * 26, -4 - rnd() * 14); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3)); return g; })(),
+  new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(dust);
+const lab = tag('', 'r'); G.add(lab);
+const chips = [...root.querySelectorAll('.pa-stp li')];
+const red = new THREE.Color(0xff4b3e), gray = new THREE.Color(0x55606e), dgray = new THREE.Color(0x3a424d);
+let base = { cz:16 };
+const layout = (w, h) => {
+  if (w < 861) { const cz = 17, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h, s = Math.min(.6, 172 * upp / (R + 1.3));
+    base = { cz, x:0, y:(h / 2 - (h - 238)) * upp, s, rx:-.06 }; }
+  else { base = { cz:16, x:w < 1200 ? 4.9 : 5.3, y:0, s:w < 1200 ? .62 : .72, rx:-.14 }; }
+  G.scale.setScalar(base.s); };
+const ePos = new THREE.Vector3();
+const tick = t => {
+  hexes.forEach((h, i) => { const k = ease((t - .25 - i * .1) / .8); h.g.scale.setScalar(Math.max(k, .0001)); });
+  const T0 = 1.3, D = 1.75, p = t < T0 ? -1 : ((t - T0) / D) % 7.2;
+  const s = Math.floor(p), f = p - s; let c = 0, cur = -1, lit = -1;
+  if (p < 0) { c = 0; } else if (s <= 5) { const from = s === 0 ? 0 : s - 1; c = from + (s - from) * ease(Math.min(f / .42, 1)); lit = f >= .42 ? s : s - 1; cur = lit; } else { c = 5; lit = 5; cur = -1; }
+  comet.visible = p >= 0 && s <= 6; comet.position.copy(at(c, R)); comet.position.z = .35;
+  trail.forEach((tr, k) => { const cc = Math.max(0, c - (k + 1) * .035); tr.position.copy(at(cc, R)); tr.position.z = .3; tr.visible = comet.visible && c - (k + 1) * .035 > -0.02; });
+  hexes.forEach((h, i) => { const on = i <= lit, isCur = i === cur;
+    h.e.material.color.copy(on ? red : gray); h.e.material.opacity = on ? 1 : .7;
+    h.m.material.emissive.copy(on ? red : new THREE.Color(0)).multiplyScalar(isCur ? .14 : on ? .045 : 0);
+    const sc = h.g.scale.x; if (sc > .99) h.g.scale.setScalar(isCur ? 1.08 + Math.sin(t * 6) * .015 : 1);
+    if (faces[i].on !== on) draw(i, on);
+    spokes[i].material.color.copy(on ? red : dgray);
+    if (chips[i]) { chips[i].classList.toggle('on', on); chips[i].classList.toggle('cur', isCur); } });
+  if (cur >= 0) { lab.position.copy(at(cur, R)).add(new THREE.Vector3(0, -1.75, .4)); lab.element.textContent = 'Step ' + (cur + 1) + ' of 6'; }
+  lab.element.classList.toggle('on', cur >= 0 && f > .5);
+  core.rotation.set(t * .21, t * .33, 0); coreIn.rotation.set(-t * .3, t * .2, 0); coreGlow.material.opacity = .28 + Math.sin(t * 2.2) * .07 + (s === 6 ? .2 : 0);
+  outer.rotation.z = -t * .04; dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(base.rx - sy * .18, -.22 + sx * .32, 0);
+  comet.getWorldPosition(ePos); glow.position.copy(ePos).add(new THREE.Vector3(0, 0, 1.6));
+  camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0);
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+
+<!-- ===== 2. The six steps ===== -->
+<style>
+.pb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pb *,.pb *::before,.pb *::after{box-sizing:border-box}
+.pb h2,.pb h3,.pb p,.pb ul,.pb li{margin:0;padding:0}.pb ul{list-style:none!important}.pb li::marker{content:none}
+.pb a{text-decoration:none!important}
+.pb-in{position:relative;max-width:1320px;margin:0 auto}
+.pb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.pb h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pb h2 .pb-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pb-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.pb h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.pb-svg{display:block;width:100%;height:100%;overflow:visible}
+.pb-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.pb-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.pb-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.pb-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pb-cta:hover{background:#B92A22}.pb-cta:hover i{transform:translateX(3px)}
+.pb svg path,.pb-cta svg{vector-effect:none}
+.pb-cta svg,.pb-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pb a:focus-visible,.pb button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pb-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.pb.in .pb-up{opacity:1;transform:none}
+.pb:not(.in) .pb-svg{visibility:hidden}
+.pb-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.pb-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.pb-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.pb{padding:76px 16px!important}.pb h2{font-size:40px}.pb-lead{font-size:16px}.pb h3{font-size:21px}
+.pb-end{flex-direction:column;align-items:stretch;padding:24px 20px}.pb-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.pb *{transition:none!important;animation:none!important}.pb-up{opacity:1;transform:none}}
+
+.pb-lane>span{display:inline-flex;align-items:center;gap:8px;font:500 12px "Roboto Mono",monospace;color:#8F8A81;margin-bottom:10px}
+.pb-lane>span::before{content:"";width:8px;height:8px;border-radius:50%;background:#8F8A81}
+.pb-we>span{color:#FF8A80}.pb-we>span::before{background:#FF5A4E;box-shadow:0 0 0 3px rgba(255,90,78,.2)}
+.pb .pb-lane ul{display:grid;gap:8px}.pb-lane li{position:relative;padding-left:16px;font-size:15px;line-height:1.55;color:#C9C4BA}
+.pb-lane li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:rgba(242,238,230,.35)}
+.pb-we li{color:#E7E2D8}.pb-we li::before{background:#FF5A4E}
+.pb-note{display:flex;gap:16px;align-items:flex-start;margin-top:clamp(36px,4vw,56px);padding:22px 26px;border-radius:20px;border:1px solid rgba(242,169,59,.3);background:rgba(242,169,59,.06)}
+.pb-note svg{flex:none;width:24px;height:24px;fill:none;stroke:#F2A93B;stroke-width:2;stroke-linecap:round;margin-top:2px}
+.pb-note p{color:#C9C4BA;font-size:15.5px;line-height:1.6}.pb-note b{color:#F7C77A;font-weight:700}
+@media (max-width:860px){.pb-note{padding:18px;gap:12px}.pb-note p{font-size:14.5px}}
+
+.pb{overflow:clip!important;background:radial-gradient(900px 600px at 20% 30%,rgba(210,51,42,.10),transparent 70%),#0F1216}
+.pb-head{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}.pb-head .pb-lead{margin-top:22px}
+.pb-sc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:start}
+.pb-stage{position:sticky;top:96px;height:min(calc(100vh - 140px),720px);border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:radial-gradient(circle at 50% 60%,#1A1F26,#0C0F13 75%)}
+.pb-cv{position:absolute;inset:0}.pb-cv canvas{display:block;width:100%!important;height:100%!important}
+.pb-hud{position:absolute;left:24px;right:24px;bottom:22px;display:flex;align-items:center;gap:12px;font:500 13px "Roboto Mono",monospace;color:#8F8A81}
+.pb-hud b{font:800 34px "Manrope",sans-serif;letter-spacing:-.04em;color:#F2EEE6}
+.pb-hud i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}.pb-hud em{display:block;height:100%;width:16.6%;background:#FF5A4E;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.pb-hud small{font-size:13px;color:#D9D4CB}
+.pb-tg{transition:opacity .4s,color .4s,border-color .4s!important;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.85);border:1px solid rgba(255,255,255,.14);font:500 11.5px "Roboto Mono",monospace;color:#B4AFA5;white-space:nowrap;transition:color .4s,border-color .4s;transform:translateY(-34px)}
+.pb-tg.on{color:#FF8A80;border-color:rgba(255,90,78,.55)}.pb-tg.end.on{color:#F7C77A;border-color:rgba(242,169,59,.6)}
+.pb-steps{display:grid}
+.pb-st{min-height:min(64vh,560px);display:flex;flex-direction:column;justify-content:center;padding:28px 0;opacity:.32;transition:opacity .5s}
+.pb-st.on{opacity:1}
+.pb-sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.pb-num{font:500 13px "Roboto Mono",monospace;color:#FF5A4E}
+.pb-time{padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);font-size:12.5px;font-weight:600;color:#D9D4CB}
+.pb-st h3{font-size:clamp(28px,2.6vw,40px);letter-spacing:-.04em}
+.pb-lns{display:grid;gap:14px;margin-top:22px}
+.pb-lane{padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+.pb-we{background:linear-gradient(120deg,rgba(210,51,42,.12),rgba(255,255,255,.02));border-color:rgba(255,90,78,.25)}
+@media (max-width:860px){
+.pb-sc{grid-template-columns:1fr;gap:0}
+.pb-stage{top:0;height:40svh;margin:0 -16px;border-radius:0 0 24px 24px;z-index:2;border-width:0 0 1px}
+.pb-hud{left:16px;right:16px;bottom:14px}.pb-hud b{font-size:26px}.pb-hud small{display:none}
+.pb-st{min-height:0;padding:34px 0 10px;opacity:1}
+.pb-st h3{font-size:27px}
+.pb-tg{font-size:10px;padding:4px 8px}}
+</style>
+<section class="pb" id="recovery-steps" aria-labelledby="pb-title">
+<div class="pb-in"><header class="pb-head pb-up"><span class="pb-kick">The six steps</span><h2 id="pb-title">What happens after<br><span class="pb-o">a crypto scam.</span></h2><p class="pb-lead">No one can guarantee you will get your money back. What helps is acting fast, keeping the evidence and getting a clear report to the people who can act on it. Here is what you do, and what we do, at each stage.</p></header><div class="pb-sc"><div class="pb-stage" aria-hidden="true"><div class="pb-cv"></div><div class="pb-hud"><b class="pb-hn">01</b><span>/ 06</span><i><em></em></i><small class="pb-ht">Stop and secure</small></div></div><div class="pb-steps"><article class="pb-st on" data-i="0"><div class="pb-sh"><span class="pb-num">Step 1 of 6</span><span class="pb-time">Right away</span></div><h3>Stop and secure</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Stop sending money, even if you are asked for fees or taxes to release your funds.</li><li>Change passwords, turn on two-factor login and move any remaining crypto to a wallet only you control.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>On first contact, we tell you what to stop and what to lock down before anything else.</li></ul></div></div></article><article class="pb-st" data-i="1"><div class="pb-sh"><span class="pb-num">Step 2 of 6</span><span class="pb-time">Day 1</span></div><h3>Preserve the evidence</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Save wallet addresses, transaction IDs, screenshots, chats, emails and website links.</li><li>Do not delete the conversation or confront the scammer.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We send you a checklist of what to collect and review everything you send for gaps.</li></ul></div></div></article><article class="pb-st" data-i="2"><div class="pb-sh"><span class="pb-num">Step 3 of 6</span><span class="pb-time">Day 1 to 3</span></div><h3>Report the crime</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>File a complaint with the FBI IC3 at ic3.gov and with your local police.</li><li>Tell the exchange you sent funds from, and keep every reference number.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We explain where to report, what to include and how to describe the transactions clearly.</li></ul></div></div></article><article class="pb-st" data-i="3"><div class="pb-sh"><span class="pb-num">Step 4 of 6</span><span class="pb-time">After case review</span></div><h3>Trace the funds</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Answer our follow-up questions and send any new details as they come in.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We follow your funds hop by hop across wallets, chains, bridges and mixers, and record every transaction.</li></ul></div></div></article><article class="pb-st" data-i="4"><div class="pb-sh"><span class="pb-num">Step 5 of 6</span><span class="pb-time">During tracing</span></div><h3>Identify where funds landed</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Review our findings with us and ask anything that is unclear.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We identify the exchanges and services that received your funds, with addresses, dates and amounts.</li></ul></div></div></article><article class="pb-st" data-i="5"><div class="pb-sh"><span class="pb-num">Step 6 of 6</span><span class="pb-time">On delivery</span></div><h3>Report and follow up</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Share the report with police, IC3, the exchanges involved or your attorney.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We deliver the forensic report, guide you on where to send it and answer follow-up questions from authorities.</li></ul></div></div></article></div></div><div class="pb-note pb-up"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg><p><b>What recovery can look like.</b> An exchange may freeze funds after a request from law enforcement, your attorney may pursue a civil claim, or your report becomes the record for your complaint. Which of these happens depends on the case and the authorities, not on us.</p></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.pb'); root.classList.add('in');
+})();</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+const root = document.querySelector('.pb'), host = root.querySelector('.pb-cv'), steps = [...root.querySelectorAll('.pb-st')];
+const hn = root.querySelector('.pb-hn'), ht = root.querySelector('.pb-ht'), bar = root.querySelector('.pb-hud em');
+const NAMES = ["Stop and secure", "Preserve the evidence", "Report the crime", "Trace the funds", "Identify where funds landed", "Report and follow up"], SHORT = ["Secure", "Evidence", "Report", "Trace", "Identify", "Act"];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+host.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer(); labels.domElement.style.cssText = 'position:absolute;inset:0;pointer-events:none'; host.appendChild(labels.domElement);
+const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x0c0f13, 14, 46);
+const cam = new THREE.PerspectiveCamera(42, 1, .1, 120);
+const RED = new THREE.Color(0xff5a4e), AMB = new THREE.Color(0xf2a93b), GRY = new THREE.Color(0x4a5361);
+// path
+const G = []; for (let i = 0; i < 6; i++) G.push(new THREE.Vector3(Math.sin(i * 1.25) * 2.6, Math.cos(i * .95) * .7, -i * 6.5));
+const pts = [new THREE.Vector3(-1.5, .6, 7), ...G, new THREE.Vector3(G[5].x + 2, G[5].y, -42)];
+const curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+const N = 600, samples = curve.getSpacedPoints(N);
+const uG = G.map(g => { let b = 0, d = 1e9; samples.forEach((p, k) => { const e = p.distanceToSquared(g); if (e < d) { d = e; b = k; } }); return b / N; });
+const base = new THREE.Mesh(new THREE.TubeGeometry(curve, 600, .035, 6), new THREE.MeshBasicMaterial({ color: 0x3a424e, transparent: true, opacity: .8 })); scene.add(base);
+const progGeo = new THREE.TubeGeometry(curve, 600, .045, 8);
+const prog = new THREE.Mesh(progGeo, new THREE.MeshBasicMaterial({ color: RED })); scene.add(prog);
+const glowM = new THREE.Mesh(new THREE.TubeGeometry(curve, 600, .14, 8), new THREE.MeshBasicMaterial({ color: RED, transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false })); scene.add(glowM);
+const perSeg = progGeo.index.count / 600;
+// gates
+const gates = G.map((g, i) => {
+  const grp = new THREE.Group(); grp.position.copy(g);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(1.35, .04, 8, 6), new THREE.MeshBasicMaterial({ color: GRY.clone() })); ring.rotation.z = Math.PI / 6;
+  const ring2 = new THREE.Mesh(new THREE.TorusGeometry(1.75, .015, 6, 6), new THREE.MeshBasicMaterial({ color: GRY.clone(), transparent: true, opacity: .5 })); ring2.rotation.z = Math.PI / 6;
+  const fill = new THREE.Mesh(new THREE.CircleGeometry(1.3, 6), new THREE.MeshBasicMaterial({ color: RED, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide })); fill.rotation.z = Math.PI / 6;
+  grp.add(ring, ring2, fill);
+  const t = document.createElement('div'); t.className = 'pb-tg' + (i === 5 ? ' end' : ''); t.textContent = String(i + 1).padStart(2, '0') + ' ' + SHORT[i];
+  const l = new CSS2DObject(t); l.position.set(0, 1.9, 0); grp.add(l);
+  grp.rotation.y = .5; scene.add(grp); return { grp, ring, ring2, fill, t, k: 0 };
+});
+// floor points
+{ const p = []; for (let x = -16; x <= 16; x += 1) for (let z = 10; z >= -48; z -= 1) p.push(x, -2.6 + Math.sin(x * .4 + z * .3) * .12, z);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x5b6573, size: .05, transparent: true, opacity: .55 }))); }
+// dust
+{ const p = []; for (let i = 0; i < 260; i++) p.push((Math.random() - .5) * 26, Math.random() * 8 - 2, 8 - Math.random() * 54);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0xff8a80, size: .05, transparent: true, opacity: .5 }))); }
+// comet
+const cv = document.createElement('canvas'); cv.width = cv.height = 64; const cx = cv.getContext('2d'); const gr = cx.createRadialGradient(32, 32, 0, 32, 32, 32);
+gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.25, 'rgba(255,120,100,.8)'); gr.addColorStop(1, 'rgba(255,90,78,0)'); cx.fillStyle = gr; cx.fillRect(0, 0, 64, 64);
+const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), blending: THREE.AdditiveBlending, depthWrite: false })); head.scale.setScalar(.8); scene.add(head);
+const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, cam));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .42, .45, .32); composer.addPass(bloom); composer.addPass(new OutputPass());
+const size = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); labels.setSize(w, h); cam.aspect = w / h; cam.fov = w < 600 ? 55 : 42; cam.updateProjectionMatrix(); };
+new ResizeObserver(size).observe(host); size();
+// scroll -> step
+let target = 0, cur = 0, active = -1;
+const onScroll = () => { const mid = innerHeight * (innerWidth < 861 ? .62 : .5); let f = 0;
+  const c = steps.map(s => { const r = s.getBoundingClientRect(); return r.top + r.height / 2; });
+  if (mid <= c[0]) f = 0; else if (mid >= c[5]) f = 5; else for (let i = 0; i < 5; i++) if (mid >= c[i] && mid < c[i + 1]) f = i + (mid - c[i]) / (c[i + 1] - c[i]);
+  target = f; const a = Math.round(f);
+  if (a !== active) { active = a; steps.forEach((s, i) => s.classList.toggle('on', i === a)); hn.textContent = String(a + 1).padStart(2, '0'); ht.textContent = NAMES[a]; bar.style.width = (a + 1) / 6 * 100 + '%'; } };
+addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
+const uAt = f => { const i = Math.floor(f), k = f - i; return i >= 5 ? uG[5] : uG[i] + (uG[i + 1] - uG[i]) * k; };
+let vis = true; new IntersectionObserver(es => vis = es[0].isIntersecting).observe(host);
+const tmp = new THREE.Vector3(), look = new THREE.Vector3(), camPos = new THREE.Vector3(); let first = true;
+const frame = t => {
+  cur += (target - cur) * (reduce ? 1 : .06);
+  const u = Math.max(.02, uAt(cur));
+  prog.geometry.setDrawRange(0, Math.floor(u * 600) * perSeg); glowM.geometry.setDrawRange(0, Math.floor(u * 600) * perSeg);
+  curve.getPointAt(u, tmp); head.position.copy(tmp); head.scale.setScalar(.8 + Math.sin(t * .006) * .12);
+  curve.getPointAt(u, camPos); curve.getPointAt(Math.min(1, u + .04), look);
+  camPos.add(innerWidth < 861 ? new THREE.Vector3(6, 5.5, 12) : new THREE.Vector3(8, 5.5, 11));
+  if (first) { cam.position.copy(camPos); first = false; } else cam.position.lerp(camPos, reduce ? 1 : .05);
+  cam.lookAt(look);
+  gates.forEach((g, i) => { const reached = cur >= i - .35; g.k += ((reached ? 1 : 0) - g.k) * .08; const col = i === 5 ? AMB : RED;
+    g.ring.material.color.copy(GRY).lerp(col, g.k); g.ring2.material.color.copy(GRY).lerp(col, g.k); g.fill.material.opacity = Math.round(cur) === i ? g.k * (.14 + Math.sin(t * .004) * .05) : 0;
+    g.ring2.rotation.z = Math.PI / 6 + t * .0003 * (i % 2 ? 1 : -1); g.t.classList.toggle('on', reached); const ai = Math.round(cur); g.t.style.opacity = i === ai ? 1 : i === ai + 1 ? .55 : 0; });
+  composer.render(); labels.render(scene, cam);
+};
+if (reduce) { frame(0); addEventListener('scroll', () => requestAnimationFrame(() => frame(0)), { passive: true }); }
+else renderer.setAnimationLoop(t => { if (vis) frame(t); });
+</script>
+
+<!-- ===== 3. The first 72 hours ===== -->
+<style>
+.pc{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pc *,.pc *::before,.pc *::after{box-sizing:border-box}
+.pc h2,.pc h3,.pc p,.pc ul,.pc li{margin:0;padding:0}.pc ul{list-style:none!important}.pc li::marker{content:none}
+.pc a{text-decoration:none!important}
+.pc-in{position:relative;max-width:1320px;margin:0 auto}
+.pc-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pc-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.pc h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pc h2 .pc-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pc-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.pc h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.pc-svg{display:block;width:100%;height:100%;overflow:visible}
+.pc-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.pc-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.pc-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.pc-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pc-cta:hover{background:#B92A22}.pc-cta:hover i{transform:translateX(3px)}
+.pc svg path,.pc-cta svg{vector-effect:none}
+.pc-cta svg,.pc-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pc a:focus-visible,.pc button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pc-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.pc.in .pc-up{opacity:1;transform:none}
+.pc:not(.in) .pc-svg{visibility:hidden}
+.pc-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.pc-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.pc-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.pc{padding:76px 16px!important}.pc h2{font-size:40px}.pc-lead{font-size:16px}.pc h3{font-size:21px}
+.pc-end{flex-direction:column;align-items:stretch;padding:24px 20px}.pc-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.pc *{transition:none!important;animation:none!important}.pc-up{opacity:1;transform:none}}
+
+.pc button{all:unset;box-sizing:border-box;cursor:pointer}
+.pc-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.pc-l .pc-lead{margin-top:22px!important}
+.pc-dw{position:relative;width:min(100%,380px);aspect-ratio:1;margin-top:clamp(36px,4vw,56px)}
+.pc-dial{display:block;width:100%;height:100%;overflow:visible}
+.pc-arc{stroke:#252b33;transition:stroke .5s}.pc-arc.on{stroke:url(#pc-gr);filter:drop-shadow(0 0 10px rgba(255,90,78,.45))}
+.pc-arc.done{stroke:rgba(210,51,42,.38)}
+.pc-hand{transform-origin:160px 160px;transition:transform 1s cubic-bezier(.3,.8,.2,1)}
+.pc-dc{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none}
+.pc-dn{font-weight:800;font-size:clamp(30px,3vw,40px);letter-spacing:-.04em;line-height:1}.pc-dc span{font:500 12px "Roboto Mono",monospace;color:#8F8A81;margin-top:6px}
+.pc .pc-dl{position:absolute;white-space:nowrap;padding:6px 11px;border-radius:999px;background:#1A1F26;border:1px solid rgba(255,255,255,.12);font:500 11.5px "Roboto Mono",monospace;color:#B4AFA5;cursor:pointer;transition:background-color .3s,color .3s,border-color .3s;transform:translate(-50%,-50%)}
+.pc .pc-dl.on{background:#D2332A;border-color:#D2332A;color:#fff}
+.pc .pc-dl:nth-of-type(1){left:22%;top:5%}.pc .pc-dl:nth-of-type(2){left:97%;top:50%}.pc .pc-dl:nth-of-type(3){left:9%;top:80%}
+.pc .pc-ph{display:grid;gap:14px;padding:0;margin:0}
+.pc-c{border-radius:22px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.025);transition:border-color .4s,background-color .4s}
+.pc-c.on{border-color:rgba(255,90,78,.5);background:linear-gradient(120deg,rgba(210,51,42,.14),rgba(255,255,255,.02) 60%)}
+.pc .pc-cb{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px;width:100%;padding:22px 24px;cursor:pointer}
+.pc-ct{font:500 12px "Roboto Mono",monospace;color:#8F8A81;white-space:nowrap;padding:6px 10px;border-radius:8px;background:rgba(255,255,255,.05)}
+.pc-c.on .pc-ct{color:#fff;background:#D2332A}
+.pc-ttl b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em;color:#F2EEE6}.pc-ttl em{font-style:normal;font-size:14.5px;color:#8F8A81}
+.pc-cb i{position:relative;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.16)}
+.pc-cb i::before,.pc-cb i::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1.6px;margin:-.8px 0 0 -5px;background:#D9D4CB;transition:transform .35s}
+.pc-cb i::after{transform:rotate(90deg)}.pc-c.on .pc-cb i::after{transform:rotate(0)}
+.pc .pc-cl{display:grid;gap:12px;padding:0 24px;max-height:0;overflow:hidden;opacity:0;transition:max-height .6s cubic-bezier(.2,.7,.2,1),opacity .4s,padding .4s}
+.pc-c.on .pc-cl{max-height:420px;opacity:1;padding:2px 24px 24px}
+.pc-cl li{display:flex;gap:12px;font-size:15.5px;line-height:1.55;color:#D9D4CB}
+.pc-cl svg{flex:none;width:22px;height:22px;padding:4px;margin-top:1px;border-radius:50%;background:rgba(63,203,126,.14);fill:none;stroke:#3FCB7E;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.pc-cl a,.pc-nv a{color:#FF8A80!important;text-decoration:underline!important;text-underline-offset:3px}
+.pc-nv{margin-top:18px;padding:20px 24px;border-radius:22px;border:1px dashed rgba(255,90,78,.45);background:rgba(210,51,42,.06)}
+.pc-nv b{display:block;font:500 12px "Roboto Mono",monospace;color:#FF8A80;margin-bottom:12px}
+.pc .pc-nv ul{display:grid;gap:10px}.pc-nv li{display:flex;gap:11px;font-size:15px;line-height:1.5;color:#E7E2D8;font-weight:600}
+.pc-nv svg{flex:none;width:22px;height:22px;padding:4px;border-radius:50%;background:#D2332A;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round}
+@media (max-width:960px){.pc-g{grid-template-columns:1fr}.pc-dw{width:min(100%,320px);margin:36px auto 0}}
+@media (max-width:860px){.pc .pc-cb{padding:18px;gap:12px;grid-template-columns:1fr auto}.pc-ct{grid-column:1/-1;justify-self:start}.pc-cb i{grid-row:2;grid-column:2}.pc-ttl b{font-size:19px}
+.pc .pc-cl{padding:0 18px}.pc-c.on .pc-cl{padding:0 18px 20px}.pc-cl li{font-size:15px}.pc-nv{padding:18px}}
+</style>
+<section class="pc" id="first-72-hours" aria-labelledby="pc-title">
+<div class="pc-in"><div class="pc-g"><div class="pc-l"><div class="pc-up"><span class="pc-kick">Act fast</span><h2 id="pc-title">The first <span class="pc-o">72 hours.</span></h2><p class="pc-lead">Scam websites go offline and funds keep moving. What you do in the first three days decides how much evidence survives. Tap a window to see what to do.</p></div><div class="pc-dw pc-up" style="--d:.1s"><svg class="pc-dial" viewBox="0 0 320 320" aria-hidden="true"><defs><linearGradient id="pc-gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF5A4E"/><stop offset="1" stop-color="#D2332A"/></linearGradient></defs><circle cx="160" cy="160" r="150" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="1"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(0 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(5 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(10 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(15 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(20 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(25 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(30 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(35 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(40 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(45 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(50 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(55 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(60 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(65 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(70 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(75 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(80 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(85 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(90 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(95 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(100 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(105 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(110 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(115 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(120 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(125 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(130 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(135 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(140 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(145 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(150 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(155 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(160 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(165 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(170 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(175 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(180 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(185 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(190 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(195 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(200 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(205 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(210 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(215 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(220 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(225 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(230 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(235 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(240 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(245 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(250 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(255 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(260 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(265 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(270 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(275 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(280 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(285 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(290 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(295 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(300 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(305 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(310 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(315 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(320 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(325 160 160)"/><line x1="160" y1="16" x2="160" y2="34" stroke="rgba(255,255,255,.35)" stroke-width="1.5" transform="rotate(330 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(335 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(340 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(345 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(350 160 160)"/><line x1="160" y1="16" x2="160" y2="26" stroke="rgba(255,255,255,.12)" stroke-width="1.5" transform="rotate(355 160 160)"/><path class="pc-arc" data-i="0" d="" fill="none" stroke-width="18" stroke-linecap="butt"/><path class="pc-arc" data-i="1" d="" fill="none" stroke-width="18" stroke-linecap="butt"/><path class="pc-arc" data-i="2" d="" fill="none" stroke-width="18" stroke-linecap="butt"/><circle cx="160" cy="160" r="86" fill="#141920" stroke="rgba(255,255,255,.08)"/><g class="pc-hand"><line x1="160" y1="70" x2="160" y2="44" stroke="#FF5A4E" stroke-width="3" stroke-linecap="round"/><circle cx="160" cy="44" r="6" fill="#0F1216" stroke="#FF5A4E" stroke-width="3"/></g></svg><div class="pc-dc"><b class="pc-dn">0 to 1</b><span>hours</span></div><button class="pc-dl" type="button" data-i="0" aria-label="Show The first hour">0 to 1h</button><button class="pc-dl" type="button" data-i="1" aria-label="Show The first day">1 to 24h</button><button class="pc-dl" type="button" data-i="2" aria-label="Show Within three days">24 to 72h</button></div></div><div class="pc-r"><ol class="pc-ph"><li class="pc-c pc-up" style="--d:0.10s" data-i="0"><button class="pc-cb" type="button" aria-expanded="false"><span class="pc-ct">Hour 0 to 1</span><span class="pc-ttl"><b>The first hour</b><em>Stop the damage</em></span><i aria-hidden="true"></i></button><ul class="pc-cl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Stop all payments, including any "fee", "tax" or "unlock" charge you are asked to pay.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Stop replying. Do not warn or confront the scammer.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Screenshot the chats, the website or app and your balance before they disappear.</span></li></ul></li><li class="pc-c pc-up" style="--d:0.18s" data-i="1"><button class="pc-cb" type="button" aria-expanded="false"><span class="pc-ct">Hour 1 to 24</span><span class="pc-ttl"><b>The first day</b><em>Lock down and log</em></span><i aria-hidden="true"></i></button><ul class="pc-cl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Contact the exchange or wallet provider you sent from and ask them to flag the transfer.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Change passwords, turn on two-factor login and revoke wallet approvals you do not recognize.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Write down every transaction ID (TXID), date, amount and receiving address.</span></li></ul></li><li class="pc-c pc-up" style="--d:0.26s" data-i="2"><button class="pc-cb" type="button" aria-expanded="false"><span class="pc-ct">Hour 24 to 72</span><span class="pc-ttl"><b>Within three days</b><em>Report and get help</em></span><i aria-hidden="true"></i></button><ul class="pc-cl"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>File a complaint at <a href="https://www.ic3.gov" target="_blank" rel="noopener">ic3.gov</a> and with your local police. Keep the reference numbers.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Report the scammer to the app or site where you met them.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Send your case to us for a review. <a href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case</a></span></li></ul></li></ol><div class="pc-nv pc-up" style="--d:.35s"><b>At any stage</b><ul><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg><span>Never share your seed phrase or private keys, with anyone.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg><span>Never pay a "release fee" or "tax" to get your money back.</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg><span>Never let a stranger take remote control of your computer.</span></li></ul></div></div></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.pc');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const arcs = [...root.querySelectorAll('.pc-arc')], cards = [...root.querySelectorAll('.pc-c')], dls = [...root.querySelectorAll('.pc-dl')];
+const hand = root.querySelector('.pc-hand'), dn = root.querySelector('.pc-dn');
+const SEG = [[-58, 2], [4, 178], [180, 298]], LBL = ['0 to 1', '1 to 24', '24 to 72'];
+const pt = a => { const r = (a - 90) * Math.PI / 180; return [160 + 128 * Math.cos(r), 160 + 128 * Math.sin(r)]; };
+arcs.forEach((p, i) => { const [a, b] = SEG[i], [x1, y1] = pt(a), [x2, y2] = pt(b); p.setAttribute('d', `M${x1} ${y1} A128 128 0 ${b - a > 180 ? 1 : 0} 1 ${x2} ${y2}`); });
+let cur = -1, auto = true, timer = 0;
+const set = i => { cur = i; arcs.forEach((a, k) => { a.classList.toggle('on', k === i); a.classList.toggle('done', k < i); });
+  cards.forEach((c, k) => { c.classList.toggle('on', k === i); c.querySelector('.pc-cb').setAttribute('aria-expanded', k === i); });
+  dls.forEach((d, k) => d.classList.toggle('on', k === i));
+  hand.style.transform = `rotate(${SEG[i][1] - 4}deg)`; dn.textContent = LBL[i]; };
+const user = i => { auto = false; clearInterval(timer); set(i); };
+cards.forEach((c, i) => c.querySelector('.pc-cb').addEventListener('click', () => user(i)));
+dls.forEach((d, i) => d.addEventListener('click', () => user(i)));
+set(0);
+new IntersectionObserver(es => { if (es[0].isIntersecting && auto && !timer && !matchMedia('(prefers-reduced-motion:reduce)').matches) timer = setInterval(() => auto && set((cur + 1) % 3), 5200); }, { threshold:.35 }).observe(root);
+})();</script>
+
+<!-- ===== 4. Where the trail can lead ===== -->
+<style>
+.pd{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pd *,.pd *::before,.pd *::after{box-sizing:border-box}
+.pd h2,.pd h3,.pd p,.pd ul,.pd li{margin:0;padding:0}.pd ul{list-style:none!important}.pd li::marker{content:none}
+.pd a{text-decoration:none!important}
+.pd-in{position:relative;max-width:1320px;margin:0 auto}
+.pd-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pd-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.pd h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pd h2 .pd-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pd-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.pd h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.pd-svg{display:block;width:100%;height:100%;overflow:visible}
+.pd-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.pd-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.pd-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.pd-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pd-cta:hover{background:#B92A22}.pd-cta:hover i{transform:translateX(3px)}
+.pd svg path,.pd-cta svg{vector-effect:none}
+.pd-cta svg,.pd-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pd a:focus-visible,.pd button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pd-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.pd.in .pd-up{opacity:1;transform:none}
+.pd:not(.in) .pd-svg{visibility:hidden}
+.pd-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.pd-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.pd-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.pd{padding:76px 16px!important}.pd h2{font-size:40px}.pd-lead{font-size:16px}.pd h3{font-size:21px}
+.pd-end{flex-direction:column;align-items:stretch;padding:24px 20px}.pd-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.pd *{transition:none!important;animation:none!important}.pd-up{opacity:1;transform:none}}
+
+.pd-lane>span{display:inline-flex;align-items:center;gap:8px;font:500 12px "Roboto Mono",monospace;color:#8F8A81;margin-bottom:10px}
+.pd-lane>span::before{content:"";width:8px;height:8px;border-radius:50%;background:#8F8A81}
+.pd-we>span{color:#FF8A80}.pd-we>span::before{background:#FF5A4E;box-shadow:0 0 0 3px rgba(255,90,78,.2)}
+.pd .pd-lane ul{display:grid;gap:8px}.pd-lane li{position:relative;padding-left:16px;font-size:15px;line-height:1.55;color:#C9C4BA}
+.pd-lane li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:rgba(242,238,230,.35)}
+.pd-we li{color:#E7E2D8}.pd-we li::before{background:#FF5A4E}
+.pd-note{display:flex;gap:16px;align-items:flex-start;margin-top:clamp(36px,4vw,56px);padding:22px 26px;border-radius:20px;border:1px solid rgba(242,169,59,.3);background:rgba(242,169,59,.06)}
+.pd-note svg{flex:none;width:24px;height:24px;fill:none;stroke:#F2A93B;stroke-width:2;stroke-linecap:round;margin-top:2px}
+.pd-note p{color:#C9C4BA;font-size:15.5px;line-height:1.6}.pd-note b{color:#F7C77A;font-weight:700}
+@media (max-width:860px){.pd-note{padding:18px;gap:12px}.pd-note p{font-size:14.5px}}
+
+.pd-head{max-width:760px}.pd-head .pd-lead{margin-top:20px!important}
+.pd-tree{position:relative;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:clamp(60px,9vw,150px);align-items:center;margin-top:clamp(44px,5vw,72px)}
+.pd-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.pd-wires path{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1.5}
+.pd-wires path.pd-fl{stroke:url(#pd-wg);stroke-width:2;stroke-dasharray:6 10;animation:pd-dash 1.6s linear infinite}
+@keyframes pd-dash{to{stroke-dashoffset:-32}}
+.pd-wires circle{fill:#FF5A4E;filter:drop-shadow(0 0 6px rgba(255,90,78,.9))}
+.pd-src{position:relative;display:grid;gap:clamp(40px,5vw,70px)}
+.pd-nd{position:relative;z-index:1;display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:center;padding:20px 22px;border-radius:22px;border:1px solid rgba(255,255,255,.1);background:#151a20}
+.pd-nd b{font-size:19px;font-weight:800;letter-spacing:-.02em}.pd-nd em{grid-column:2;font-style:normal;font-size:14px;color:#8F8A81}
+.pd-ni{grid-row:1/3;display:grid;place-items:center;width:52px;height:58px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#232931;color:#D9D4CB}
+.pd-ni svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pd-nd2{border-color:rgba(255,90,78,.45);background:linear-gradient(120deg,rgba(210,51,42,.18),#151a20 70%)}.pd-nd2 .pd-ni{background:#D2332A;color:#fff}
+.pd .pd-outs{position:relative;z-index:1;display:grid;gap:14px;padding:0;margin:0}
+.pd .pd-oc{position:relative;padding:20px 22px 20px 26px;border-radius:20px;border:1px solid rgba(255,255,255,.09);background:#14181E;transition:border-color .3s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.pd-oc:hover{transform:translateX(4px);border-color:rgba(255,255,255,.2)}
+.pd-oc::before{content:"";position:absolute;left:-1px;top:18px;bottom:18px;width:3px;border-radius:3px;background:var(--c)}
+.pd-g{--c:#3FCB7E}.pd-a{--c:#F2A93B}.pd-r{--c:#FF5A4E}.pd-s{--c:#8D97A5}
+.pd-tg{display:inline-flex;align-items:center;gap:8px;font:500 12px "Roboto Mono",monospace;color:var(--c)}
+.pd-tg i{width:8px;height:9px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:var(--c)}
+.pd-oc h3{margin-top:8px!important;font-size:19px}
+.pd-oc p{margin-top:8px!important;font-size:15px;line-height:1.6;color:#B4AFA5}
+.pd-ps{display:inline-block;margin-top:12px;padding:6px 11px;border-radius:999px;font-size:12.5px;font-weight:700;color:#E7E2D8;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.pd-who{display:flex;align-items:center;gap:22px;margin-top:clamp(40px,4vw,56px);padding:18px 22px;border-radius:20px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+.pd-wh{flex:none;font:500 12px "Roboto Mono",monospace;color:#8F8A81}
+.pd .pd-who ul{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;flex:1}
+.pd .pd-who li{display:grid;gap:3px;padding-left:14px;border-left:1px solid rgba(255,255,255,.1)}
+.pd-who strong{font-size:15px;color:#F2EEE6}.pd-who span{font-size:13.5px;color:#8F8A81;line-height:1.45}
+.pd-who li:last-child strong{color:#FF8A80}
+@media (max-width:960px){.pd-tree{grid-template-columns:1fr;gap:16px}.pd-src{gap:16px}.pd-wires{display:none}
+.pd .pd-outs{padding-left:22px;border-left:1.5px dashed rgba(255,90,78,.45);margin-left:26px}
+.pd-oc::after{content:"";position:absolute;left:-30px;top:26px;width:13px;height:14px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:var(--c)}
+.pd-nd2::after{content:"";position:absolute;left:50%;bottom:-17px;width:1.5px;height:16px;background:rgba(255,90,78,.5)}
+.pd-src .pd-nd:first-child::after{content:"";position:absolute;left:50%;bottom:-17px;width:1.5px;height:16px;background:rgba(255,255,255,.2)}
+.pd-who{flex-direction:column;align-items:flex-start}.pd .pd-who ul{grid-template-columns:1fr 1fr;width:100%}}
+@media (max-width:860px){.pd-nd{padding:16px 18px}.pd .pd-oc{padding:18px 18px 18px 22px}.pd-oc h3{font-size:18px}.pd-oc p{font-size:14.5px}}
+</style>
+<section class="pd" id="possible-outcomes" aria-labelledby="pd-title">
+<div class="pd-in"><header class="pd-head pd-up"><span class="pd-kick">Possible outcomes</span><h2 id="pd-title">Where the trail <span class="pd-o">can lead.</span></h2><p class="pd-lead">Every trace ends somewhere. Where it ends decides what can happen next, and who can act. These are the four places funds usually end up.</p></header><div class="pd-tree"><svg class="pd-wires" aria-hidden="true"></svg><div class="pd-src"><div class="pd-nd pd-up"><span class="pd-ni"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M16 12.5h2M3 9.5h18"/></svg></span><b>Your funds</b><em>Sent to the scammer</em></div><div class="pd-nd pd-nd2 pd-up" style="--d:.12s"><span class="pd-ni"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8.5M18 8l-5 8.5"/></svg></span><b>Traced hop by hop</b><em>Wallets, chains and services</em></div></div><ul class="pd-outs"><li class="pd-oc pd-g pd-up" style="--d:0.20s"><span class="pd-tg"><i></i>Regulated exchange</span><h3>Funds reached an exchange that verifies its users</h3><p>The exchange can be asked to freeze the account. It usually acts on a request from law enforcement or a court order, and the report gives it the addresses and transactions.</p><span class="pd-ps">Possible: freeze request</span></li><li class="pd-oc pd-a pd-up" style="--d:0.30s"><span class="pd-tg"><i></i>Private wallet</span><h3>Funds are still sitting in a wallet</h3><p>The address is documented and can be watched. If the funds later move to an exchange, that exchange can be contacted with the evidence.</p><span class="pd-ps">Possible: watch and report</span></li><li class="pd-oc pd-r pd-up" style="--d:0.40s"><span class="pd-tg"><i></i>Mixer, bridge or privacy coin</span><h3>Funds went through a mixer or bridge</h3><p>Tracing gets harder and can stop. The report shows exactly where the trail becomes uncertain, so no one is misled about what is known.</p><span class="pd-ps">Possible: document the trail</span></li><li class="pd-oc pd-s pd-up" style="--d:0.50s"><span class="pd-tg"><i></i>Cashed out</span><h3>Funds were cashed out or sent overseas</h3><p>Getting the money back directly is unlikely. The report still supports your police and IC3 complaints and any civil claim your attorney brings.</p><span class="pd-ps">Possible: support legal claims</span></li></ul></div><div class="pd-who pd-up"><b class="pd-wh">Who can act</b><ul><li><strong>Exchanges</strong><span>freeze accounts on valid requests</span></li><li><strong>Law enforcement</strong><span>investigate and send requests</span></li><li><strong>Courts and attorneys</strong><span>issue orders and bring claims</span></li><li><strong>PCRMG</strong><span>trace, document and report</span></li></ul></div><div class="pd-note pd-up"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg><p><b>These are possibilities, not promises.</b> Decisions to freeze or return funds belong to exchanges, courts and law enforcement. We tell you honestly what your trace shows and what it does not.</p></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.pd');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const svg = root.querySelector('.pd-wires'), tree = root.querySelector('.pd-tree'), NS = 'http://www.w3.org/2000/svg';
+const wire = () => { if (getComputedStyle(svg).display === 'none') return; const T = tree.getBoundingClientRect();
+  const r = el => { const b = el.getBoundingClientRect(); return { l:b.left - T.left, r:b.right - T.left, t:b.top - T.top, b:b.bottom - T.top, cy:(b.top + b.bottom) / 2 - T.top, cx:(b.left + b.right) / 2 - T.left }; };
+  const a = r(root.querySelector('.pd-nd')), b = r(root.querySelector('.pd-nd2'));
+  let h = `<defs><linearGradient id="pd-wg" x1="0" x2="1"><stop offset="0" stop-color="#FF5A4E" stop-opacity=".3"/><stop offset="1" stop-color="#FF5A4E"/></linearGradient></defs>`;
+  h += `<path class="pd-fl" d="M${a.cx} ${a.b} L${b.cx} ${b.t}"/>`;
+  root.querySelectorAll('.pd-oc').forEach((o, i) => { const c = r(o), x1 = b.r, y1 = b.cy, x2 = c.l, y2 = c.cy, m = (x1 + x2) / 2;
+    const d = `M${x1} ${y1} C${m} ${y1} ${m} ${y2} ${x2} ${y2}`; h += `<path d="${d}"/><path class="pd-fl" d="${d}" style="animation-delay:${-i * .4}s"/>`;
+    h += `<circle r="4"><animateMotion dur="${2.4 + i * .3}s" repeatCount="indefinite" path="${d}" begin="${i * .5}s"/></circle>`; });
+  svg.setAttribute('viewBox', `0 0 ${tree.clientWidth} ${tree.clientHeight}`); svg.innerHTML = h; };
+wire(); addEventListener('resize', wire); document.fonts && document.fonts.ready.then(wire); new ResizeObserver(wire).observe(tree);
+})();</script>
+
+<!-- ===== 5. Get your case ready ===== -->
+<style>
+.pe{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pe *,.pe *::before,.pe *::after{box-sizing:border-box}
+.pe h2,.pe h3,.pe p,.pe ul,.pe li{margin:0;padding:0}.pe ul{list-style:none!important}.pe li::marker{content:none}
+.pe a{text-decoration:none!important}
+.pe-in{position:relative;max-width:1320px;margin:0 auto}
+.pe-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pe-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.pe h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pe h2 .pe-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pe-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.pe h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.pe-svg{display:block;width:100%;height:100%;overflow:visible}
+.pe-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.pe-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.pe-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.pe-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pe-cta:hover{background:#B92A22}.pe-cta:hover i{transform:translateX(3px)}
+.pe svg path,.pe-cta svg{vector-effect:none}
+.pe-cta svg,.pe-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pe a:focus-visible,.pe button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pe-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.pe.in .pe-up{opacity:1;transform:none}
+.pe:not(.in) .pe-svg{visibility:hidden}
+.pe-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.pe-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.pe-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.pe{padding:76px 16px!important}.pe h2{font-size:40px}.pe-lead{font-size:16px}.pe h3{font-size:21px}
+.pe-end{flex-direction:column;align-items:stretch;padding:24px 20px}.pe-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.pe *{transition:none!important;animation:none!important}.pe-up{opacity:1;transform:none}}
+
+.pe button{all:unset;box-sizing:border-box;cursor:pointer}
+.pe{background:#12161B;overflow:clip}
+.pe-g{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:start}
+.pe-l{position:sticky;top:120px}
+.pe-l .pe-lead{margin-top:22px!important}
+.pe-gauge{position:relative;width:200px;height:200px;margin-top:40px}
+.pe-gauge svg{width:100%;height:100%;overflow:visible}
+.pe-gb{fill:#171C23;stroke:rgba(255,255,255,.1);stroke-width:10;stroke-linejoin:round}
+.pe-gf{fill:none;stroke:#FF5A4E;stroke-width:10;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset .8s cubic-bezier(.3,.8,.2,1),stroke .5s;filter:drop-shadow(0 0 10px rgba(255,90,78,.5))}
+.pe.full .pe-gf{stroke:#3FCB7E;filter:drop-shadow(0 0 10px rgba(63,203,126,.5))}
+.pe-gt{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.pe-gt b{font-size:46px;font-weight:800;letter-spacing:-.05em;line-height:1;font-variant-numeric:tabular-nums}.pe-gn{color:#FF5A4E}.pe.full .pe-gn{color:#3FCB7E}
+.pe-gs{font:500 12px "Roboto Mono",monospace;color:#8F8A81;margin-top:6px}
+.pe-msg{margin:22px 0 22px!important;font-size:15.5px;line-height:1.6;color:#D9D4CB;max-width:26em;min-height:3.2em}
+.pe .pe-list{display:grid;gap:10px}
+.pe .pe-it{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px;width:100%;padding:18px 20px;border-radius:18px;border:1px solid rgba(255,255,255,.09);background:#161B21;cursor:pointer;transition:border-color .3s,background-color .3s,transform .3s cubic-bezier(.2,.7,.2,1)}
+.pe .pe-it:hover{border-color:rgba(255,255,255,.22);transform:translateX(3px)}
+.pe-bx{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;border:1.5px solid rgba(255,255,255,.25);transition:background-color .3s,border-color .3s}
+.pe-bx svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:24;transition:stroke-dashoffset .35s ease .05s}
+.pe-it[aria-pressed="true"]{border-color:rgba(63,203,126,.45);background:linear-gradient(110deg,rgba(63,203,126,.1),#161B21 60%)}
+.pe-it[aria-pressed="true"] .pe-bx{background:#3FCB7E;border-color:#3FCB7E}.pe-it[aria-pressed="true"] .pe-bx svg{stroke-dashoffset:0;stroke:#0F1216}
+.pe-tx b{display:block;font-size:17px;font-weight:800;letter-spacing:-.02em;color:#F2EEE6}.pe-tx em{display:block;margin-top:3px;font-style:normal;font-size:14.5px;line-height:1.5;color:#9C978D}
+.pe-no{font:500 12px "Roboto Mono",monospace;color:#5E636B}
+.pe-priv{display:flex;gap:10px;align-items:flex-start;margin-top:18px!important;font-size:13.5px;line-height:1.55;color:#8F8A81}
+.pe-priv svg{flex:none;width:18px;height:18px;fill:none;stroke:#3FCB7E;stroke-width:1.8;margin-top:1px}
+@media (max-width:960px){.pe-g{grid-template-columns:1fr}.pe-l{position:static;display:grid;grid-template-columns:auto 1fr;column-gap:22px;align-items:center}
+.pe-l>.pe-up:first-child{grid-column:1/-1}.pe-gauge{width:130px;height:130px;margin-top:30px;grid-row:2}.pe-gt b{font-size:32px}.pe-msg{grid-row:2;margin:30px 0 0!important;align-self:end}
+.pe-l .pe-cta{grid-column:1/-1;margin-top:22px;justify-content:space-between}}
+@media (max-width:860px){.pe .pe-it{padding:15px 16px;gap:12px}.pe-tx b{font-size:16px}.pe-tx em{font-size:14px}.pe-no{display:none}.pe .pe-it{grid-template-columns:auto 1fr}}
+</style>
+<section class="pe" id="case-checklist" aria-labelledby="pe-title">
+<div class="pe-in"><div class="pe-g"><div class="pe-l"><div class="pe-up"><span class="pe-kick">Before you submit</span><h2 id="pe-title">Get your case <span class="pe-o">ready.</span></h2><p class="pe-lead">The more of this you have, the faster we can review your case. Tick off what you have. Missing something? Send what you have and we will tell you what else would help.</p></div><div class="pe-gauge pe-up" style="--d:.1s"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 181.4 53v94L100 194 18.6 147V53z" class="pe-gb"/><path d="M100 6 181.4 53v94L100 194 18.6 147V53z" class="pe-gf" pathLength="100"/></svg><div class="pe-gt"><b><span class="pe-gn">0</span>/8</b><span class="pe-gs">items ready</span></div></div><p class="pe-msg pe-up" aria-live="polite">Start with what you have. Even one transaction ID helps.</p><a class="pe-cta pe-up" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div><div class="pe-r"><ul class="pe-list"><li class="pe-up" style="--d:0.05s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Your wallet or exchange account</b><em>The wallet app or exchange you sent the crypto from.</em></span><span class="pe-no" aria-hidden="true">01</span></button></li><li class="pe-up" style="--d:0.10s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Transaction IDs (TXIDs)</b><em>The long codes in your wallet or exchange history, one for each transfer.</em></span><span class="pe-no" aria-hidden="true">02</span></button></li><li class="pe-up" style="--d:0.15s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Receiving addresses</b><em>The addresses the scammer told you to send to. Copy them exactly.</em></span><span class="pe-no" aria-hidden="true">03</span></button></li><li class="pe-up" style="--d:0.20s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Dates, amounts and coins</b><em>When you sent each payment, how much, and which coin or token.</em></span><span class="pe-no" aria-hidden="true">04</span></button></li><li class="pe-up" style="--d:0.25s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Chats and emails</b><em>Screenshots or exports of every conversation with the scammer.</em></span><span class="pe-no" aria-hidden="true">05</span></button></li><li class="pe-up" style="--d:0.30s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Website or app details</b><em>The fake platform’s web address or app name, plus screenshots of your “balance”.</em></span><span class="pe-no" aria-hidden="true">06</span></button></li><li class="pe-up" style="--d:0.35s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Payment records</b><em>Bank transfers or card payments you made to buy the crypto.</em></span><span class="pe-no" aria-hidden="true">07</span></button></li><li class="pe-up" style="--d:0.40s"><button class="pe-it" type="button" aria-pressed="false"><span class="pe-bx" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><span class="pe-tx"><b>Report numbers</b><em>Your IC3 complaint number and police report number, if you have them.</em></span><span class="pe-no" aria-hidden="true">08</span></button></li></ul><p class="pe-priv pe-up"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.2 7.5 9.5 4.3-1.3 7.5-4.9 7.5-9.5V6z"/></svg>This checklist stays in your browser. Nothing is sent until you submit your case. We will never ask for your seed phrase or private keys.</p></div></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.pe');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+
+const KEY = 'pcrmg-ready', items = [...root.querySelectorAll('.pe-it')], n = items.length;
+const gf = root.querySelector('.pe-gf'), gn = root.querySelector('.pe-gn'), msg = root.querySelector('.pe-msg');
+const MSG = ['Start with what you have. Even one transaction ID helps.', 'Good start. Keep going, or send what you have now.', 'Most of the key evidence is ready. You can submit your case.', 'Everything is ready. Submit your case for review.'];
+let st = []; try { st = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) {}
+const upd = () => { const c = items.filter(b => b.getAttribute('aria-pressed') === 'true').length;
+  gf.style.strokeDashoffset = 100 - c / n * 100; gn.textContent = c; root.classList.toggle('full', c === n);
+  msg.textContent = MSG[c === 0 ? 0 : c < 4 ? 1 : c < n ? 2 : 3];
+  try { localStorage.setItem(KEY, JSON.stringify(items.map(b => b.getAttribute('aria-pressed') === 'true'))); } catch (e) {} };
+items.forEach((b, i) => { if (st[i]) b.setAttribute('aria-pressed', 'true'); b.addEventListener('click', () => { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); upd(); }); });
+upd();
+})();</script>
+
+<!-- ===== 6. FAQ ===== -->
+<style>
+.pf{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pf *,.pf *::before,.pf *::after{box-sizing:border-box}
+.pf h2,.pf h3,.pf p{margin:0;padding:0}
+.pf h2{font-weight:800;font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.05em;color:#F2EEE6}
+.pf-lead{margin-top:16px!important;color:#A9A49A;font-size:17.5px;line-height:1.55}
+.pf-q{margin:0!important;border:0!important;padding:0!important;background:none!important}
+.pf-q summary{list-style:none!important;display:flex;align-items:center;gap:18px;cursor:pointer;outline:none;padding:24px 28px;color:#F2EEE6;font-weight:700;font-size:clamp(18px,1.45vw,21px);line-height:1.35;letter-spacing:-.015em;-webkit-tap-highlight-color:transparent}
+.pf-q summary::-webkit-details-marker{display:none}.pf-q summary::marker{content:none}
+.pf-q summary:focus-visible{outline:2px solid #FF5A4E;outline-offset:-2px;border-radius:14px}
+.pf-qt{flex:1;min-width:0}
+.pf-pm{position:relative;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);transition:background-color .3s,border-color .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
+.pf-pm::before,.pf-pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:#F2EEE6;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.pf-pm::after{transform:rotate(90deg)}
+.pf-q[open] .pf-pm{background:#D2332A;border-color:#D2332A;transform:rotate(180deg)}
+.pf-q[open] .pf-pm::after{transform:rotate(0)}
+.pf-q summary:hover .pf-pm{border-color:#FF5A4E}
+.pf-a{overflow:hidden}
+.pf-a p{padding:0 28px 26px;color:#B4AFA5;font-size:16.5px;line-height:1.7;max-width:62em}
+.pf-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 28px;border-radius:999px;background:#D2332A;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:16px;box-shadow:0 20px 40px -18px rgba(210,51,42,.8);transition:background-color .25s}
+.pf-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pf-cta svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pf-cta:hover{background:#B92A22}.pf-cta:hover i{transform:translateX(3px)}
+.pf-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.pf-ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pf-rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.pf.in .pf-rv{opacity:1;transform:none}
+
+.pf-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.pf-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(620px 520px at 50% 30%,rgba(210,51,42,.13),transparent 70%)}
+
+.pf-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,80px);max-width:1240px;margin:0 auto;align-items:start}
+.pf-side{position:sticky;top:100px}
+.pf-help{margin-top:36px;padding:28px;border-radius:22px;background:linear-gradient(160deg,#D2332A,#8E1F19);box-shadow:0 30px 60px -30px rgba(210,51,42,.6);position:relative;overflow:hidden}
+.pf-help h3{font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.pf-help p{margin-top:8px!important;color:rgba(255,255,255,.82);font-size:16px;line-height:1.6}
+.pf-help .pf-cta{margin-top:22px;background:#fff;color:#B92A22!important;box-shadow:none}
+.pf-help .pf-cta i{background:rgba(185,42,34,.12)}
+.pf-help .pf-cta:hover{background:#F2EEE6}
+.pf-list{display:grid;gap:12px}
+.pf-q{border-radius:18px!important;background:linear-gradient(180deg,#1A1F26,#13161B)!important;border:1px solid rgba(255,255,255,.08)!important;transition:border-color .3s}
+.pf-q[open]{border-color:rgba(255,90,78,.45)!important}
+.pf-q:hover{border-color:rgba(255,255,255,.16)!important}
+.pf-q[open]:hover{border-color:rgba(255,90,78,.6)!important}
+@media (max-width:980px){.pf-wrap{grid-template-columns:1fr;gap:32px}.pf-side{position:static;text-align:center}.pf-help{text-align:left}}
+@media (max-width:860px){.pf-help{margin-top:28px;padding:22px}.pf-list{gap:10px}.pf-q{border-radius:16px!important}}
+
+@media (max-width:860px){
+.pf{padding:68px 16px!important}
+.pf-lead{font-size:16px}
+.pf-q summary{padding:20px 18px;gap:14px;font-size:17px}
+.pf-pm{width:34px;height:34px}
+.pf-a p{padding:0 18px 22px;font-size:16px}
+.pf-cta{width:100%;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){.pf *{transition:none!important;animation:none!important}.pf-rv{opacity:1;transform:none}}
+</style>
+<section class="pf" id="process-faq" aria-labelledby="pf-title">
+<div class="pf-floor" aria-hidden="true"></div><div class="pf-glow" aria-hidden="true"></div>
+<div class="pf-wrap"><aside class="pf-side pf-rv"><h2 id="pf-title">Questions about the process.</h2><p class="pf-lead">What to expect at each step, from your first message to the final report.</p><div class="pf-help"><h3>Still have questions?</h3><p>Tell us about your case. An investigator will review it and reply with clear next steps.</p><a class="pf-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Talk to an investigator <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></aside><div class="pf-list"><details class="pf-q pf-rv" data-cat="trace" style="transition-delay:0.10s" open><summary><span class="pf-qt">How long does the process take?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>It depends on how many transactions, coins and blockchains are involved. After we review your case, we give you an estimated timeline together with the written quote, before any work begins.</p></div></details><details class="pf-q pf-rv" data-cat="trace" style="transition-delay:0.16s"><summary><span class="pf-qt">What do I need to get started?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>Wallet addresses, transaction IDs, dates and amounts, and any chats or emails with the scammer. If you do not have everything, send what you have and we will tell you what else would help.</p></div></details><details class="pf-q pf-rv" data-cat="trace" style="transition-delay:0.22s"><summary><span class="pf-qt">Do I need to file a police report first?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>No, you can contact us first. But file with the FBI at ic3.gov and with your local police as soon as you can. Our report supports those complaints; it does not replace them.</p></div></details><details class="pf-q pf-rv" data-cat="report" style="transition-delay:0.28s"><summary><span class="pf-qt">What is in the forensic report?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>A summary of your case, a map of how the funds moved, every transaction we traced with dates and amounts, the services and exchanges that received funds, and the evidence behind each finding.</p></div></details><details class="pf-q pf-rv" data-cat="report" style="transition-delay:0.34s"><summary><span class="pf-qt">What happens after I receive the report?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>We explain where to send it: police, IC3, the exchanges involved or your attorney. We also answer follow-up questions from the authorities working on your case.</p></div></details><details class="pf-q pf-rv" data-cat="safety" style="transition-delay:0.40s"><summary><span class="pf-qt">Can you guarantee I will get my money back?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>No, and no honest investigator can. Decisions to freeze or return funds belong to exchanges, courts and law enforcement. We give you the evidence they need to act and tell you honestly what your trace shows.</p></div></details><details class="pf-q pf-rv" data-cat="safety" style="transition-delay:0.46s"><summary><span class="pf-qt">Will you contact the scammer?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>No. We work from blockchain data and the evidence you give us. Contacting the scammer can alert them, speed up the movement of funds and put you at risk.</p></div></details><details class="pf-q pf-rv" data-cat="safety" style="transition-delay:0.52s"><summary><span class="pf-qt">How do I know you are not a recovery scam?</span><span class="pf-pm" aria-hidden="true"></span></summary><div class="pf-a"><p>Check us independently. Our BBB profile shows accreditation since 2019 with an A+ rating. We never guarantee recovery, never ask for a fee to release funds and never ask for your seed phrase.</p></div></details></div></div>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long does the process take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on how many transactions, coins and blockchains are involved. After we review your case, we give you an estimated timeline together with the written quote, before any work begins."}}, {"@type": "Question", "name": "What do I need to get started?", "acceptedAnswer": {"@type": "Answer", "text": "Wallet addresses, transaction IDs, dates and amounts, and any chats or emails with the scammer. If you do not have everything, send what you have and we will tell you what else would help."}}, {"@type": "Question", "name": "Do I need to file a police report first?", "acceptedAnswer": {"@type": "Answer", "text": "No, you can contact us first. But file with the FBI at ic3.gov and with your local police as soon as you can. Our report supports those complaints; it does not replace them."}}, {"@type": "Question", "name": "What is in the forensic report?", "acceptedAnswer": {"@type": "Answer", "text": "A summary of your case, a map of how the funds moved, every transaction we traced with dates and amounts, the services and exchanges that received funds, and the evidence behind each finding."}}, {"@type": "Question", "name": "What happens after I receive the report?", "acceptedAnswer": {"@type": "Answer", "text": "We explain where to send it: police, IC3, the exchanges involved or your attorney. We also answer follow-up questions from the authorities working on your case."}}, {"@type": "Question", "name": "Can you guarantee I will get my money back?", "acceptedAnswer": {"@type": "Answer", "text": "No, and no honest investigator can. Decisions to freeze or return funds belong to exchanges, courts and law enforcement. We give you the evidence they need to act and tell you honestly what your trace shows."}}, {"@type": "Question", "name": "Will you contact the scammer?", "acceptedAnswer": {"@type": "Answer", "text": "No. We work from blockchain data and the evidence you give us. Contacting the scammer can alert them, speed up the movement of funds and put you at risk."}}, {"@type": "Question", "name": "How do I know you are not a recovery scam?", "acceptedAnswer": {"@type": "Answer", "text": "Check us independently. Our BBB profile shows accreditation since 2019 with an A+ rating. We never guarantee recovery, never ask for a fee to release funds and never ask for your seed phrase."}}]}</script>
+<script>
+(() => { const r = document.querySelector('.pf'); if (!r) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) r.classList.add('in'); else new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.08 }).observe(r);
+  const qs = [...r.querySelectorAll('.pf-q')];
+  const anim = (d, open) => { const a = d.querySelector('.pf-a');
+    if (reduce || !a.animate){ d.open = open; return; }
+    if (open){ d.open = true; const h = a.scrollHeight; a.animate([{height:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'}); }
+    else { const h = a.scrollHeight; const k = a.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],{duration:280,easing:'cubic-bezier(.4,0,.2,1)'}); k.onfinish = () => { d.open = false; }; } };
+  qs.forEach(d => d.querySelector('summary').addEventListener('click', ev => { ev.preventDefault();
+    const open = !d.open; if (open) qs.forEach(o => { if (o !== d && o.open) anim(o, false); }); anim(d, open); }));
+  r.querySelectorAll('.pf-tab').forEach(t => t.addEventListener('click', () => {
+    r.querySelectorAll('.pf-tab').forEach(b => b.setAttribute('aria-selected', b === t ? 'true' : 'false'));
+    const f = t.dataset.f; qs.forEach(d => { d.hidden = !(f === 'all' || d.dataset.cat === f); });
+  }));
+})();
+</script>
+
+<!-- ===== 7. Final CTA ===== -->
+<style>
+.pg{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pg *,.pg *::before,.pg *::after{box-sizing:border-box}
+.pg h2,.pg h3,.pg p{margin:0;padding:0}
+.pg a{text-decoration:none!important}
+.pg-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.pg h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pg-lead{margin-top:18px!important;color:#B4AFA5;font-size:18px;line-height:1.6;max-width:34em}
+.pg-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.pg-cta,.pg-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s,color .25s}
+.pg-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.pg-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pg-cta:hover{background:#B92A22}.pg-cta:hover i{transform:translateX(3px)}
+.pg-ghost{padding:0 26px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}
+.pg-ghost:hover{border-color:#F2EEE6}
+.pg-cta svg,.pg-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pg-cta:focus-visible,.pg-ghost:focus-visible,.pg-c:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.pg-c{display:flex;align-items:center;gap:16px;min-width:0;color:#F2EEE6!important}
+.pg-hx{position:relative;flex:none;width:52px;height:52px;display:grid;place-items:center;color:#FF5A4E}
+.pg-hx::before{content:"";position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(210,51,42,.16);transition:background .3s}
+.pg-hx svg{position:relative;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:color .3s}
+.pg-c:hover .pg-hx::before{background:linear-gradient(160deg,#FF5A4E,#A8241D)}.pg-c:hover .pg-hx{color:#fff}
+.pg-ct{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pg-ct small{font:500 12.5px "Roboto Mono",monospace;color:#A9A49A;letter-spacing:.04em}
+.pg-ct b{font-size:clamp(16px,1.3vw,19px);font-weight:700;letter-spacing:-.01em;overflow-wrap:anywhere}
+.pg-rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.pg.in .pg-rv{opacity:1;transform:none}
+
+.pg-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(600px 500px at 75% 50%,rgba(210,51,42,.16),transparent 70%)}
+.pg-card{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);border-radius:32px;overflow:hidden;
+  background:linear-gradient(180deg,#1A1F26,#13161B);border:1px solid rgba(255,255,255,.08);box-shadow:0 50px 100px -50px rgba(0,0,0,.9)}
+.pg-l{padding:clamp(40px,5vw,72px)}
+.pg-r{position:relative;padding:clamp(32px,4vw,56px);background:linear-gradient(150deg,#D2332A,#8E1F19);display:flex;flex-direction:column;justify-content:center;gap:8px}
+.pg-r::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
+.pg-r h3{position:relative;font:500 13px "Roboto Mono",monospace;letter-spacing:.06em;color:rgba(255,255,255,.75);margin-bottom:10px!important}
+.pg-r .pg-c{position:relative;padding:18px;border-radius:18px;background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.14);transition:background-color .3s}
+.pg-r .pg-c:hover{background:rgba(0,0,0,.28)}
+.pg-r .pg-hx{color:#fff}.pg-r .pg-hx::before{background:rgba(255,255,255,.16)}
+.pg-r .pg-c:hover .pg-hx::before{background:#fff}.pg-r .pg-c:hover .pg-hx{color:#B92A22}
+.pg-r .pg-ct small{color:rgba(255,255,255,.72)}
+.pg-go{margin-left:auto;flex:none;width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.7;transition:transform .3s}
+.pg-r .pg-c:hover .pg-go{transform:translateX(3px);opacity:1}
+.pg-note{display:flex;align-items:center;gap:10px;margin-top:28px!important;color:#A9A49A;font-size:15px}
+.pg-note::before{content:"";width:8px;height:8px;border-radius:50%;background:#3FCB7E;box-shadow:0 0 0 4px rgba(63,203,126,.18)}
+@media (max-width:980px){.pg-card{grid-template-columns:1fr}}
+@media (max-width:860px){.pg-card{border-radius:24px}.pg-l{padding:34px 22px}.pg-r{padding:26px 16px}.pg-r .pg-c{padding:14px}}
+
+@media (max-width:860px){
+.pg{padding:68px 16px!important}
+.pg h2{font-size:38px}
+.pg-lead{font-size:16.5px}
+.pg-btns{flex-direction:column;margin-top:26px}
+.pg-cta,.pg-ghost{width:100%;justify-content:space-between}
+.pg-ghost{justify-content:center}
+.pg-hx{width:46px;height:46px}
+}
+@media (prefers-reduced-motion:reduce){.pg *{transition:none!important;animation:none!important}.pg-rv{opacity:1;transform:none}}
+</style>
+<section class="pg" id="process-cta" aria-labelledby="pg-title">
+<div class="pg-floor" aria-hidden="true"></div>
+<div class="pg-glow" aria-hidden="true"></div><div class="pg-card pg-rv"><div class="pg-l"><h2 id="pg-title">The sooner you start, the more evidence survives.</h2><p class="pg-lead">Tell us what happened. An investigator reviews your case and explains what can be traced, what it costs and what to expect, with no false promises.</p><div class="pg-btns"><a class="pg-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div><p class="pg-note">Your information stays confidential.</p></div><div class="pg-r"><h3>Contact an investigator</h3><a class="pg-c" href="tel:+13522195364"><span class="pg-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="pg-ct"><small>Call us</small><b>+1 (352) 219-5364</b></span><svg class="pg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="pg-c" href="tel:+19342013499"><span class="pg-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span><span class="pg-ct"><small>Call us</small><b>+1 (934) 201-3499</b></span><svg class="pg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="pg-c" href="mailto:support@pcrmg.llc"><span class="pg-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg></span><span class="pg-ct"><small>Email us</small><b>support@pcrmg.llc</b></span><svg class="pg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="pg-c" href="https://www.google.com/maps/search/?api=1&query=Los+Angeles%2C+CA+90045-6726" target="_blank" rel="noopener"><span class="pg-hx" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span class="pg-ct"><small>Office</small><b>Los Angeles, CA 90045-6726</b></span><svg class="pg-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.pg'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); return; }
+  new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.1 }).observe(r);
+  const s = r.querySelector('svg[viewBox="0 0 400 400"]');
+  if (s && s.pauseAnimations) new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations())).observe(s);
+})();
+</script>
+
+<!-- ===== Elementor HTML block: paste to here ===== -->

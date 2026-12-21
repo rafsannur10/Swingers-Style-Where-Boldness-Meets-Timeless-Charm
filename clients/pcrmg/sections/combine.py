@@ -11,9 +11,14 @@ def bundle(name, title, files, gap_after=None, gap_text=''):
         out.append(f'\n<!-- ===== {i + 1}. {n} ===== -->\n' + t.strip())
         if gap_after == i: out.append(f'\n<!-- ===== {gap_text} ===== -->')
     out.append('\n<!-- ===== Elementor HTML block: paste to here ===== -->\n')
-    open(name, 'w').write('\n'.join(out))
+    txt = '\n'.join(out); maps = re.findall(r'<script type="importmap">.*?</script>\n?', txt, flags=re.S)
+    for m in maps[1:]: i = txt.rindex(m); txt = txt[:i] + txt[i + len(m):]
+    open(name, 'w').write(txt)
 bundle('pcrmg-services-page-all.txt', 'Services page', [('Hero', 'pcrmg-services-hero.txt'), ('Service grid', 'pcrmg-services-grid.txt'), ('Scams we investigate', 'pcrmg-services-scams-we-trace.txt'),
        ('What is inside a forensic report', 'pcrmg-services-report.txt'), ('How to spot a recovery scam', 'pcrmg-services-recovery-scams.txt'), ('FAQ', 'pcrmg-services-faq.txt'), ('Final CTA', 'pcrmg-services-cta.txt')],
        1, 'Recovery process section goes here (design not chosen yet)')
 bundle('pcrmg-contact-page-all.txt', 'Contact page', [('Hero', 'pcrmg-contact-hero.txt'), ('Contact form', 'pcrmg-contact-form.txt'), ('Address and map', 'pcrmg-contact-nap-map.txt'), ('FAQ', 'pcrmg-contact-faq.txt')])
+bundle('pcrmg-recovery-process-page-all.txt', 'Recovery process page', [('Hero', 'pcrmg-recovery-hero.txt'), ('The six steps', 'pcrmg-recovery-steps.txt'),
+       ('The first 72 hours', 'pcrmg-recovery-first-72-hours.txt'), ('Where the trail can lead', 'pcrmg-recovery-outcomes.txt'), ('Get your case ready', 'pcrmg-recovery-checklist.txt'),
+       ('FAQ', 'pcrmg-recovery-faq.txt'), ('Final CTA', 'pcrmg-recovery-cta.txt')])
 print('ok')

@@ -1,0 +1,168 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.pb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.pb *,.pb *::before,.pb *::after{box-sizing:border-box}
+.pb h2,.pb h3,.pb p,.pb ul,.pb li{margin:0;padding:0}.pb ul{list-style:none!important}.pb li::marker{content:none}
+.pb a{text-decoration:none!important}
+.pb-in{position:relative;max-width:1320px;margin:0 auto}
+.pb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.pb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.pb h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.pb h2 .pb-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pb-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.pb h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.pb-svg{display:block;width:100%;height:100%;overflow:visible}
+.pb-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.pb-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.pb-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.pb-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pb-cta:hover{background:#B92A22}.pb-cta:hover i{transform:translateX(3px)}
+.pb svg path,.pb-cta svg{vector-effect:none}
+.pb-cta svg,.pb-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pb a:focus-visible,.pb button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.pb-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.pb.in .pb-up{opacity:1;transform:none}
+.pb:not(.in) .pb-svg{visibility:hidden}
+.pb-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.pb-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.pb-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.pb{padding:76px 16px!important}.pb h2{font-size:40px}.pb-lead{font-size:16px}.pb h3{font-size:21px}
+.pb-end{flex-direction:column;align-items:stretch;padding:24px 20px}.pb-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.pb *{transition:none!important;animation:none!important}.pb-up{opacity:1;transform:none}}
+
+.pb-lane>span{display:inline-flex;align-items:center;gap:8px;font:500 12px "Roboto Mono",monospace;color:#8F8A81;margin-bottom:10px}
+.pb-lane>span::before{content:"";width:8px;height:8px;border-radius:50%;background:#8F8A81}
+.pb-we>span{color:#FF8A80}.pb-we>span::before{background:#FF5A4E;box-shadow:0 0 0 3px rgba(255,90,78,.2)}
+.pb .pb-lane ul{display:grid;gap:8px}.pb-lane li{position:relative;padding-left:16px;font-size:15px;line-height:1.55;color:#C9C4BA}
+.pb-lane li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:rgba(242,238,230,.35)}
+.pb-we li{color:#E7E2D8}.pb-we li::before{background:#FF5A4E}
+.pb-note{display:flex;gap:16px;align-items:flex-start;margin-top:clamp(36px,4vw,56px);padding:22px 26px;border-radius:20px;border:1px solid rgba(242,169,59,.3);background:rgba(242,169,59,.06)}
+.pb-note svg{flex:none;width:24px;height:24px;fill:none;stroke:#F2A93B;stroke-width:2;stroke-linecap:round;margin-top:2px}
+.pb-note p{color:#C9C4BA;font-size:15.5px;line-height:1.6}.pb-note b{color:#F7C77A;font-weight:700}
+@media (max-width:860px){.pb-note{padding:18px;gap:12px}.pb-note p{font-size:14.5px}}
+
+.pb{overflow:clip!important;background:radial-gradient(900px 600px at 20% 30%,rgba(210,51,42,.10),transparent 70%),#0F1216}
+.pb-head{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}.pb-head .pb-lead{margin-top:22px}
+.pb-sc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:start}
+.pb-stage{position:sticky;top:96px;height:min(calc(100vh - 140px),720px);border-radius:30px;overflow:hidden;border:1px solid rgba(255,255,255,.08);background:radial-gradient(circle at 50% 60%,#1A1F26,#0C0F13 75%)}
+.pb-cv{position:absolute;inset:0}.pb-cv canvas{display:block;width:100%!important;height:100%!important}
+.pb-hud{position:absolute;left:24px;right:24px;bottom:22px;display:flex;align-items:center;gap:12px;font:500 13px "Roboto Mono",monospace;color:#8F8A81}
+.pb-hud b{font:800 34px "Manrope",sans-serif;letter-spacing:-.04em;color:#F2EEE6}
+.pb-hud i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}.pb-hud em{display:block;height:100%;width:16.6%;background:#FF5A4E;transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.pb-hud small{font-size:13px;color:#D9D4CB}
+.pb-tg{transition:opacity .4s,color .4s,border-color .4s!important;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.85);border:1px solid rgba(255,255,255,.14);font:500 11.5px "Roboto Mono",monospace;color:#B4AFA5;white-space:nowrap;transition:color .4s,border-color .4s;transform:translateY(-34px)}
+.pb-tg.on{color:#FF8A80;border-color:rgba(255,90,78,.55)}.pb-tg.end.on{color:#F7C77A;border-color:rgba(242,169,59,.6)}
+.pb-steps{display:grid}
+.pb-st{min-height:min(64vh,560px);display:flex;flex-direction:column;justify-content:center;padding:28px 0;opacity:.32;transition:opacity .5s}
+.pb-st.on{opacity:1}
+.pb-sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.pb-num{font:500 13px "Roboto Mono",monospace;color:#FF5A4E}
+.pb-time{padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.14);font-size:12.5px;font-weight:600;color:#D9D4CB}
+.pb-st h3{font-size:clamp(28px,2.6vw,40px);letter-spacing:-.04em}
+.pb-lns{display:grid;gap:14px;margin-top:22px}
+.pb-lane{padding:18px 20px;border-radius:18px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08)}
+.pb-we{background:linear-gradient(120deg,rgba(210,51,42,.12),rgba(255,255,255,.02));border-color:rgba(255,90,78,.25)}
+@media (max-width:860px){
+.pb-sc{grid-template-columns:1fr;gap:0}
+.pb-stage{top:0;height:40svh;margin:0 -16px;border-radius:0 0 24px 24px;z-index:2;border-width:0 0 1px}
+.pb-hud{left:16px;right:16px;bottom:14px}.pb-hud b{font-size:26px}.pb-hud small{display:none}
+.pb-st{min-height:0;padding:34px 0 10px;opacity:1}
+.pb-st h3{font-size:27px}
+.pb-tg{font-size:10px;padding:4px 8px}}
+</style>
+<section class="pb" id="recovery-steps" aria-labelledby="pb-title">
+<div class="pb-in"><header class="pb-head pb-up"><span class="pb-kick">The six steps</span><h2 id="pb-title">What happens after<br><span class="pb-o">a crypto scam.</span></h2><p class="pb-lead">No one can guarantee you will get your money back. What helps is acting fast, keeping the evidence and getting a clear report to the people who can act on it. Here is what you do, and what we do, at each stage.</p></header><div class="pb-sc"><div class="pb-stage" aria-hidden="true"><div class="pb-cv"></div><div class="pb-hud"><b class="pb-hn">01</b><span>/ 06</span><i><em></em></i><small class="pb-ht">Stop and secure</small></div></div><div class="pb-steps"><article class="pb-st on" data-i="0"><div class="pb-sh"><span class="pb-num">Step 1 of 6</span><span class="pb-time">Right away</span></div><h3>Stop and secure</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Stop sending money, even if you are asked for fees or taxes to release your funds.</li><li>Change passwords, turn on two-factor login and move any remaining crypto to a wallet only you control.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>On first contact, we tell you what to stop and what to lock down before anything else.</li></ul></div></div></article><article class="pb-st" data-i="1"><div class="pb-sh"><span class="pb-num">Step 2 of 6</span><span class="pb-time">Day 1</span></div><h3>Preserve the evidence</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Save wallet addresses, transaction IDs, screenshots, chats, emails and website links.</li><li>Do not delete the conversation or confront the scammer.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We send you a checklist of what to collect and review everything you send for gaps.</li></ul></div></div></article><article class="pb-st" data-i="2"><div class="pb-sh"><span class="pb-num">Step 3 of 6</span><span class="pb-time">Day 1 to 3</span></div><h3>Report the crime</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>File a complaint with the FBI IC3 at ic3.gov and with your local police.</li><li>Tell the exchange you sent funds from, and keep every reference number.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We explain where to report, what to include and how to describe the transactions clearly.</li></ul></div></div></article><article class="pb-st" data-i="3"><div class="pb-sh"><span class="pb-num">Step 4 of 6</span><span class="pb-time">After case review</span></div><h3>Trace the funds</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Answer our follow-up questions and send any new details as they come in.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We follow your funds hop by hop across wallets, chains, bridges and mixers, and record every transaction.</li></ul></div></div></article><article class="pb-st" data-i="4"><div class="pb-sh"><span class="pb-num">Step 5 of 6</span><span class="pb-time">During tracing</span></div><h3>Identify where funds landed</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Review our findings with us and ask anything that is unclear.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We identify the exchanges and services that received your funds, with addresses, dates and amounts.</li></ul></div></div></article><article class="pb-st" data-i="5"><div class="pb-sh"><span class="pb-num">Step 6 of 6</span><span class="pb-time">On delivery</span></div><h3>Report and follow up</h3><div class="pb-lns"><div class="pb-lane pb-you"><span>You do</span><ul><li>Share the report with police, IC3, the exchanges involved or your attorney.</li></ul></div><div class="pb-lane pb-we"><span>We do</span><ul><li>We deliver the forensic report, guide you on where to send it and answer follow-up questions from authorities.</li></ul></div></div></article></div></div><div class="pb-note pb-up"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.01"/></svg><p><b>What recovery can look like.</b> An exchange may freeze funds after a request from law enforcement, your attorney may pursue a civil claim, or your report becomes the record for your complaint. Which of these happens depends on the case and the authorities, not on us.</p></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.pb'); root.classList.add('in');
+})();</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+const root = document.querySelector('.pb'), host = root.querySelector('.pb-cv'), steps = [...root.querySelectorAll('.pb-st')];
+const hn = root.querySelector('.pb-hn'), ht = root.querySelector('.pb-ht'), bar = root.querySelector('.pb-hud em');
+const NAMES = ["Stop and secure", "Preserve the evidence", "Report the crime", "Trace the funds", "Identify where funds landed", "Report and follow up"], SHORT = ["Secure", "Evidence", "Report", "Trace", "Identify", "Act"];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+host.appendChild(renderer.domElement);
+const labels = new CSS2DRenderer(); labels.domElement.style.cssText = 'position:absolute;inset:0;pointer-events:none'; host.appendChild(labels.domElement);
+const scene = new THREE.Scene(); scene.fog = new THREE.Fog(0x0c0f13, 14, 46);
+const cam = new THREE.PerspectiveCamera(42, 1, .1, 120);
+const RED = new THREE.Color(0xff5a4e), AMB = new THREE.Color(0xf2a93b), GRY = new THREE.Color(0x4a5361);
+// path
+const G = []; for (let i = 0; i < 6; i++) G.push(new THREE.Vector3(Math.sin(i * 1.25) * 2.6, Math.cos(i * .95) * .7, -i * 6.5));
+const pts = [new THREE.Vector3(-1.5, .6, 7), ...G, new THREE.Vector3(G[5].x + 2, G[5].y, -42)];
+const curve = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+const N = 600, samples = curve.getSpacedPoints(N);
+const uG = G.map(g => { let b = 0, d = 1e9; samples.forEach((p, k) => { const e = p.distanceToSquared(g); if (e < d) { d = e; b = k; } }); return b / N; });
+const base = new THREE.Mesh(new THREE.TubeGeometry(curve, 600, .035, 6), new THREE.MeshBasicMaterial({ color: 0x3a424e, transparent: true, opacity: .8 })); scene.add(base);
+const progGeo = new THREE.TubeGeometry(curve, 600, .045, 8);
+const prog = new THREE.Mesh(progGeo, new THREE.MeshBasicMaterial({ color: RED })); scene.add(prog);
+const glowM = new THREE.Mesh(new THREE.TubeGeometry(curve, 600, .14, 8), new THREE.MeshBasicMaterial({ color: RED, transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false })); scene.add(glowM);
+const perSeg = progGeo.index.count / 600;
+// gates
+const gates = G.map((g, i) => {
+  const grp = new THREE.Group(); grp.position.copy(g);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(1.35, .04, 8, 6), new THREE.MeshBasicMaterial({ color: GRY.clone() })); ring.rotation.z = Math.PI / 6;
+  const ring2 = new THREE.Mesh(new THREE.TorusGeometry(1.75, .015, 6, 6), new THREE.MeshBasicMaterial({ color: GRY.clone(), transparent: true, opacity: .5 })); ring2.rotation.z = Math.PI / 6;
+  const fill = new THREE.Mesh(new THREE.CircleGeometry(1.3, 6), new THREE.MeshBasicMaterial({ color: RED, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide })); fill.rotation.z = Math.PI / 6;
+  grp.add(ring, ring2, fill);
+  const t = document.createElement('div'); t.className = 'pb-tg' + (i === 5 ? ' end' : ''); t.textContent = String(i + 1).padStart(2, '0') + ' ' + SHORT[i];
+  const l = new CSS2DObject(t); l.position.set(0, 1.9, 0); grp.add(l);
+  grp.rotation.y = .5; scene.add(grp); return { grp, ring, ring2, fill, t, k: 0 };
+});
+// floor points
+{ const p = []; for (let x = -16; x <= 16; x += 1) for (let z = 10; z >= -48; z -= 1) p.push(x, -2.6 + Math.sin(x * .4 + z * .3) * .12, z);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x5b6573, size: .05, transparent: true, opacity: .55 }))); }
+// dust
+{ const p = []; for (let i = 0; i < 260; i++) p.push((Math.random() - .5) * 26, Math.random() * 8 - 2, 8 - Math.random() * 54);
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0xff8a80, size: .05, transparent: true, opacity: .5 }))); }
+// comet
+const cv = document.createElement('canvas'); cv.width = cv.height = 64; const cx = cv.getContext('2d'); const gr = cx.createRadialGradient(32, 32, 0, 32, 32, 32);
+gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.25, 'rgba(255,120,100,.8)'); gr.addColorStop(1, 'rgba(255,90,78,0)'); cx.fillStyle = gr; cx.fillRect(0, 0, 64, 64);
+const head = new THREE.Sprite(new THREE.SpriteMaterial({ map: new THREE.CanvasTexture(cv), blending: THREE.AdditiveBlending, depthWrite: false })); head.scale.setScalar(.8); scene.add(head);
+const composer = new EffectComposer(renderer); composer.addPass(new RenderPass(scene, cam));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .42, .45, .32); composer.addPass(bloom); composer.addPass(new OutputPass());
+const size = () => { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); labels.setSize(w, h); cam.aspect = w / h; cam.fov = w < 600 ? 55 : 42; cam.updateProjectionMatrix(); };
+new ResizeObserver(size).observe(host); size();
+// scroll -> step
+let target = 0, cur = 0, active = -1;
+const onScroll = () => { const mid = innerHeight * (innerWidth < 861 ? .62 : .5); let f = 0;
+  const c = steps.map(s => { const r = s.getBoundingClientRect(); return r.top + r.height / 2; });
+  if (mid <= c[0]) f = 0; else if (mid >= c[5]) f = 5; else for (let i = 0; i < 5; i++) if (mid >= c[i] && mid < c[i + 1]) f = i + (mid - c[i]) / (c[i + 1] - c[i]);
+  target = f; const a = Math.round(f);
+  if (a !== active) { active = a; steps.forEach((s, i) => s.classList.toggle('on', i === a)); hn.textContent = String(a + 1).padStart(2, '0'); ht.textContent = NAMES[a]; bar.style.width = (a + 1) / 6 * 100 + '%'; } };
+addEventListener('scroll', onScroll, { passive: true }); addEventListener('resize', onScroll); onScroll();
+const uAt = f => { const i = Math.floor(f), k = f - i; return i >= 5 ? uG[5] : uG[i] + (uG[i + 1] - uG[i]) * k; };
+let vis = true; new IntersectionObserver(es => vis = es[0].isIntersecting).observe(host);
+const tmp = new THREE.Vector3(), look = new THREE.Vector3(), camPos = new THREE.Vector3(); let first = true;
+const frame = t => {
+  cur += (target - cur) * (reduce ? 1 : .06);
+  const u = Math.max(.02, uAt(cur));
+  prog.geometry.setDrawRange(0, Math.floor(u * 600) * perSeg); glowM.geometry.setDrawRange(0, Math.floor(u * 600) * perSeg);
+  curve.getPointAt(u, tmp); head.position.copy(tmp); head.scale.setScalar(.8 + Math.sin(t * .006) * .12);
+  curve.getPointAt(u, camPos); curve.getPointAt(Math.min(1, u + .04), look);
+  camPos.add(innerWidth < 861 ? new THREE.Vector3(6, 5.5, 12) : new THREE.Vector3(8, 5.5, 11));
+  if (first) { cam.position.copy(camPos); first = false; } else cam.position.lerp(camPos, reduce ? 1 : .05);
+  cam.lookAt(look);
+  gates.forEach((g, i) => { const reached = cur >= i - .35; g.k += ((reached ? 1 : 0) - g.k) * .08; const col = i === 5 ? AMB : RED;
+    g.ring.material.color.copy(GRY).lerp(col, g.k); g.ring2.material.color.copy(GRY).lerp(col, g.k); g.fill.material.opacity = Math.round(cur) === i ? g.k * (.14 + Math.sin(t * .004) * .05) : 0;
+    g.ring2.rotation.z = Math.PI / 6 + t * .0003 * (i % 2 ? 1 : -1); g.t.classList.toggle('on', reached); const ai = Math.round(cur); g.t.style.opacity = i === ai ? 1 : i === ai + 1 ? .55 : 0; });
+  composer.render(); labels.render(scene, cam);
+};
+if (reduce) { frame(0); addEventListener('scroll', () => requestAnimationFrame(() => frame(0)), { passive: true }); }
+else renderer.setAnimationLoop(t => { if (vis) frame(t); });
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
