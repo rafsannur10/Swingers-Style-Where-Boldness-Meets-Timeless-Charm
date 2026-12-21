@@ -31,11 +31,12 @@ BASE_CSS = """
 .P-lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:3px;box-shadow:0 30px 80px rgba(0,0,0,.6);transform:scale(.96);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .P-lb.show img{transform:none}
 .P-lb-cap{color:#fff;text-align:center;font-weight:700;font-size:18px}.P-lb-cap small{display:block;margin-top:4px;font-weight:500;font-size:13.5px;color:#AFBBCC}
-.P-lb button{position:absolute;display:grid;place-items:center;width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
-.P-lb button:hover{background:rgba(255,255,255,.16)}.P-lb button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.P-lb button,.P-lb button:focus,.P-lb button:active{all:unset;box-sizing:border-box!important;position:absolute!important;display:grid!important;place-items:center!important;width:52px!important;height:52px!important;padding:0!important;border-radius:50%!important;border:1px solid rgba(255,255,255,.25)!important;background:rgba(255,255,255,.06)!important;color:#fff!important;cursor:pointer!important}
+.P-lb button:hover{all:unset;box-sizing:border-box!important;position:absolute!important;display:grid!important;place-items:center!important;width:52px!important;height:52px!important;border-radius:50%!important;border:1px solid rgba(255,255,255,.4)!important;background:rgba(255,255,255,.16)!important;color:#fff!important;cursor:pointer!important}.P-lb button:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .P-lb button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-.P-x{top:16px;right:16px}.P-prev{left:20px;top:50%;margin-top:-26px}.P-next{right:20px;top:50%;margin-top:-26px}
-@media (max-width:760px){.P-lb{padding:76px 14px 92px}.P-prev,.P-next{top:auto;bottom:18px;margin:0}.P-prev{left:16px}.P-next{right:16px}.P-lb-cap{font-size:16px}}
+.P-lb .P-x{top:16px!important;right:16px!important}.P-lb .P-prev{left:20px!important;top:50%!important;margin-top:-26px!important}.P-lb .P-next{right:20px!important;top:50%!important;margin-top:-26px!important}
+.P-lb button svg{width:22px!important;height:22px!important;fill:none!important;stroke:#fff!important;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){.P-lb{padding:76px 14px 92px}.P-lb .P-prev,.P-lb .P-next{top:auto!important;bottom:18px!important;margin:0!important}.P-lb .P-prev{left:16px!important}.P-lb .P-next{right:16px!important}.P-lb-cap{font-size:16px}}
 @media (prefers-reduced-motion:reduce){.P *{transition:none!important;animation:none!important}.P [data-rv]{opacity:1;transform:none}}
 """
 LB_HTML = """<div class="P-lb" role="dialog" aria-modal="true" aria-label="Certificate viewer">
@@ -227,32 +228,37 @@ C3_CSS = """
 .P-band::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.12) 50%,transparent 70%);animation:P-sweep 7s ease-in-out infinite}
 @keyframes P-sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
 .P-head{color:#fff;margin-bottom:clamp(32px,4vw,52px);display:flex;flex-direction:column;gap:14px}
+.P-head{max-width:1100px;margin-left:auto!important;margin-right:auto!important}
 .P h2{font-size:clamp(40px,4.6vw,72px)}.P h2 span{display:inline}.P-red{color:var(--ink)}
 .P-head p{margin:0;max-width:22em;font-size:17px;line-height:1.6;color:rgba(255,255,255,.85)}
-.P-wall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,28px)}
-.P-tile{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:center;width:100%;height:100%;padding:14px;border:0;background:#fff;border-radius:6px;cursor:zoom-in;text-align:left;box-shadow:0 30px 50px -32px rgba(14,27,44,.55);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.P-tile::before{content:"";position:absolute;left:50%;top:-7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#C9D0DA 55%,#8E99A8);box-shadow:0 2px 4px rgba(0,0,0,.3)}
-.P-tile:hover{transform:translateY(-6px) rotate(-.6deg)}
-.P-tile:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-.P-pic{position:relative;display:block;aspect-ratio:4/3.3;background:#EEF1F5;border-radius:3px;overflow:hidden}
-.P-pic img{position:absolute;inset:3%;width:94%!important;height:94%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(14,27,44,.25))}
-.P-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 8px 0 0}
-.P-cap b{display:block;font-size:clamp(16px,1.4vw,20px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
-.P-cap small{display:block;margin-top:3px;font-size:13px;color:var(--mute)}
-.P-chev{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);color:var(--ink);transition:background-color .25s,color .25s,border-color .25s}.P-chev svg{width:16px;height:16px}
-.P-tile:hover .P-chev{background:var(--r);border-color:var(--r);color:#fff}
+.P-wall{list-style:none!important;margin:0 auto!important;padding:0!important;max-width:1100px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,24px)}
+.P-wall>li{margin:0!important;padding:0!important;list-style:none!important;min-width:0}
+.P .P-tile,.P .P-tile:hover,.P .P-tile:focus,.P .P-tile:active{all:unset;box-sizing:border-box!important;position:relative!important;display:grid!important;grid-template-columns:minmax(0,44%) minmax(0,1fr)!important;gap:18px!important;align-items:center!important;
+  width:100%!important;height:100%!important;padding:12px!important;margin:0!important;background:#fff!important;color:var(--ink)!important;border:0!important;border-radius:10px!important;cursor:zoom-in!important;text-align:left!important;white-space:normal!important;
+  text-transform:none!important;letter-spacing:normal!important;font:inherit!important;line-height:1.3!important;box-shadow:0 24px 44px -30px rgba(0,0,0,.7)!important;transition:transform .35s cubic-bezier(.2,.7,.2,1)!important}
+.P .P-tile:hover{transform:translateY(-4px)!important}
+.P .P-tile:focus-visible{outline:3px solid #fff!important;outline-offset:3px!important}
+.P-tile::before{content:"";position:absolute;left:50%;top:-6px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#C9D0DA 55%,#8E99A8);box-shadow:0 2px 4px rgba(0,0,0,.3)}
+.P-pic{position:relative;display:block;aspect-ratio:4/3;background:#EEF1F5;border-radius:6px;overflow:hidden}
+.P-pic img{position:absolute!important;inset:5%!important;width:90%!important;height:90%!important;max-width:none!important;margin:0!important;object-fit:contain!important;border:0!important;border-radius:0!important;box-shadow:none!important;filter:drop-shadow(0 6px 10px rgba(14,27,44,.25))}
+.P-cap{display:flex!important;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:0 6px 0 0}
+.P-cap>span:first-child{min-width:0}
+.P-cap b{display:block;font-size:clamp(15px,1.25vw,18px);line-height:1.25;font-weight:800;letter-spacing:-.01em;color:var(--ink);white-space:normal!important;overflow-wrap:anywhere}
+.P-cap small{display:block;margin-top:4px;font-size:13px;line-height:1.4;color:var(--mute);white-space:normal!important}
+.P-chev{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);color:var(--ink);transition:background-color .25s,color .25s,border-color .25s}.P-chev svg{width:15px;height:15px}
+.P .P-tile:hover .P-chev{background:var(--r);border-color:var(--r);color:#fff}
 @media (max-width:980px){
 .P{padding:56px 16px!important}
 .P-band{height:300px}.P-band::before{display:none}
 .P-head{flex-direction:column;align-items:flex-start;gap:12px}
 .P-head p{font-size:16px}
 .P-wall{grid-template-columns:1fr!important;gap:12px}
-.P-tile{grid-template-columns:1fr!important;gap:14px;align-items:center;padding:10px;border-radius:14px}
+.P .P-tile,.P .P-tile:hover{grid-template-columns:42% minmax(0,1fr)!important;gap:14px!important;padding:10px!important;border-radius:14px!important;transform:none!important}
 .P-tile::before{display:none}
-.P-tile:hover{transform:none}
-.P-pic{aspect-ratio:4/3.3;border-radius:10px}
-.P-cap{padding:2px 6px 6px}
-.P-cap b{font-size:17px}
+.P-pic{aspect-ratio:4/3.2;border-radius:8px}
+.P-cap{padding:0 2px 0 0}
+.P-cap b{font-size:15px}.P-cap small{font-size:12.5px}
+.P-chev{width:30px;height:30px}
 }
 """
 tiles = ''.join(f'<li data-rv="{150+k*90}"><button class="P-tile" type="button" data-open="{k}" aria-label="View {n} full size"><span class="P-pic"><img src="{s}" alt="{n}" loading="lazy" decoding="async"></span><span class="P-cap"><span><b>{n}</b><small>{d}</small></span><span class="P-chev">{ZOOM}</span></span></button></li>' for k, (s, n, t, d) in enumerate(CERTS))
