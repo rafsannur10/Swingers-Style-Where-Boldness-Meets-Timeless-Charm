@@ -1,0 +1,73 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.ha{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  position:relative;overflow:hidden;isolation:isolate;min-height:min(100svh,900px);display:flex;align-items:center;padding:clamp(96px,10vw,140px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.ha *,.ha *::before,.ha *::after{box-sizing:border-box}
+.ha h1,.ha p,.ha ul,.ha li{margin:0;padding:0}.ha ul{list-style:none!important}.ha li::marker{content:none}
+.ha a{text-decoration:none!important}
+.ha-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.ha-in{position:relative;width:100%;max-width:1240px;margin:0 auto}
+.ha-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.ha-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.ha h1{font-weight:800;font-size:clamp(46px,5.6vw,88px);line-height:.95;letter-spacing:-.05em;color:#F2EEE6}
+.ha-lead{margin-top:22px!important;color:#B4AFA5;font-size:18.5px;line-height:1.6;max-width:33em}
+.ha-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.ha-cta,.ha-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.ha-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.ha-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.ha-cta:hover{background:#B92A22}.ha-cta:hover i{transform:translateX(3px)}
+.ha-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}.ha-ghost:hover{border-color:#F2EEE6}
+.ha-cta svg,.ha-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ha a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ha-trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;color:#A9A49A;font-size:14.5px;font-weight:600}
+.ha-trust span{display:inline-flex;align-items:center;gap:8px}
+.ha-trust span::before{content:"";width:7px;height:7px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.ha-rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.ha.in .ha-rv{opacity:1;transform:none}
+.ha-ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.ha-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:center}
+.ha-net{position:relative;width:100%;max-width:560px;aspect-ratio:1/1;justify-self:end}
+.ha-net svg.ha-lines{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ha-hub{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1/1.08;transform:translate(-50%,-50%);display:grid;place-items:center;
+  clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:linear-gradient(160deg,#FF5A4E,#A8241D);box-shadow:0 0 80px rgba(255,90,78,.5)}
+.ha-hub b{font-weight:800;font-size:clamp(16px,1.6vw,22px);letter-spacing:-.02em;color:#fff}
+.ha-halo{position:absolute;left:50%;top:50%;width:40%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);border:1px dashed rgba(255,90,78,.35)}
+.ha.live .ha-halo{animation:ha-spin 30s linear infinite}
+@keyframes ha-spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.ha-node{position:absolute;width:30%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.ha-node i{width:64px;height:70px;display:grid;place-items:center;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#2C333C;position:relative;color:#FF5A4E;transition:background .3s,color .3s}
+.ha-node i::before{content:"";position:absolute;inset:1.5px;clip-path:inherit;background:linear-gradient(160deg,#1E242C,#14181D)}
+.ha-node i svg{position:relative;width:26px;height:26px}
+.ha-node span{font-weight:700;font-size:14.5px;color:#E4E0D8;line-height:1.25}
+.ha-node:hover i{background:#FF5A4E}
+@media (max-width:980px){.ha-grid{grid-template-columns:1fr}.ha-net{justify-self:center;max-width:460px}}
+@media (max-width:860px){.ha-net{margin-top:8px}.ha-node i{width:50px;height:55px}.ha-node i svg{width:21px;height:21px}.ha-node span{font-size:12.5px}.ha-node{gap:7px}}
+
+@media (max-width:860px){
+.ha{min-height:0;padding:96px 16px 64px!important}
+.ha h1{font-size:44px}
+.ha-lead{font-size:16.5px}
+.ha-btns{flex-direction:column}.ha-cta,.ha-ghost{width:100%;justify-content:space-between}.ha-ghost{justify-content:center}
+.ha-trust{font-size:13.5px;gap:8px 16px}
+}
+@media (prefers-reduced-motion:reduce){.ha *{transition:none!important;animation:none!important}.ha-rv{opacity:1;transform:none}}
+</style>
+<section class="ha" id="services-hero" aria-labelledby="ha-title">
+<div class="ha-floor" aria-hidden="true"></div>
+<div class="ha-in"><div class="ha-grid"><div class="ha-rv"><span class="ha-kick">Our services</span><h1 id="ha-title">Investigation services built on evidence.</h1><p class="ha-lead">From blockchain tracing for crypto fraud victims to investigations, background checks and risk management. A licensed Los Angeles firm, BBB accredited with an A+ rating since 2019.</p><div class="ha-btns"><a class="ha-cta" href="/contact-us/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="ha-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div><div class="ha-trust"><span>CA license No. 188693</span><span>BBB A+ since 2019</span><span>Los Angeles, CA</span></div></div><div class="ha-net ha-rv" aria-hidden="true"><svg class="ha-lines" viewBox="0 0 100 100" preserveAspectRatio="none"><path id="ha-l0" d="M50 50 L50.00 8.00" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="0.0s" repeatCount="indefinite"><mpath href="#ha-l0"/></animateMotion></circle><path id="ha-l1" d="M50 50 L83.77 27.50" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#ha-l1"/></animateMotion></circle><path id="ha-l2" d="M50 50 L83.77 66.50" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#ha-l2"/></animateMotion></circle><path id="ha-l3" d="M50 50 L50.00 86.00" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite"><mpath href="#ha-l3"/></animateMotion></circle><path id="ha-l4" d="M50 50 L16.23 66.50" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#ha-l4"/></animateMotion></circle><path id="ha-l5" d="M50 50 L16.23 27.50" stroke="rgba(255,90,78,.35)" stroke-width=".3" fill="none"/><circle r=".9" fill="#FF8A80"><animateMotion dur="2.4s" begin="2.0s" repeatCount="indefinite"><mpath href="#ha-l5"/></animateMotion></circle></svg><div class="ha-halo"></div><div class="ha-hub"><b>PCRMG</b></div><div class="ha-node" style="left:50.00%;top:11.00%"><i><svg class="ha-ic" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg></i><span>Crypto tracing</span></div><div class="ha-node" style="left:83.77%;top:30.50%"><i><svg class="ha-ic" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></i><span>Forensic reports</span></div><div class="ha-node" style="left:83.77%;top:69.50%"><i><svg class="ha-ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m20 20-5-5"/></svg></i><span>Investigations</span></div><div class="ha-node" style="left:50.00%;top:89.00%"><i><svg class="ha-ic" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></svg></i><span>Fraud assessment</span></div><div class="ha-node" style="left:16.23%;top:69.50%"><i><svg class="ha-ic" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.4-6 8-6s6.5 2 8 6"/></svg></i><span>Background checks</span></div><div class="ha-node" style="left:16.23%;top:30.50%"><i><svg class="ha-ic" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span>Risk management</span></div></div></div></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.ha'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); r.querySelectorAll('svg').forEach(s => s.pauseAnimations && s.pauseAnimations()); return; }
+  requestAnimationFrame(() => r.classList.add('in'));
+  new IntersectionObserver(es => es.forEach(e => { r.classList.toggle('live', e.isIntersecting);
+    r.querySelectorAll('svg').forEach(s => { if (s.pauseAnimations) e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations(); }); }), { threshold:0 }).observe(r);
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->

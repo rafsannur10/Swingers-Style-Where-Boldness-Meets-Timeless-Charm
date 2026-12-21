@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="margin:0;background:#0F1216">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.hb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  position:relative;overflow:hidden;isolation:isolate;min-height:min(100svh,900px);display:flex;align-items:center;padding:clamp(96px,10vw,140px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.hb *,.hb *::before,.hb *::after{box-sizing:border-box}
+.hb h1,.hb p,.hb ul,.hb li{margin:0;padding:0}.hb ul{list-style:none!important}.hb li::marker{content:none}
+.hb a{text-decoration:none!important}
+.hb-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.hb-in{position:relative;width:100%;max-width:1240px;margin:0 auto}
+.hb-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:24px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.hb-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.hb h1{font-weight:800;font-size:clamp(46px,5.6vw,88px);line-height:.95;letter-spacing:-.05em;color:#F2EEE6}
+.hb-lead{margin-top:22px!important;color:#B4AFA5;font-size:18.5px;line-height:1.6;max-width:33em}
+.hb-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hb-cta,.hb-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.hb-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.8)}
+.hb-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.hb-cta:hover{background:#B92A22}.hb-cta:hover i{transform:translateX(3px)}
+.hb-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.2)}.hb-ghost:hover{border-color:#F2EEE6}
+.hb-cta svg,.hb-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hb a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.hb-trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;color:#A9A49A;font-size:14.5px;font-weight:600}
+.hb-trust span{display:inline-flex;align-items:center;gap:8px}
+.hb-trust span::before{content:"";width:7px;height:7px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.hb-rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.hb.in .hb-rv{opacity:1;transform:none}
+.hb-ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.hb-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(700px 480px at 50% 30%,rgba(210,51,42,.18),transparent 70%)}
+.hb-c{text-align:center;max-width:980px;margin:0 auto}
+.hb-c .hb-lead{margin-left:auto;margin-right:auto}
+.hb-c .hb-btns,.hb-c .hb-trust{justify-content:center}
+.hb .hb-rail{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:clamp(48px,6vw,72px)}
+.hb-rail li{display:flex;flex-direction:column;align-items:center;gap:12px;padding:22px 10px 20px;border-radius:18px;background:linear-gradient(180deg,#1A1F26,#13161B);border:1px solid rgba(255,255,255,.08);text-align:center;transition:border-color .3s,transform .3s}
+.hb-rail li:hover{border-color:rgba(255,90,78,.45);transform:translateY(-3px)}
+.hb-rail i{width:46px;height:50px;display:grid;place-items:center;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(210,51,42,.16);color:#FF5A4E}
+.hb-rail i svg{width:21px;height:21px}
+.hb-rail span{font-weight:700;font-size:14.5px;line-height:1.25;color:#E4E0D8}
+.hb-trace{position:relative;margin-top:28px;height:90px}
+.hb-trace svg{width:100%;height:100%;overflow:visible}
+.hb-dash{stroke-dasharray:6 8;animation:hb-flow 1.6s linear infinite paused}
+.hb.live .hb-dash{animation-play-state:running}
+@keyframes hb-flow{to{stroke-dashoffset:-28}}
+@media (max-width:1100px){.hb-rail{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.hb-c{text-align:left}.hb-c .hb-btns,.hb-c .hb-trust{justify-content:flex-start}.hb-c .hb-lead{margin-left:0}
+.hb .hb-rail{grid-template-columns:1fr 1fr;gap:10px;margin-top:36px}.hb-rail li{flex-direction:row;padding:14px;gap:10px;text-align:left}.hb-rail i{width:38px;height:42px;flex:none}.hb-rail i svg{width:18px;height:18px}.hb-rail span{font-size:13.5px}.hb-trace{display:none}}
+
+@media (max-width:860px){
+.hb{min-height:0;padding:96px 16px 64px!important}
+.hb h1{font-size:44px}
+.hb-lead{font-size:16.5px}
+.hb-btns{flex-direction:column}.hb-cta,.hb-ghost{width:100%;justify-content:space-between}.hb-ghost{justify-content:center}
+.hb-trust{font-size:13.5px;gap:8px 16px}
+}
+@media (prefers-reduced-motion:reduce){.hb *{transition:none!important;animation:none!important}.hb-rv{opacity:1;transform:none}}
+</style>
+<section class="hb" id="services-hero" aria-labelledby="hb-title">
+<div class="hb-floor" aria-hidden="true"></div>
+<div class="hb-in"><div class="hb-glow" aria-hidden="true"></div><div class="hb-c hb-rv"><span class="hb-kick">Our services</span><h1 id="hb-title">Investigation services built on evidence.</h1><p class="hb-lead">From blockchain tracing for crypto fraud victims to investigations, background checks and risk management. A licensed Los Angeles firm, BBB accredited with an A+ rating since 2019.</p><div class="hb-btns"><a class="hb-cta" href="/contact-us/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="hb-ghost" href="tel:+13522195364"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (352) 219-5364</a></div><div class="hb-trust"><span>CA license No. 188693</span><span>BBB A+ since 2019</span><span>Los Angeles, CA</span></div></div><ul class="hb-rail hb-rv" style="transition-delay:.15s"><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.2"/><circle cx="19" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M7 7l3.8 9M17 7l-3.8 9M7.2 6h9.6"/></svg></i><span>Crypto tracing</span></li><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></i><span>Forensic reports</span></li><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m20 20-5-5"/></svg></i><span>Investigations</span></li><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></svg></i><span>Fraud assessment</span></li><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.4-6 8-6s6.5 2 8 6"/></svg></i><span>Background checks</span></li><li><i aria-hidden="true"><svg class="hb-ic" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></i><span>Risk management</span></li></ul><div class="hb-trace" aria-hidden="true"><svg viewBox="0 0 1200 90" preserveAspectRatio="none">
+<path id="hb-tp" class="hb-dash" d="M0 60 C150 60 180 20 320 20 S520 70 640 50 S880 10 1000 30 S1140 60 1200 40" fill="none" stroke="rgba(255,90,78,.55)" stroke-width="2"/>
+<circle r="5" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#hb-tp"/></animateMotion></circle>
+<g fill="#0F1216" stroke="#FF5A4E" stroke-width="2"><circle cx="320" cy="20" r="7"/><circle cx="640" cy="50" r="7"/><circle cx="1000" cy="30" r="7"/></g>
+<g font-family="Roboto Mono,monospace" font-size="12" fill="#A9A49A"><text x="290" y="50">Wallet</text><text x="610" y="80">Bridge</text><text x="955" y="62">Exchange</text></g>
+</svg></div></div>
+</section>
+<script>
+(() => { const r = document.querySelector('.hb'); if (!r) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches){ r.classList.add('in'); r.querySelectorAll('svg').forEach(s => s.pauseAnimations && s.pauseAnimations()); return; }
+  requestAnimationFrame(() => r.classList.add('in'));
+  new IntersectionObserver(es => es.forEach(e => { r.classList.toggle('live', e.isIntersecting);
+    r.querySelectorAll('svg').forEach(s => { if (s.pauseAnimations) e.isIntersecting ? s.unpauseAnimations() : s.pauseAnimations(); }); }), { threshold:0 }).observe(r);
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body></html>
