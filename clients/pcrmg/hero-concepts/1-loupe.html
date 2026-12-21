@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCRMG hero: The loupe</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+.pl{--paper:#EDF1EE;--rule:#C9D7D0;--ink:#13221D;--ink-2:#45564F;--red:#A8231C;--red-dark:#861A14;--field:#FFFFFF;
+  position:relative;min-height:max(100svh,760px);background:var(--paper);color:var(--ink);font-family:"Public Sans",system-ui,sans-serif;overflow:hidden;isolation:isolate}
+.pl *,.pl *::before,.pl *::after{box-sizing:border-box}
+.pl ::selection{background:var(--red);color:#fff}
+.pl canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1;display:block}
+.pl__bar{display:flex;align-items:center;justify-content:space-between;padding:28px clamp(20px,5vw,72px)}
+.pl__brand{font-family:"Source Serif 4",serif;font-weight:600;font-size:21px;line-height:1.15;color:var(--ink);text-decoration:none}
+.pl__brand span{display:block;font-family:"Public Sans";font-weight:500;font-size:12.5px;color:var(--ink-2)}
+.pl__nav{display:flex;gap:clamp(18px,2.6vw,40px);align-items:center;font-size:15.5px;font-weight:500}
+.pl__nav a{color:var(--ink);text-decoration:none;padding:10px 0}
+.pl__nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.pl__nav .pl__tel{font-weight:600;font-variant-numeric:tabular-nums}
+.pl__body{position:relative;padding:clamp(28px,6vh,72px) clamp(20px,5vw,72px) 56px;max-width:680px}
+.pl h1{font-family:"Source Serif 4",serif;font-weight:500;font-size:clamp(42px,5vw,72px);line-height:1.02;letter-spacing:-.025em;margin:0;text-wrap:balance}
+.pl__lede{margin:28px 0 0;font-size:19px;line-height:1.6;color:var(--ink-2);max-width:31em}
+.pl__form{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px;max-width:620px}
+.pl__form label{flex-basis:100%;font-size:15px;font-weight:600}
+.pl__form input{flex:1 1 240px;min-width:0;min-height:56px;padding:0 18px;font:15px "IBM Plex Mono",monospace;color:var(--ink);background:var(--field);border:1.5px solid #9DB0A7;border-radius:4px}
+.pl__form input::placeholder{color:#6F807A}
+.pl__form input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-color:var(--ink)}
+.pl__form button{min-height:56px;padding:0 26px;font:600 16px "Public Sans",sans-serif;color:#fff;background:var(--red);border:0;border-radius:4px;cursor:pointer;transition:background-color .2s ease-out}
+.pl__form button:hover{background:var(--red-dark)}
+.pl__form button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pl__hint{flex-basis:100%;margin:4px 0 0;font-size:14px;color:var(--ink-2)}
+.pl__hint a{color:var(--ink);font-weight:600}
+.pl__proof{margin:36px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:12px 36px;font-size:14.5px;color:var(--ink-2)}
+.pl__proof b{display:block;color:var(--ink);font-size:15.5px;font-weight:600}
+.pl__note{position:absolute;right:clamp(20px,5vw,72px);bottom:28px;max-width:420px;margin:0;font-size:13.5px;line-height:1.5;color:var(--ink-2);text-align:right}
+@media (max-width:900px){.pl__nav a:not(.pl__tel){display:none}.pl__note{position:static;text-align:left;padding:0 clamp(20px,5vw,72px) 32px}.pl canvas{opacity:.35}}
+</style>
+
+<section class="pl" aria-labelledby="pl-title">
+  <canvas aria-hidden="true"></canvas>
+  <header class="pl__bar">
+    <a class="pl__brand" href="/">Premier Consulting<span>& Risk Management Group</span></a>
+    <nav class="pl__nav" aria-label="Main"><a href="#services">Services</a><a href="#how">How tracing works</a><a href="#about">About</a><a class="pl__tel" href="tel:+13235285393">(323) 528-5393</a></nav>
+  </header>
+  <div class="pl__body">
+    <h1 id="pl-title">Lost crypto to a scam? Find out where it went.</h1>
+    <p class="pl__lede">Licensed California investigators trace your funds across the blockchain and put the findings in a written report you can take to police, an attorney or an exchange.</p>
+    <form class="pl__form" action="#contact" method="get">
+      <label for="pl-tx">Start with one transaction</label>
+      <input id="pl-tx" name="tx" type="text" autocomplete="off" spellcheck="false" placeholder="Paste a transaction ID">
+      <button type="submit">Request a tracing review</button>
+      <p class="pl__hint">Free review, no obligation. Prefer to talk? Call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
+    </form>
+    <ul class="pl__proof">
+      <li><b>CA BSIS License #188693</b>State-licensed investigators</li>
+      <li><b>BBB A+ accredited</b>Since 2019</li>
+    </ul>
+  </div>
+  <p class="pl__note">A tracing report shows where funds moved. Recovery depends on exchanges, courts and law enforcement, so we never promise it.</p>
+</section>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const root = document.querySelector('.pl');
+const canvas = root.querySelector('canvas');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+await document.fonts.load('400 14px "IBM Plex Mono"');
+
+const C = { paper:'#EDF1EE', rule:'#C9D7D0', faint:'#93A49C', red:'#A8231C' };
+const rows = [
+  ['03/14','9f2c…e41a','bc1q…7f3a','bc1q…m2k8','0.2140 BTC'],
+  ['03/14','a71d…0c9b','0x4e…a91c','0x88…31fe','1,200.00 USDT'],
+  ['03/15','4be0…77d2','bc1q…k2m9','bc1q…h6p0','0.0815 BTC'],
+  ['03/15','e3c9…5a10','0x9b…02de','0x77…e4f1','14,880.00 USDT', 1],
+  ['03/15','1c84…d3ee','0x21…9b07','0xf3…a0c4','310.55 USDT'],
+  ['03/16','77fa…b218','bc1q…q9z1','bc1q…7f3a','0.5002 BTC'],
+  ['03/16','c0de…41f9','0x77…e4f1','0x5c…d812','14,862.40 USDT', 2],
+  ['03/16','8e1b…6c07','0x0a…77b3','0x4e…a91c','95.00 USDT'],
+  ['03/17','d42a…9e85','bc1q…m2k8','bc1q…r4t6','0.1999 BTC'],
+  ['03/17','5f90…a3c2','0x5c…d812','Exchange deposit','14,850.00 USDT', 3],
+  ['03/17','b6e7…12d4','0xe9…6a21','0x13…bb90','2,040.00 USDT'],
+  ['03/18','2ad3…f0b6','bc1q…h6p0','bc1q…x8w2','0.0420 BTC'],
+  ['03/18','f1c5…8d39','0x31…c57e','0x9b…02de','600.00 USDT'],
+  ['03/19','6b28…c4a1','0xa4…0e6d','0x21…9b07','48.20 USDT'],
+  ['03/19','93e4…7b5f','bc1q…x8w2','bc1q…k2m9','0.3310 BTC'],
+];
+
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, alpha:false });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(C.paper);
+scene.environment = new THREE.PMREMGenerator(renderer).fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.9;
+const camera = new THREE.PerspectiveCamera(30, 1, 10, 5000);
+
+const sheet = document.createElement('canvas');
+const tex = new THREE.CanvasTexture(sheet);
+tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
+const paper = new THREE.Mesh(new THREE.PlaneGeometry(1,1), new THREE.MeshBasicMaterial({ map:tex, toneMapped:false }));
+scene.add(paper);
+
+// lens: magnified disc + glass + rim + handle + soft shadow
+const R = 118, MAG = 1.75;
+const lens = new THREE.Group(); scene.add(lens);
+const zoomTex = tex.clone();
+const zoom = new THREE.Mesh(new THREE.CircleGeometry(R*.93, 96), new THREE.MeshBasicMaterial({ map:zoomTex, toneMapped:false }));
+zoom.position.z = 2; lens.add(zoom);
+const glass = new THREE.Mesh(new THREE.SphereGeometry(R*.93, 96, 48), new THREE.MeshPhysicalMaterial({ color:0xffffff, transmission:1, roughness:.04, thickness:6, ior:1.15, clearcoat:1, clearcoatRoughness:.05, specularIntensity:1 }));
+glass.scale.z = .16; glass.position.z = 22; lens.add(glass);
+const metal = new THREE.MeshStandardMaterial({ color:0x26302B, metalness:.85, roughness:.32 });
+const rim = new THREE.Mesh(new THREE.TorusGeometry(R, R*.075, 32, 160), metal); rim.position.z = 22; lens.add(rim);
+const handle = new THREE.Group(); lens.add(handle);
+const ferrule = new THREE.Mesh(new THREE.CylinderGeometry(11, 11, 34, 32), new THREE.MeshStandardMaterial({ color:0x8C7A55, metalness:.9, roughness:.35 }));
+const grip = new THREE.Mesh(new THREE.CapsuleGeometry(14, 150, 8, 32), new THREE.MeshStandardMaterial({ color:0x1D2A25, metalness:.1, roughness:.55 }));
+ferrule.position.y = -R-22; grip.position.y = -R-125; handle.add(ferrule, grip);
+handle.rotation.z = .72; handle.position.z = 22;
+const sh = document.createElement('canvas'); sh.width = sh.height = 256;
+const g = sh.getContext('2d'); const rg = g.createRadialGradient(128,128,40,128,128,128);
+rg.addColorStop(0,'rgba(20,40,32,.32)'); rg.addColorStop(1,'rgba(20,40,32,0)'); g.fillStyle = rg; g.fillRect(0,0,256,256);
+const shadow = new THREE.Mesh(new THREE.PlaneGeometry(R*2.7, R*2.7), new THREE.MeshBasicMaterial({ map:new THREE.CanvasTexture(sh), transparent:true, depthWrite:false }));
+shadow.position.set(18,-22,.5); lens.add(shadow);
+scene.add(new THREE.HemisphereLight(0xffffff, 0xb8c6bf, 1.4));
+const key = new THREE.DirectionalLight(0xffffff, 2.2); key.position.set(-400, 600, 900); scene.add(key);
+
+let W, H, tracePts = [];
+function drawSheet(){
+  const dpr = Math.min(devicePixelRatio, 2);
+  sheet.width = W*dpr; sheet.height = H*dpr;
+  const c = sheet.getContext('2d'); c.setTransform(dpr,0,0,dpr,0,0);
+  c.fillStyle = C.paper; c.fillRect(0,0,W,H);
+  const wide = W > 900, x0 = wide ? Math.max(W*.5, 700) : 24, rh = 36, top = 150;
+  c.strokeStyle = C.rule; c.lineWidth = 1;
+  for (let y = top; y < H; y += rh){ c.beginPath(); c.moveTo(0,y+.5); c.lineTo(W,y+.5); c.stroke(); }
+  c.strokeStyle = 'rgba(168,35,28,.35)';
+  [x0-22, x0-17].forEach(x => { c.beginPath(); c.moveTo(x+.5,0); c.lineTo(x+.5,H); c.stroke(); });
+  const cols = [0, 64, 178, 300, 470]; const colW = W - x0 - 24;
+  c.strokeStyle = C.rule; cols.slice(1).forEach(cx => { c.beginPath(); c.moveTo(x0+cx-12.5, top); c.lineTo(x0+cx-12.5, H); c.stroke(); });
+  c.font = '500 12px "IBM Plex Mono"'; c.fillStyle = C.faint;
+  ['Date','Tx hash','From','To','Amount'].forEach((h,i) => c.fillText(h, x0+cols[i], top-12));
+  tracePts = [];
+  rows.forEach((r,i) => {
+    const y = top + rh*(i+1) - 13; const hot = r[5];
+    c.font = (hot ? '500 ' : '400 ') + '13.5px "IBM Plex Mono"';
+    c.fillStyle = hot ? C.red : C.faint;
+    r.slice(0,5).forEach((t,j) => { if (x0+cols[j] < W-20) c.fillText(t, x0+cols[j], y); });
+    if (hot) tracePts.push({ x: x0+cols[4]-24, y: y-5, i: hot });
+  });
+  // red-ink annotations: connectors in the left margin and a ring around the exchange entry
+  c.strokeStyle = C.red; c.fillStyle = C.red; c.lineWidth = 1.6; c.lineCap = 'round';
+  const mx = x0 - 34;
+  for (let k = 0; k < tracePts.length-1; k++){
+    const a = tracePts[k].y, b = tracePts[k+1].y;
+    c.beginPath(); c.moveTo(mx+10, a); c.bezierCurveTo(mx-26, a+8, mx-26, b-8, mx+6, b); c.stroke();
+    c.beginPath(); c.moveTo(mx+6, b); c.lineTo(mx-2, b-7); c.moveTo(mx+6, b); c.lineTo(mx-4, b+3); c.stroke();
+  }
+  const last = tracePts[tracePts.length-1];
+  if (wide){ c.beginPath(); c.ellipse(x0+cols[3]+64, last.y, 92, 19, -.03, 0, Math.PI*2); c.stroke(); }
+  tex.needsUpdate = true; zoomTex.needsUpdate = true;
+}
+function toWorld(px, py){ return new THREE.Vector2(px - W/2, H/2 - py); }
+function resize(){
+  W = root.clientWidth; H = root.clientHeight;
+  renderer.setSize(W, H, false);
+  camera.aspect = W/H; camera.position.set(0,0,(H/2)/Math.tan(THREE.MathUtils.degToRad(15))); camera.updateProjectionMatrix();
+  paper.scale.set(W, H, 1); drawSheet();
+}
+function placeLens(px, py){
+  const p = toWorld(px, py); lens.position.set(p.x, p.y, 0);
+  const s = (2*R*.93)/MAG;
+  zoomTex.repeat.set(s/W, s/H);
+  zoomTex.offset.set((p.x+W/2)/W - s/W/2, (p.y+H/2)/H - s/H/2);
+}
+resize(); addEventListener('resize', resize);
+
+const target = new THREE.Vector2(), cur = new THREE.Vector2();
+function restingSpot(){ const t = tracePts[tracePts.length-1]; return t ? [t.x - 120, t.y] : [W*.72, H*.5]; }
+cur.set(...restingSpot()); target.copy(cur);
+if (!reduce){
+  const from = tracePts[0]; if (from) cur.set(from.x - 120, from.y);
+  root.addEventListener('pointermove', e => {
+    const r = root.getBoundingClientRect(), x = e.clientX - r.left;
+    if (x > W*.48) target.set(x, e.clientY - r.top); else target.set(...restingSpot());
+  });
+  root.addEventListener('pointerleave', () => target.set(...restingSpot()));
+}
+renderer.setAnimationLoop(() => {
+  cur.lerp(target, reduce ? 1 : .06);
+  lens.visible = W > 900;
+  placeLens(cur.x, cur.y);
+  lens.rotation.x = THREE.MathUtils.lerp(lens.rotation.x, (target.y-cur.y)*.0015 - .08, .1);
+  lens.rotation.y = THREE.MathUtils.lerp(lens.rotation.y, (cur.x-target.x)*.0015 + .1, .1);
+  renderer.render(scene, camera);
+});
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>

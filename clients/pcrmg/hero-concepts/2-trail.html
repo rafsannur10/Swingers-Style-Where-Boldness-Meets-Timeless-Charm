@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCRMG hero: The trail</title>
+</head>
+<body style="margin:0">
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&display=swap" rel="stylesheet">
+<style>
+.pt{--bg:#101D30;--bg-2:#0C1726;--txt:#EEF2F7;--mute:#A9B7CA;--amber:#E9A640;--amber-2:#F3BC63;--line:#33496A;
+  position:relative;min-height:max(100svh,760px);background:radial-gradient(120% 90% at 70% 30%,#16294A 0%,var(--bg) 45%,var(--bg-2) 100%);color:var(--txt);font-family:Archivo,system-ui,sans-serif;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.pt *,.pt *::before,.pt *::after{box-sizing:border-box}
+.pt ::selection{background:var(--amber);color:#1A1206}
+.pt canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2;display:block}
+.pt::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;z-index:-1;pointer-events:none;background:linear-gradient(to top,rgba(12,23,38,.96) 0%,rgba(12,23,38,.82) 45%,rgba(12,23,38,0) 100%)}
+.pt__bar{display:flex;align-items:center;justify-content:space-between;padding:28px clamp(20px,5vw,72px)}
+.pt__brand{font-weight:700;font-stretch:125%;font-size:20px;letter-spacing:.01em;color:var(--txt);text-decoration:none}
+.pt__nav{display:flex;gap:clamp(18px,2.6vw,40px);font-size:15.5px;font-weight:500}
+.pt__nav a{color:var(--txt);text-decoration:none;padding:10px 0}
+.pt__nav a:hover{color:var(--amber-2)}
+.pt__nav .pt__tel{font-variant-numeric:tabular-nums;font-weight:600}
+.pt__tag{position:absolute;z-index:1;font-size:13.5px;font-weight:500;color:var(--mute);white-space:nowrap;pointer-events:none;transform:translate(-8px,calc(-100% - 22px));transition:opacity .6s ease-out}
+.pt__tag b{display:block;color:var(--txt);font-weight:600;font-size:15px}
+.pt__tag--end b{color:var(--amber-2)}
+.pt__main{margin-top:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:48px;padding:0 clamp(20px,5vw,72px) 56px}
+.pt h1{margin:0;font-weight:600;font-stretch:118%;font-size:clamp(40px,5.4vw,84px);line-height:.98;letter-spacing:-.025em;max-width:13ch;text-wrap:balance}
+.pt__lede{margin:24px 0 0;font-size:19px;line-height:1.6;color:var(--mute);max-width:36em}
+.pt__form{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px;max-width:640px}
+.pt__form label{flex-basis:100%;font-size:15px;font-weight:600}
+.pt__form input{flex:1 1 240px;min-width:0;min-height:56px;padding:0 18px;font:16px Archivo,sans-serif;color:var(--txt);background:rgba(238,242,247,.06);border:1.5px solid #4A6288;border-radius:6px}
+.pt__form input::placeholder{color:#8D9DB4}
+.pt__form input:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-color:var(--amber)}
+.pt__form button{min-height:56px;padding:0 26px;font:600 16px Archivo,sans-serif;color:#1A1206;background:var(--amber);border:0;border-radius:6px;cursor:pointer;transition:background-color .2s ease-out}
+.pt__form button:hover{background:var(--amber-2)}
+.pt__form button:focus-visible{outline:3px solid var(--txt);outline-offset:3px}
+.pt__hint{flex-basis:100%;margin:4px 0 0;font-size:14px;color:var(--mute)}
+.pt__hint a{color:var(--txt);font-weight:600}
+.pt__facts{margin:0;padding:0;list-style:none;text-align:right;font-size:14.5px;line-height:1.5;color:var(--mute);display:grid;gap:18px;max-width:340px}
+.pt__facts b{display:block;color:var(--txt);font-size:16px;font-weight:600}
+.pt__facts li:last-child{font-size:13.5px;padding-top:18px;border-top:1px solid var(--line)}
+@media (max-width:960px){.pt__main{grid-template-columns:1fr}.pt__facts{text-align:left}.pt__nav a:not(.pt__tel){display:none}.pt__tag{display:none}}
+@media (prefers-reduced-motion:reduce){.pt__tag{transition:none}}
+</style>
+
+<section class="pt" aria-labelledby="pt-title">
+  <canvas aria-hidden="true"></canvas>
+  <header class="pt__bar">
+    <a class="pt__brand" href="/">PCRMG</a>
+    <nav class="pt__nav" aria-label="Main"><a href="#services">Services</a><a href="#how">How tracing works</a><a href="#about">About</a><a class="pt__tel" href="tel:+13235285393">(323) 528-5393</a></nav>
+  </header>
+  <div class="pt__tag pt__tag--start" aria-hidden="true"><b>Your wallet</b>Funds sent to the scammer</div>
+  <div class="pt__tag pt__tag--end" aria-hidden="true"><b>Exchange deposit</b>Named in your report</div>
+  <div class="pt__main">
+    <div>
+      <h1 id="pt-title">Your crypto left a trail. We follow it.</h1>
+      <p class="pt__lede">Premier Consulting &amp; Risk Management Group traces stolen funds across the blockchain and documents every hop in a report for police, your attorney or the receiving exchange.</p>
+      <form class="pt__form" action="#contact" method="get">
+        <label for="pt-tx">Start with one transaction</label>
+        <input id="pt-tx" name="tx" type="text" autocomplete="off" spellcheck="false" placeholder="Paste a transaction ID">
+        <button type="submit">Request a tracing review</button>
+        <p class="pt__hint">Free review, no obligation. Or call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
+      </form>
+    </div>
+    <ul class="pt__facts">
+      <li><b>CA BSIS License #188693</b>State-licensed investigators, Los Angeles</li>
+      <li><b>BBB A+ accredited</b>Since 2019</li>
+      <li>We never promise recovery. Your report shows where funds went; exchanges, courts and police decide what happens next.</li>
+    </ul>
+  </div>
+</section>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const root = document.querySelector('.pt'), canvas = root.querySelector('canvas');
+const tagA = root.querySelector('.pt__tag--start'), tagB = root.querySelector('.pt__tag--end');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setClearColor(0x0F1C2E, 1);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#0E1A2B');
+scene.fog = new THREE.FogExp2(0x0E1A2B, 0.00072);
+const camera = new THREE.PerspectiveCamera(38, 1, 10, 6000);
+const world = new THREE.Group(); scene.add(world);
+
+// deterministic random so the network is the same on every visit
+let s = 7; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+
+// trail: six hops from the victim's wallet to an exchange deposit
+const hops = [[-620,330,60],[-330,240,-80],[-60,360,30],[180,200,-60],[420,310,40],[640,170,0]].map(p => new THREE.Vector3(...p));
+const nodes = [...hops];
+while (nodes.length < 260){
+  const v = new THREE.Vector3((rnd()-.5)*2600, (rnd()-.35)*1100, (rnd()-.6)*1400);
+  if (v.y < -260 && v.x < 300) continue;
+  nodes.push(v);
+}
+const dot = new THREE.SphereGeometry(1, 12, 8);
+const nodeMesh = new THREE.InstancedMesh(dot, new THREE.MeshBasicMaterial({ color:0x8EA2BF }), nodes.length);
+const m = new THREE.Matrix4();
+nodes.forEach((v,i) => { const r = i < hops.length ? 0 : 2.2 + rnd()*2.6; m.makeScale(r,r,r).setPosition(v); nodeMesh.setMatrixAt(i, m); });
+world.add(nodeMesh);
+
+const seg = [];
+nodes.forEach((a,i) => {
+  const near = nodes.map((b,j) => [a.distanceToSquared(b), j]).sort((x,y) => x[0]-y[0]).slice(1,3);
+  near.forEach(([,j]) => { if (j > i) seg.push(a.x,a.y,a.z, nodes[j].x,nodes[j].y,nodes[j].z); });
+});
+const segGeo = new THREE.BufferGeometry(); segGeo.setAttribute('position', new THREE.Float32BufferAttribute(seg, 3));
+world.add(new THREE.LineSegments(segGeo, new THREE.LineBasicMaterial({ color:0x3A5579, transparent:true, opacity:.55 })));
+
+const curve = new THREE.CatmullRomCurve3(hops, false, 'centripetal');
+const tubeMat = new THREE.ShaderMaterial({
+  transparent:true, depthWrite:false,
+  uniforms:{ uProgress:{ value: reduce ? 1 : 0 }, uTime:{ value:0 } },
+  vertexShader:`varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`,
+  fragmentShader:`varying vec2 vUv; uniform float uProgress, uTime;
+    void main(){ if (vUv.x > uProgress) discard;
+      vec3 a = vec3(.96,.89,.76), b = vec3(.91,.62,.22);
+      float pulse = smoothstep(.06, 0., abs(fract(uTime*.12) - vUv.x)) * step(.999, uProgress);
+      vec3 c = mix(a, b, vUv.x) + pulse*vec3(.5,.35,.15);
+      gl_FragColor = vec4(c, 1.); }`
+});
+world.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 400, 4, 12, false), tubeMat));
+
+const glowCv = document.createElement('canvas'); glowCv.width = glowCv.height = 128;
+const g = glowCv.getContext('2d'), gr = g.createRadialGradient(64,64,0,64,64,64);
+gr.addColorStop(0,'rgba(255,214,150,1)'); gr.addColorStop(.25,'rgba(233,166,64,.55)'); gr.addColorStop(1,'rgba(233,166,64,0)');
+g.fillStyle = gr; g.fillRect(0,0,128,128);
+const glowTex = new THREE.CanvasTexture(glowCv);
+const hopSprites = hops.map((p,i) => {
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map:glowTex, transparent:true, depthWrite:false, blending:THREE.AdditiveBlending, opacity:0 }));
+  const k = i === hops.length-1 ? 120 : i === 0 ? 80 : 54; sp.scale.set(k,k,1); sp.position.copy(p); world.add(sp); return sp;
+});
+const core = new THREE.Mesh(new THREE.SphereGeometry(7, 24, 16), new THREE.MeshBasicMaterial({ color:0xFFE2B0 }));
+const cores = hops.map((p,i) => { const c = core.clone(); c.scale.setScalar(i === hops.length-1 ? 1.5 : 1); c.position.copy(p); c.visible = false; world.add(c); return c; });
+const ring = new THREE.Mesh(new THREE.RingGeometry(22, 24.5, 64), new THREE.MeshBasicMaterial({ color:0xE9A640, transparent:true, opacity:0, side:THREE.DoubleSide }));
+ring.position.copy(hops[hops.length-1]); world.add(ring);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1,1), .42, .45, .25); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+let W, H;
+function resize(){
+  W = root.clientWidth; H = root.clientHeight;
+  renderer.setSize(W, H, false); composer.setSize(W, H);
+  camera.aspect = W/H; camera.position.set(0, -40, W < 960 ? 2600 : 1900); camera.updateProjectionMatrix();
+}
+resize(); addEventListener('resize', resize);
+
+const ptr = new THREE.Vector2();
+if (!reduce) root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); ptr.set((e.clientX-r.left)/r.width-.5, (e.clientY-r.top)/r.height-.5); });
+const v = new THREE.Vector3();
+function place(el, p){ v.copy(p).applyMatrix4(world.matrixWorld).project(camera); el.style.left = ((v.x+1)/2*W)+'px'; el.style.top = ((1-v.y)/2*H)+'px'; }
+const t0 = performance.now();
+renderer.setAnimationLoop(() => {
+  const t = (performance.now() - t0) / 1000;
+  const prog = reduce ? 1 : Math.min(1, Math.max(0, (t - .4) / 2.6));
+  const eased = 1 - Math.pow(1 - prog, 3);
+  tubeMat.uniforms.uProgress.value = eased; tubeMat.uniforms.uTime.value = t;
+  hops.forEach((h,i) => { const on = eased >= i/(hops.length-1) - .001; cores[i].visible = on; hopSprites[i].material.opacity = on ? 1 : 0; });
+  ring.material.opacity = eased >= 1 ? .9 : 0; ring.lookAt(camera.position);
+  if (!reduce){ world.rotation.y = THREE.MathUtils.lerp(world.rotation.y, Math.sin(t*.08)*.06 + ptr.x*.12, .04); world.rotation.x = THREE.MathUtils.lerp(world.rotation.x, ptr.y*.06, .04); }
+  world.updateMatrixWorld();
+  place(tagA, hops[0]); place(tagB, hops[hops.length-1]);
+  tagA.style.opacity = eased > .02 ? 1 : 0; tagB.style.opacity = eased >= 1 ? 1 : 0;
+  composer.render();
+});
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
+</body>
+</html>
