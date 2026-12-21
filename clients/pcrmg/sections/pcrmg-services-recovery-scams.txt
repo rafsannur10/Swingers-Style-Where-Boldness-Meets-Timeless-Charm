@@ -1,0 +1,72 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.sz{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(84px,8vw,132px) max(20px,8%);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.sz *,.sz *::before,.sz *::after{box-sizing:border-box}
+.sz h2,.sz h3,.sz p,.sz ul,.sz li{margin:0;padding:0}.sz ul{list-style:none!important}.sz li::marker{content:none}
+.sz a{text-decoration:none!important}
+.sz-in{position:relative;max-width:1320px;margin:0 auto}
+.sz-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.sz-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2)}
+.sz h2{font-weight:800;font-size:clamp(40px,4.6vw,72px);line-height:.98;letter-spacing:-.05em;color:#F2EEE6}
+.sz h2 .sz-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.3) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sz-lead{color:#B4AFA5;font-size:17.5px;line-height:1.65;max-width:34em}
+.sz h3{font-weight:800;font-size:23px;letter-spacing:-.03em;line-height:1.15;color:#F2EEE6}
+.sz-svg{display:block;width:100%;height:100%;overflow:visible}
+.sz-del li{display:flex;align-items:center;gap:9px;font-size:14px;color:#D9D4CB;line-height:1.35}
+.sz-del li::before{content:"";flex:none;width:7px;height:8px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.sz-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 26px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 20px 40px -18px rgba(210,51,42,.85);transition:background-color .25s}
+.sz-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.sz-cta:hover{background:#B92A22}.sz-cta:hover i{transform:translateX(3px)}
+.sz svg path,.sz-cta svg{vector-effect:none}
+.sz-cta svg,.sz-more svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sz a:focus-visible,.sz button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.sz-up{opacity:0;transform:translateY(22px);transition:opacity .8s ease var(--d,0s),transform .9s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.sz.in .sz-up{opacity:1;transform:none}
+.sz:not(.in) .sz-svg{visibility:hidden}
+.sz-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(40px,4vw,56px);padding:26px 28px 26px 32px;border-radius:24px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(100deg,rgba(210,51,42,.16),rgba(255,255,255,.02) 55%)}
+.sz-end b{display:block;font-size:21px;font-weight:800;letter-spacing:-.025em}.sz-end p{color:#B4AFA5;font-size:15.5px;margin-top:4px!important}
+@media (max-width:860px){.sz{padding:76px 16px!important}.sz h2{font-size:40px}.sz-lead{font-size:16px}.sz h3{font-size:21px}
+.sz-end{flex-direction:column;align-items:stretch;padding:24px 20px}.sz-cta{justify-content:space-between}}
+@media (prefers-reduced-motion:reduce){.sz *{transition:none!important;animation:none!important}.sz-up{opacity:1;transform:none}}
+
+.sz{background:linear-gradient(180deg,#12161B,#0F1216)}
+.sz-head{max-width:760px;margin-bottom:clamp(36px,4vw,56px)}.sz-head .sz-lead{margin-top:20px}
+.sz-tbl{display:grid;gap:10px}
+.sz-th,.sz-rw{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);align-items:stretch}
+.sz-th span{font:500 13px "Roboto Mono",monospace;padding:0 4px 8px}.sz-th .sz-bad{color:#FF8A80}.sz-th .sz-good{grid-column:3;color:#6FE0A0}
+.sz-b,.sz-g2{display:flex;gap:14px;align-items:center;padding:18px 20px;border-radius:18px}
+.sz-b{background:rgba(210,51,42,.08);border:1px solid rgba(255,90,78,.22)}
+.sz-g2{background:rgba(63,203,126,.06);border:1px solid rgba(63,203,126,.22)}
+.sz-b i,.sz-g2 i{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%}
+.sz-b i{background:rgba(255,90,78,.16)}.sz-g2 i{background:rgba(63,203,126,.16)}
+.sz-b svg,.sz-g2 svg{width:16px;height:16px;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sz-b svg{stroke:#FF5A4E}.sz-g2 svg{stroke:#3FCB7E}
+.sz-b p{color:#E2C9C5;font-size:15.5px;line-height:1.5}.sz-g2 p{color:#E7E2D8;font-size:15.5px;line-height:1.5}
+.sz-ar{position:relative}.sz-ar::before{content:"";position:absolute;left:12px;right:12px;top:50%;height:2px;background:linear-gradient(90deg,#FF5A4E,#3FCB7E);transform:scaleX(0);transform-origin:0 50%;transition:transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--d,0s) + .4s)}
+.sz-ar::after{content:"";position:absolute;right:10px;top:calc(50% - 5px);width:10px;height:10px;border-top:2px solid #3FCB7E;border-right:2px solid #3FCB7E;transform:rotate(45deg);opacity:0;transition:opacity .3s calc(var(--d,0s) + 1s)}
+.sz.in .sz-ar::before{transform:scaleX(1)}.sz.in .sz-ar::after{opacity:1}
+.sz-ver{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:clamp(32px,4vw,48px);padding:24px 28px;border-radius:22px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.02)}
+.sz-ver p{color:#B4AFA5;font-size:15.5px;line-height:1.6;max-width:36em}.sz-ver b{color:#F2EEE6}
+.sz-ver>div{display:flex;gap:10px;flex-wrap:wrap}
+.sz-vb{display:inline-flex;align-items:center;gap:10px;height:50px;padding:0 20px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:15px;white-space:nowrap;transition:background-color .25s}
+.sz-vb:hover{background:#B92A22}.sz-vb svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:860px){
+.sz-th{display:none}.sz-rw{grid-template-columns:1fr;gap:0}
+.sz-ar{height:22px}.sz-ar::before{left:31px;right:auto;top:0;bottom:0;height:auto;width:2px;background:linear-gradient(#FF5A4E,#3FCB7E);transform:scaleY(0);transform-origin:50% 0}.sz.in .sz-ar::before{transform:scaleY(1)}.sz-ar::after{display:none}
+.sz-b,.sz-g2{padding:14px 16px}.sz-b p,.sz-g2 p{font-size:14.5px}.sz-rw+.sz-rw{margin-top:14px}
+.sz-ver{flex-direction:column;align-items:stretch;padding:20px}.sz-ver>div{flex-direction:column}.sz-vb{justify-content:space-between}}
+</style>
+<section class="sz" id="recovery-scams" aria-labelledby="sz-title">
+<div class="sz-in"><header class="sz-head sz-up"><span class="sz-kick">Protect yourself</span><h2 id="sz-title">How to spot a <span class="sz-o">recovery scam.</span></h2><p class="sz-lead">People who have lost crypto are often targeted a second time by fake recovery services. Here is how to tell the difference.</p></header><div class="sz-tbl"><div class="sz-th sz-up"><span class="sz-bad">Red flags</span><span class="sz-good">How we work</span></div><div class="sz-rw sz-up" style="--d:0.00s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Guarantees you will get your money back.</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Never guarantees recovery. We tell you what the evidence can support.</p></div></div><div class="sz-rw sz-up" style="--d:0.07s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Asks for a fee to "unlock" or "release" your funds.</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Gives you a written quote for the investigation before any work begins.</p></div></div><div class="sz-rw sz-up" style="--d:0.14s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Claims they can hack the scammer or reverse transactions.</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Works from public blockchain data and documented methods.</p></div></div><div class="sz-rw sz-up" style="--d:0.21s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Poses as the FBI, a government agency or an exchange.</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Is a California LLC you can check on BBB and the Secretary of State.</p></div></div><div class="sz-rw sz-up" style="--d:0.28s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Messages you first on social media, email or text.</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Lets you verify any contact using the phone and email on this website.</p></div></div><div class="sz-rw sz-up" style="--d:0.35s"><div class="sz-b"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg></i><p>Pressures you to pay now before "the window closes".</p></div><div class="sz-ar" aria-hidden="true"></div><div class="sz-g2"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><p>Gives you time to check us and ask questions before you decide.</p></div></div></div><div class="sz-ver sz-up"><p><b>Check us before you trust us.</b> Look up our business record and reviews yourself, then report any recovery scam to the FBI at ic3.gov.</p><div><a class="sz-vb" href="https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734" target="_blank" rel="noopener">Verify on BBB <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="sz-vb" href="https://bizfileonline.sos.ca.gov/search/business" target="_blank" rel="noopener">CA Secretary of State <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div></div>
+</section>
+<script>(()=>{
+const root = document.querySelector('.sz');
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { root.classList.add('in'); io.disconnect(); } }), { threshold: .12 });
+io.observe(root);
+})();</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->

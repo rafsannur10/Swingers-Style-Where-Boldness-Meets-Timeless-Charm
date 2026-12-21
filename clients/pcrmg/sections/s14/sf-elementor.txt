@@ -1,0 +1,87 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.sf{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.sf *,.sf *::before,.sf *::after{box-sizing:border-box}
+.sf h2,.sf h3,.sf p{margin:0;padding:0}
+.sf h2{font-weight:800;font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.05em;color:#F2EEE6}
+.sf-lead{margin-top:16px!important;color:#A9A49A;font-size:17.5px;line-height:1.55}
+.sf-q{margin:0!important;border:0!important;padding:0!important;background:none!important}
+.sf-q summary{list-style:none!important;display:flex;align-items:center;gap:18px;cursor:pointer;outline:none;padding:24px 28px;color:#F2EEE6;font-weight:700;font-size:clamp(18px,1.45vw,21px);line-height:1.35;letter-spacing:-.015em;-webkit-tap-highlight-color:transparent}
+.sf-q summary::-webkit-details-marker{display:none}.sf-q summary::marker{content:none}
+.sf-q summary:focus-visible{outline:2px solid #FF5A4E;outline-offset:-2px;border-radius:14px}
+.sf-qt{flex:1;min-width:0}
+.sf-pm{position:relative;flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.14);transition:background-color .3s,border-color .3s,transform .4s cubic-bezier(.2,.7,.2,1)}
+.sf-pm::before,.sf-pm::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;border-radius:2px;background:#F2EEE6;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.sf-pm::after{transform:rotate(90deg)}
+.sf-q[open] .sf-pm{background:#D2332A;border-color:#D2332A;transform:rotate(180deg)}
+.sf-q[open] .sf-pm::after{transform:rotate(0)}
+.sf-q summary:hover .sf-pm{border-color:#FF5A4E}
+.sf-a{overflow:hidden}
+.sf-a p{padding:0 28px 26px;color:#B4AFA5;font-size:16.5px;line-height:1.7;max-width:62em}
+.sf-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 8px 0 28px;border-radius:999px;background:#D2332A;color:#fff!important;text-decoration:none!important;font-weight:700;font-size:16px;box-shadow:0 20px 40px -18px rgba(210,51,42,.8);transition:background-color .25s}
+.sf-cta i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.sf-cta svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.sf-cta:hover{background:#B92A22}.sf-cta:hover i{transform:translateX(3px)}
+.sf-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.sf-ic{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sf-rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.sf.in .sf-rv{opacity:1;transform:none}
+
+.sf-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-2;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(rgba(150,165,185,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.04) 1px,transparent 1px);
+  background-size:96px 96px,96px 96px,12px 12px,12px 12px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.sf-glow{position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(620px 520px at 50% 30%,rgba(210,51,42,.13),transparent 70%)}
+
+.sf-wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(40px,5vw,80px);max-width:1240px;margin:0 auto;align-items:start}
+.sf-side{position:sticky;top:100px}
+.sf-help{margin-top:36px;padding:28px;border-radius:22px;background:linear-gradient(160deg,#D2332A,#8E1F19);box-shadow:0 30px 60px -30px rgba(210,51,42,.6);position:relative;overflow:hidden}
+.sf-help h3{font-size:22px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.sf-help p{margin-top:8px!important;color:rgba(255,255,255,.82);font-size:16px;line-height:1.6}
+.sf-help .sf-cta{margin-top:22px;background:#fff;color:#B92A22!important;box-shadow:none}
+.sf-help .sf-cta i{background:rgba(185,42,34,.12)}
+.sf-help .sf-cta:hover{background:#F2EEE6}
+.sf-list{display:grid;gap:12px}
+.sf-q{border-radius:18px!important;background:linear-gradient(180deg,#1A1F26,#13161B)!important;border:1px solid rgba(255,255,255,.08)!important;transition:border-color .3s}
+.sf-q[open]{border-color:rgba(255,90,78,.45)!important}
+.sf-q:hover{border-color:rgba(255,255,255,.16)!important}
+.sf-q[open]:hover{border-color:rgba(255,90,78,.6)!important}
+@media (max-width:980px){.sf-wrap{grid-template-columns:1fr;gap:32px}.sf-side{position:static;text-align:center}.sf-help{text-align:left}}
+@media (max-width:860px){.sf-help{margin-top:28px;padding:22px}.sf-list{gap:10px}.sf-q{border-radius:16px!important}}
+
+@media (max-width:860px){
+.sf{padding:68px 16px!important}
+.sf-lead{font-size:16px}
+.sf-q summary{padding:20px 18px;gap:14px;font-size:17px}
+.sf-pm{width:34px;height:34px}
+.sf-a p{padding:0 18px 22px;font-size:16px}
+.sf-cta{width:100%;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){.sf *{transition:none!important;animation:none!important}.sf-rv{opacity:1;transform:none}}
+</style>
+<section class="sf" id="services-faq" aria-labelledby="sf-title">
+<div class="sf-floor" aria-hidden="true"></div><div class="sf-glow" aria-hidden="true"></div>
+<div class="sf-wrap"><aside class="sf-side sf-rv"><h2 id="sf-title">Questions about the process.</h2><p class="sf-lead">Straight answers about tracing, recovery and what to expect when you work with us.</p><div class="sf-help"><h3>Still have questions?</h3><p>Tell us about your case. An investigator will review it and reply with clear next steps.</p><a class="sf-cta" href="/contact-us/">Talk to an investigator <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></aside><div class="sf-list"><details class="sf-q sf-rv" data-cat="trace" style="transition-delay:0.10s" open><summary><span class="sf-qt">Can you guarantee I will get my crypto back?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>No, and no honest investigator can. We trace where your crypto went and document it in a forensic report. Police, exchanges and attorneys can use that report to act, and exchanges can sometimes freeze funds when they receive a valid request.</p></div></details><details class="sf-q sf-rv" data-cat="trace" style="transition-delay:0.16s"><summary><span class="sf-qt">What does the recovery process involve?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>You secure your accounts, keep the evidence and report the crime. We review your case, trace the funds, identify the exchanges that received them and deliver a report you can share with police, IC3, the exchanges or your attorney.</p></div></details><details class="sf-q sf-rv" data-cat="trace" style="transition-delay:0.22s"><summary><span class="sf-qt">Which coins and blockchains can you trace?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Most cases involve Bitcoin, Ethereum and stablecoins such as USDT on Ethereum or Tron. Tell us which coins and networks were used and we confirm what we can trace before any work begins.</p></div></details><details class="sf-q sf-rv" data-cat="trace" style="transition-delay:0.28s"><summary><span class="sf-qt">Can you trace funds that went through a mixer or a bridge?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Mixers and bridges make tracing harder, but not always impossible. We follow what the blockchain shows, and the report says clearly where the trail becomes uncertain.</p></div></details><details class="sf-q sf-rv" data-cat="report" style="transition-delay:0.34s"><summary><span class="sf-qt">Can an exchange freeze the stolen funds?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Sometimes. Exchanges usually act on requests from law enforcement or on court orders. Our report shows where the funds went; the decision belongs to the exchange and the authorities.</p></div></details><details class="sf-q sf-rv" data-cat="report" style="transition-delay:0.40s"><summary><span class="sf-qt">Do I still need to report to the police and IC3?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Yes. File with the FBI Internet Crime Complaint Center at ic3.gov and with your local police as soon as you can. Our report supports those complaints but does not replace them.</p></div></details><details class="sf-q sf-rv" data-cat="safety" style="transition-delay:0.46s"><summary><span class="sf-qt">How much does a case cost?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Every case is different. After reviewing your information, we give you a clear written quote before any work begins, so you know the cost up front.</p></div></details><details class="sf-q sf-rv" data-cat="safety" style="transition-delay:0.52s"><summary><span class="sf-qt">How do I know you are not a recovery scam?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Check us independently. Our BBB profile shows accreditation since 2019 with an A+ rating, and our LLC record is on the California Secretary of State website. We never guarantee recovery and never ask for a fee to release funds.</p></div></details><details class="sf-q sf-rv" data-cat="safety" style="transition-delay:0.58s"><summary><span class="sf-qt">Do you take cases that are not about crypto?</span><span class="sf-pm" aria-hidden="true"></span></summary><div class="sf-a"><p>Yes. We also handle private investigations, background checks, risk management and threat and fraud assessments for individuals and businesses.</p></div></details></div></div>
+</section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can you guarantee I will get my crypto back?", "acceptedAnswer": {"@type": "Answer", "text": "No, and no honest investigator can. We trace where your crypto went and document it in a forensic report. Police, exchanges and attorneys can use that report to act, and exchanges can sometimes freeze funds when they receive a valid request."}}, {"@type": "Question", "name": "What does the recovery process involve?", "acceptedAnswer": {"@type": "Answer", "text": "You secure your accounts, keep the evidence and report the crime. We review your case, trace the funds, identify the exchanges that received them and deliver a report you can share with police, IC3, the exchanges or your attorney."}}, {"@type": "Question", "name": "Which coins and blockchains can you trace?", "acceptedAnswer": {"@type": "Answer", "text": "Most cases involve Bitcoin, Ethereum and stablecoins such as USDT on Ethereum or Tron. Tell us which coins and networks were used and we confirm what we can trace before any work begins."}}, {"@type": "Question", "name": "Can you trace funds that went through a mixer or a bridge?", "acceptedAnswer": {"@type": "Answer", "text": "Mixers and bridges make tracing harder, but not always impossible. We follow what the blockchain shows, and the report says clearly where the trail becomes uncertain."}}, {"@type": "Question", "name": "Can an exchange freeze the stolen funds?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Exchanges usually act on requests from law enforcement or on court orders. Our report shows where the funds went; the decision belongs to the exchange and the authorities."}}, {"@type": "Question", "name": "Do I still need to report to the police and IC3?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. File with the FBI Internet Crime Complaint Center at ic3.gov and with your local police as soon as you can. Our report supports those complaints but does not replace them."}}, {"@type": "Question", "name": "How much does a case cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every case is different. After reviewing your information, we give you a clear written quote before any work begins, so you know the cost up front."}}, {"@type": "Question", "name": "How do I know you are not a recovery scam?", "acceptedAnswer": {"@type": "Answer", "text": "Check us independently. Our BBB profile shows accreditation since 2019 with an A+ rating, and our LLC record is on the California Secretary of State website. We never guarantee recovery and never ask for a fee to release funds."}}, {"@type": "Question", "name": "Do you take cases that are not about crypto?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We also handle private investigations, background checks, risk management and threat and fraud assessments for individuals and businesses."}}]}</script>
+<script>
+(() => { const r = document.querySelector('.sf'); if (!r) return;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) r.classList.add('in'); else new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting){ r.classList.add('in'); o.disconnect(); } }), { threshold:.08 }).observe(r);
+  const qs = [...r.querySelectorAll('.sf-q')];
+  const anim = (d, open) => { const a = d.querySelector('.sf-a');
+    if (reduce || !a.animate){ d.open = open; return; }
+    if (open){ d.open = true; const h = a.scrollHeight; a.animate([{height:'0px',opacity:0},{height:h+'px',opacity:1}],{duration:380,easing:'cubic-bezier(.2,.7,.2,1)'}); }
+    else { const h = a.scrollHeight; const k = a.animate([{height:h+'px',opacity:1},{height:'0px',opacity:0}],{duration:280,easing:'cubic-bezier(.4,0,.2,1)'}); k.onfinish = () => { d.open = false; }; } };
+  qs.forEach(d => d.querySelector('summary').addEventListener('click', ev => { ev.preventDefault();
+    const open = !d.open; if (open) qs.forEach(o => { if (o !== d && o.open) anim(o, false); }); anim(d, open); }));
+  r.querySelectorAll('.sf-tab').forEach(t => t.addEventListener('click', () => {
+    r.querySelectorAll('.sf-tab').forEach(b => b.setAttribute('aria-selected', b === t ? 'true' : 'false'));
+    const f = t.dataset.f; qs.forEach(d => { d.hidden = !(f === 'all' || d.dataset.cat === f); });
+  }));
+})();
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
