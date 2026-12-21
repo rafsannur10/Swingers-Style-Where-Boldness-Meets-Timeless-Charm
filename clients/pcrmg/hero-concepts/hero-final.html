@@ -25,14 +25,12 @@
 .pgx__copy{position:relative;padding:clamp(24px,7vh,80px) clamp(20px,4.5vw,64px) 48px;max-width:620px}
 .pgx h1{margin:0;font-weight:600;font-size:clamp(40px,4.6vw,68px);line-height:1.02;letter-spacing:-.03em;text-wrap:balance}
 .pgx__lede{margin:22px 0 0;font-size:18.5px;line-height:1.6;color:var(--mute);max-width:32em}
-.pgx__form{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px}
-.pgx__form label{flex-basis:100%;font-size:14.5px;font-weight:600}
-.pgx__form input{flex:1 1 220px;min-width:0;min-height:54px;padding:0 16px;font:14.5px "JetBrains Mono",monospace;color:var(--txt);background:#181C22;border:1.5px solid #3A3F47;border-radius:8px}
-.pgx__form input::placeholder{color:#8A867E}
-.pgx__form input:focus-visible{outline:3px solid var(--cta);outline-offset:2px}
-.pgx__form button{min-height:54px;padding:0 24px;font:600 16px "Inter Tight",sans-serif;color:#05200F;background:var(--cta);border:0;border-radius:8px;cursor:pointer;transition:background-color .2s ease-out}
-.pgx__form button:hover{background:var(--cta-2)}.pgx__form button:focus-visible{outline:3px solid var(--txt);outline-offset:3px}
-.pgx__hint{flex-basis:100%;margin:2px 0 0;font-size:13.5px;color:var(--mute)}.pgx__hint a{color:var(--txt);font-weight:600}
+.pgx__cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:12px}
+.pgx__btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;font:600 16px "Inter Tight",sans-serif;text-decoration:none;border-radius:8px;transition:background-color .2s ease-out,border-color .2s ease-out}
+.pgx__btn--main{color:#05200F;background:var(--cta)}.pgx__btn--main:hover{background:var(--cta-2)}
+.pgx__btn--alt{color:var(--txt);border:1.5px solid #4A5058}.pgx__btn--alt:hover{border-color:var(--txt)}
+.pgx__btn:focus-visible{outline:3px solid var(--txt);outline-offset:3px}
+.pgx__hint{flex-basis:100%;margin:4px 0 0;font-size:13.5px;color:var(--mute)}.pgx__hint a{color:var(--txt);font-weight:600}
 .pgx__proof{margin:34px 0 0;padding:0;list-style:none;display:flex;gap:32px;font-size:14px;color:var(--mute)}
 .pgx__proof b{display:block;color:var(--txt);font-size:15px;font-weight:600}
 .pgx__legend{position:absolute;right:clamp(20px,4.5vw,64px);bottom:26px;display:flex;gap:18px;flex-wrap:wrap;justify-content:flex-end;max-width:640px;margin:0;padding:0;list-style:none;font-size:12.5px;color:var(--mute)}
@@ -56,12 +54,11 @@
   <div class="pgx__copy">
     <h1 id="pgx-title">We trace stolen crypto through every wallet, mixer and bridge.</h1>
     <p class="pgx__lede">Licensed California investigators map where your funds went and deliver a written report for police, your attorney or the receiving exchange.</p>
-    <form class="pgx__form" action="#contact" method="get">
-      <label for="pgx-tx">Start with one transaction</label>
-      <input id="pgx-tx" name="tx" type="text" autocomplete="off" spellcheck="false" placeholder="Paste a transaction ID">
-      <button type="submit">Request a tracing review</button>
+    <div class="pgx__cta">
+      <a class="pgx__btn pgx__btn--main" href="#contact">Contact us</a>
+      <a class="pgx__btn pgx__btn--alt" href="#about">About us</a>
       <p class="pgx__hint">Or call <a href="tel:+13235285393">(323) 528-5393</a>.</p>
-    </form>
+    </div>
     <ul class="pgx__proof"><li><b>CA BSIS License #188693</b>State-licensed investigators</li><li><b>BBB A+ accredited</b>Since 2019</li></ul>
   </div>
   <ul class="pgx__legend" aria-hidden="true">
