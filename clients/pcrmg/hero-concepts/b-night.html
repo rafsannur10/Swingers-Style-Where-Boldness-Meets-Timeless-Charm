@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PCRMG hero B</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F2A2E;--txt:#ECE7DA;--mute:#8EA6A4;--amb:#E3A23B;--grid:#24464A}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font-family:Barlow,sans-serif;height:100vh;overflow:hidden;position:relative}
+#map{position:absolute;inset:0;width:100%;height:100%}
+header{position:relative;display:flex;justify-content:space-between;align-items:center;padding:30px 64px}
+.brand{font-family:"Barlow Condensed";font-weight:700;font-size:26px}
+nav{display:flex;gap:36px;font-size:15px;font-weight:500}nav a{color:var(--txt);text-decoration:none}
+.content{position:absolute;left:64px;bottom:72px;max-width:760px}
+h1{font-family:"Barlow Condensed";font-weight:600;font-size:118px;line-height:.92;letter-spacing:-.01em}
+.lede{margin-top:28px;font-size:20px;line-height:1.5;color:var(--mute);max-width:32em}
+.cta{margin-top:36px;display:flex;gap:20px;align-items:center}
+.btn{background:var(--amb);color:#14210F;padding:18px 28px;border-radius:3px;font-weight:600;font-size:17px;text-decoration:none}
+.btn2{color:var(--txt);font-weight:600;font-size:17px;text-decoration:none;border-bottom:1px solid var(--mute);padding-bottom:3px}
+.facts{position:absolute;right:64px;bottom:72px;text-align:right;font-size:15px;line-height:1.9;color:var(--mute)}
+.facts b{color:var(--txt);font-weight:600}
+.pin{position:absolute;left:1030px;top:300px}
+.coord{position:absolute;left:1052px;top:292px;font-size:13px;color:var(--amb)}
+</style></head><body>
+<svg id="map"></svg>
+<header><div class="brand">PCRMG</div><nav><a href="#">Services</a><a href="#">About</a><a href="#">Contact</a><a href="#">(323) 528-5393</a></nav></header>
+<svg class="pin" width="16" height="16"><circle cx="8" cy="8" r="7" fill="none" stroke="#E3A23B" stroke-width="2"/><circle cx="8" cy="8" r="3" fill="#E3A23B"/></svg>
+<div class="coord">Los Angeles, CA 90045</div>
+<div class="content">
+<h1>Discreet investigations in Los Angeles.</h1>
+<p class="lede">Background checks, threat and fraud assessment, and crypto asset tracing. Handled by licensed investigators, reported in writing.</p>
+<div class="cta"><a class="btn" href="#">Call (323) 528-5393</a><a class="btn2" href="#">Request a consultation</a></div>
+</div>
+<div class="facts"><b>CA BSIS License #188693</b><br>BBB accredited, A+ rating<br>Serving clients since 2019</div>
+<script>
+const s=document.getElementById('map'),W=innerWidth,H=innerHeight;let d='';
+const r=(a)=>Math.sin(a*12.9898)*43758.5453%1;
+for(let i=-10;i<70;i++){const x=i*26+ (r(i)*6);d+=`M${x} -50 L${x+180} ${H+50} `}
+for(let j=-10;j<50;j++){const y=j*24+(r(j+99)*5);d+=`M-50 ${y} L${W+50} ${y-90} `}
+s.innerHTML=`<path d="${d}" stroke="#24464A" stroke-width="1" fill="none"/>
+<path d="M-50 ${H*0.32} L${W+50} ${H*0.32-90}" stroke="#2F5A5E" stroke-width="5"/>
+<path d="M${W*0.62} -50 L${W*0.62+180} ${H+50}" stroke="#2F5A5E" stroke-width="5"/>
+<circle cx="1038" cy="308" r="120" fill="url(#g)"/>
+<defs><radialGradient id="g"><stop offset="0" stop-color="#E3A23B" stop-opacity=".22"/><stop offset="1" stop-color="#E3A23B" stop-opacity="0"/></radialGradient></defs>`;
+</script></body></html>
