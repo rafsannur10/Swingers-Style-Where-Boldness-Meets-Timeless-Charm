@@ -27,20 +27,20 @@
 @media (prefers-reduced-motion:reduce){.ha *{transition:none!important;animation:none!important}}
 
 .ha-w{max-width:1320px;margin:0 auto;padding:0 max(20px,4vw);display:flex;align-items:center;gap:24px}
-.ha-util{height:38px;background:#0A0C0F;border-bottom:1px solid rgba(255,255,255,.06);font-size:13px;color:#B4AFA5;overflow:hidden;transition:height .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.ha-util{height:38px;background-color:#D2332A;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:18px 18px;background-position:center;font-size:13px;color:#fff;overflow:hidden;transition:height .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
 .ha-util .ha-w{height:100%;justify-content:space-between}
-.ha-bbb{display:inline-flex;align-items:center;gap:9px;font:500 12px "Roboto Mono",monospace;color:#D9D4CB}
-.ha-bbb i{width:9px;height:10px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#FF5A4E}
+.ha-bbb{display:inline-flex;align-items:center;gap:9px;font:500 12px "Roboto Mono",monospace;color:#fff}
+.ha-bbb i{width:9px;height:10px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#fff}
 .ha-uc{display:inline-flex;gap:22px}.ha-uc>*{display:inline-flex;align-items:center;gap:7px}.ha-uc a:hover{color:#fff}.ha-uc svg{width:14px;height:14px}
 .ha.scrolled .ha-util{height:0;opacity:0}
 .ha-bar{position:relative;background:#0F1216;box-shadow:0 1px 0 rgba(255,255,255,.07);transition:background-color .35s,box-shadow .35s,backdrop-filter .35s}
 body:has(section.xa,section.xb,section.xc) .ha:not(.scrolled):not(.open) .ha-bar{background:transparent;box-shadow:none}
-.ha-sp{display:block;height:114px;background:transparent!important;pointer-events:none}
+.ha-sp{display:block;height:124px;width:100vw;max-width:none;margin-left:calc(50% - 50vw);background:#0F1216;pointer-events:none}
 body:has(section.xa,section.xb,section.xc) .ha-sp{display:none}
-@media (max-width:1180px){.ha-sp{height:62px}}
-.ha .ha-nav a{color:#D9D4CB!important}.ha .ha-nav a:hover,.ha .ha-nav a.on{color:#fff!important}.ha .ha-tel,.ha .ha-uc a,.ha .ha-menu a{color:#F2EEE6!important}.ha .ha-menu nav a.on{color:#FF5A4E!important}
+@media (max-width:1180px){.ha-sp{height:72px}}
+.ha .ha-nav a{color:#D9D4CB!important}.ha .ha-nav a:hover,.ha .ha-nav a.on{color:#fff!important}.ha .ha-tel,.ha .ha-uc a,.ha .ha-uc span,.ha .ha-menu a{color:#F2EEE6!important}.ha .ha-menu nav a.on{color:#FF5A4E!important}
 .ha-bar .ha-w{height:86px;transition:height .35s cubic-bezier(.2,.7,.2,1)}
-.ha.scrolled .ha-bar,.ha.open .ha-bar{background:rgba(13,16,20,.82);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.07),0 20px 40px -30px rgba(0,0,0,.9)}
+.ha.scrolled .ha-bar,.ha.open .ha-bar{background:rgba(15,18,22,.97);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.07),0 20px 40px -30px rgba(0,0,0,.9)}
 .ha.scrolled .ha-bar .ha-w{height:70px}.ha.scrolled .ha-logo img{height:40px!important}
 .ha-nav{position:relative;margin:0 auto}
 .ha-nav ul{display:flex;gap:4px}
@@ -102,6 +102,15 @@ document.fonts && document.fonts.ready.then(() => move(act())); move(act());
 root.querySelector('.ha-scrim').addEventListener('click', () => setOpen(false));
 root.dataset.lock = 1;
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
+const sp = root.nextElementSibling;
+const fit = () => { if (!sp || getComputedStyle(sp).display === 'none') return;
+  const H = (matchMedia('(max-width:1180px)').matches ? 72 : 124) + (parseFloat(getComputedStyle(root).top) || 0);
+  sp.style.height = '0px'; sp.style.marginTop = '0px'; sp.style.marginBottom = '0px';
+  const wrap = sp.closest('[data-elementor-type="header"]') || sp.closest('.elementor-location-header') || sp.parentElement;
+  const top = sp.getBoundingClientRect().top + scrollY, below = wrap.getBoundingClientRect().bottom - sp.getBoundingClientRect().bottom;
+  sp.style.marginTop = -(top - (parseFloat(getComputedStyle(root).top) || 0)) + 'px';
+  sp.style.height = (H - (parseFloat(getComputedStyle(root).top) || 0)) + 'px'; sp.style.marginBottom = -Math.max(0, below) + 'px'; };
+fit(); addEventListener('resize', fit); addEventListener('load', fit);
 })();</script>
 <!-- ===== Elementor HTML block: paste to here ===== -->
 <!-- ===== Elementor HTML block: paste from here ===== -->

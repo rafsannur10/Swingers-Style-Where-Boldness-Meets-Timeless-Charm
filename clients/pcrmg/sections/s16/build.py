@@ -69,20 +69,20 @@ HTML_A = (f'<div class="P-util"><div class="P-w"><span class="P-bbb"><i></i>BBB 
           f'<a class="P-mb" href="{BBB}" target="_blank" rel="noopener"><b>A+</b><span>BBB accredited since 2019</span></a></div></div>')
 CSS_A = """
 .P-w{max-width:1320px;margin:0 auto;padding:0 max(20px,4vw);display:flex;align-items:center;gap:24px}
-.P-util{height:38px;background:#0A0C0F;border-bottom:1px solid rgba(255,255,255,.06);font-size:13px;color:#B4AFA5;overflow:hidden;transition:height .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.P-util{height:38px;background-color:#D2332A;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:18px 18px;background-position:center;font-size:13px;color:#fff;overflow:hidden;transition:height .35s cubic-bezier(.2,.7,.2,1),opacity .3s}
 .P-util .P-w{height:100%;justify-content:space-between}
-.P-bbb{display:inline-flex;align-items:center;gap:9px;font:500 12px "Roboto Mono",monospace;color:#D9D4CB}
-.P-bbb i{width:9px;height:10px;clip-path:""" + HEX + """;background:#FF5A4E}
+.P-bbb{display:inline-flex;align-items:center;gap:9px;font:500 12px "Roboto Mono",monospace;color:#fff}
+.P-bbb i{width:9px;height:10px;clip-path:""" + HEX + """;background:#fff}
 .P-uc{display:inline-flex;gap:22px}.P-uc>*{display:inline-flex;align-items:center;gap:7px}.P-uc a:hover{color:#fff}.P-uc svg{width:14px;height:14px}
 .P.scrolled .P-util{height:0;opacity:0}
 .P-bar{position:relative;background:#0F1216;box-shadow:0 1px 0 rgba(255,255,255,.07);transition:background-color .35s,box-shadow .35s,backdrop-filter .35s}
 body:has(section.xa,section.xb,section.xc) .P:not(.scrolled):not(.open) .P-bar{background:transparent;box-shadow:none}
-.P-sp{display:block;height:114px;background:transparent!important;pointer-events:none}
+.P-sp{display:block;height:124px;width:100vw;max-width:none;margin-left:calc(50% - 50vw);background:#0F1216;pointer-events:none}
 body:has(section.xa,section.xb,section.xc) .P-sp{display:none}
-@media (max-width:1180px){.P-sp{height:62px}}
-.P .P-nav a{color:#D9D4CB!important}.P .P-nav a:hover,.P .P-nav a.on{color:#fff!important}.P .P-tel,.P .P-uc a,.P .P-menu a{color:#F2EEE6!important}.P .P-menu nav a.on{color:#FF5A4E!important}
+@media (max-width:1180px){.P-sp{height:72px}}
+.P .P-nav a{color:#D9D4CB!important}.P .P-nav a:hover,.P .P-nav a.on{color:#fff!important}.P .P-tel,.P .P-uc a,.P .P-uc span,.P .P-menu a{color:#F2EEE6!important}.P .P-menu nav a.on{color:#FF5A4E!important}
 .P-bar .P-w{height:86px;transition:height .35s cubic-bezier(.2,.7,.2,1)}
-.P.scrolled .P-bar,.P.open .P-bar{background:rgba(13,16,20,.82);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.07),0 20px 40px -30px rgba(0,0,0,.9)}
+.P.scrolled .P-bar,.P.open .P-bar{background:rgba(15,18,22,.97);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);box-shadow:0 1px 0 rgba(255,255,255,.07),0 20px 40px -30px rgba(0,0,0,.9)}
 .P.scrolled .P-bar .P-w{height:70px}.P.scrolled .P-logo img{height:40px!important}
 .P-nav{position:relative;margin:0 auto}
 .P-nav ul{display:flex;gap:4px}
@@ -126,6 +126,15 @@ document.fonts && document.fonts.ready.then(() => move(act())); move(act());
 root.querySelector('.P-scrim').addEventListener('click', () => setOpen(false));
 root.dataset.lock = 1;
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
+const sp = root.nextElementSibling;
+const fit = () => { if (!sp || getComputedStyle(sp).display === 'none') return;
+  const H = (matchMedia('(max-width:1180px)').matches ? 72 : 124) + (parseFloat(getComputedStyle(root).top) || 0);
+  sp.style.height = '0px'; sp.style.marginTop = '0px'; sp.style.marginBottom = '0px';
+  const wrap = sp.closest('[data-elementor-type="header"]') || sp.closest('.elementor-location-header') || sp.parentElement;
+  const top = sp.getBoundingClientRect().top + scrollY, below = wrap.getBoundingClientRect().bottom - sp.getBoundingClientRect().bottom;
+  sp.style.marginTop = -(top - (parseFloat(getComputedStyle(root).top) || 0)) + 'px';
+  sp.style.height = (H - (parseFloat(getComputedStyle(root).top) || 0)) + 'px'; sp.style.marginBottom = -Math.max(0, below) + 'px'; };
+fit(); addEventListener('resize', fit); addEventListener('load', fit);
 """
 
 # ---------------- HB ----------------
