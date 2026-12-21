@@ -18,7 +18,7 @@ STEPS = [
 
 CSS = """
 .P{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
-  position:relative;overflow:hidden;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216;--g:16px}
+  position:relative;overflow:hidden;overflow:clip;isolation:isolate;padding:clamp(80px,9vw,136px) max(20px,10%);font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216;--g:16px}
 .P *,.P *::before,.P *::after{box-sizing:border-box}
 .P h2,.P h3,.P p,.P ol,.P li{margin:0;padding:0}
 .P-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-1;pointer-events:none;
@@ -31,43 +31,43 @@ CSS = """
 .P h2{font-weight:800;font-size:clamp(42px,4.8vw,76px);line-height:.95;letter-spacing:-.05em}
 .P-head p{color:#A9A49A;font-size:16.5px;line-height:1.55;max-width:24em;text-align:right}
 
-/* steps */
-.P-steps{list-style:none!important;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g)}
-.P-s{position:relative;list-style:none!important;display:flex;flex-direction:column;align-items:center;min-width:0}
+/* steps: vertical timeline at every size */
+.P-wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(40px,6vw,96px);align-items:start}
+.P-wrap .P-head{position:sticky;top:120px;flex-direction:column;align-items:flex-start;gap:20px;margin:0}
+.P-wrap .P-head p{text-align:left;font-size:17.5px;max-width:20em}
+.P-steps{list-style:none!important;display:grid;grid-template-columns:1fr;gap:var(--g)}
+.P-s{position:relative;list-style:none!important;display:grid;grid-template-columns:72px minmax(0,1fr);column-gap:24px;align-items:start;min-width:0}
 .P-s::marker{content:none}
-
-/* connector to next node (desktop: horizontal) */
-.P-s:not(:last-child)::before{content:"";position:absolute;top:35px;left:calc(50% + 40px);width:calc(100% + var(--g) - 80px);height:2px;background:rgba(255,255,255,.1);border-radius:2px}
-.P-line{position:absolute;top:35px;left:calc(50% + 40px);width:calc(100% + var(--g) - 80px);height:2px;border-radius:2px;background:linear-gradient(90deg,#D2332A,#FF5A4E);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.6,0,.2,1)}
-.P-dot{position:absolute;top:-4px;left:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,90,78,.25),0 0 16px 4px rgba(255,90,78,.7);opacity:0}
+.P-s:not(:last-child)::before{content:"";position:absolute;top:92px;left:35px;width:2px;height:calc(100% + var(--g) - 84px);background:rgba(255,255,255,.1);border-radius:2px}
+.P-line{position:absolute;top:92px;left:35px;width:2px;height:calc(100% + var(--g) - 84px);border-radius:2px;background:linear-gradient(180deg,#D2332A,#FF5A4E);transform:scaleY(0);transform-origin:top;transition:transform .5s cubic-bezier(.6,0,.2,1)}
+.P-dot{position:absolute;left:-4px;top:0;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,90,78,.25),0 0 16px 4px rgba(255,90,78,.7);opacity:0}
 
 /* node */
-.P-node{position:relative;width:72px;height:72px;display:grid;place-items:center;flex:none}
+.P-node{position:relative;width:72px;height:72px;margin-top:14px;display:grid;place-items:center;flex:none}
 .P-hex{position:absolute;inset:0;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#2C333C;transition:background .5s}
 .P-hex::after{content:"";position:absolute;inset:2px;clip-path:inherit;background:linear-gradient(160deg,#1C2128,#12151A);transition:background .5s}
-.P-node svg{position:relative;width:26px;height:26px;fill:none;stroke:#9AA9C2;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .5s}
+.P-node svg{position:relative;width:28px;height:28px;fill:none;stroke:#9AA9C2;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .5s}
 .P-ping{position:absolute;inset:-10px;border-radius:50%;border:1.5px solid #FF5A4E;opacity:0}
 
 /* card */
-.P-card{margin-top:22px;width:100%;flex:1;display:flex;flex-direction:column;gap:8px;padding:22px 20px 24px;border-radius:18px;text-align:center;
-  background:linear-gradient(180deg,rgba(28,33,40,.9),rgba(18,21,26,.9));border:1px solid rgba(255,255,255,.07);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);
+.P-card{width:100%;display:flex;flex-direction:column;gap:10px;padding:30px 34px 32px;border-radius:22px;text-align:left;
+  background:linear-gradient(180deg,rgba(28,33,40,.92),rgba(18,21,26,.92));border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 30px 60px -40px rgba(0,0,0,.9);
   transition:border-color .4s,transform .5s cubic-bezier(.2,.7,.2,1)}
-.P-n{font:500 12.5px "Roboto Mono",monospace;color:#FF5A4E;letter-spacing:.04em}
-.P-card h3{font-size:18px;font-weight:700;letter-spacing:-.015em;line-height:1.25;color:#F2EEE6}
-.P-card p{font-size:14px;line-height:1.5;color:#A9A49A}
-.P-s:hover .P-card{border-color:rgba(255,90,78,.45);transform:translateY(-4px)}
+.P-n{font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E;letter-spacing:.04em}
+.P-card h3{font-size:clamp(22px,1.9vw,28px);font-weight:800;letter-spacing:-.025em;line-height:1.2;color:#F2EEE6}
+.P-card p{font-size:17px;line-height:1.6;color:#B4AFA5;max-width:34em}
+.P-s:hover .P-card{border-color:rgba(255,90,78,.45)}
 
 /* reveal */
 .P-card,.P-node{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.7,.2,1),border-color .4s}
 .P.in .P-card,.P.in .P-node{opacity:1;transform:none}
-.P.in .P-s:hover .P-card{transform:translateY(-4px)}
 .P.in .P-hex{background:linear-gradient(160deg,#FF5A4E,#A8241D)}
 .P.in .P-hex::after{background:linear-gradient(160deg,#3A1513,#1A0F10)}
 .P.in .P-node svg{stroke:#fff}
 .P.in .P-line{transform:none}
-.P.live .P-dot{animation:P-run 5s linear infinite}
+.P.live .P-dot{animation:P-runv 5s linear infinite}
 .P.live .P-ping{animation:P-ping 5s cubic-bezier(.2,.7,.2,1) infinite}
-@keyframes P-run{0%{left:0;opacity:0}2%{opacity:1}17%{opacity:1}19%{left:100%;opacity:0}100%{left:100%;opacity:0}}
+@keyframes P-runv{0%{top:0;opacity:0}2%{opacity:1}17%{opacity:1}19%{top:100%;opacity:0}100%{top:100%;opacity:0}}
 @keyframes P-ping{0%{transform:scale(.7);opacity:.9}14%{transform:scale(1.25);opacity:0}100%{opacity:0}}
 
 /* CTA */
@@ -78,26 +78,19 @@ CSS = """
 .P-cta:hover{background:#B92A22}.P-cta:hover i{transform:translateX(3px)}
 .P-cta:focus-visible{outline:3px solid #fff;outline-offset:4px}
 
-/* tablet: 5 narrow columns get tight, keep text smaller */
-@media (max-width:1180px){.P-card{padding:18px 14px 20px}.P-card h3{font-size:16px}.P-card p{font-size:13px}}
-
-/* mobile: vertical timeline */
-@media (max-width:860px){
-.P{padding:68px 16px!important;--g:12px}
-.P-head{flex-direction:column;align-items:flex-start;gap:14px;padding:0 4px;margin-bottom:36px}
-.P-head p{text-align:left;font-size:16px}
-.P-steps{grid-template-columns:1fr!important;gap:var(--g)}
-.P-s{display:grid;grid-template-columns:56px minmax(0,1fr);column-gap:14px;align-items:start}
-.P-node{width:56px;height:56px;margin-top:10px}
-.P-node svg{width:22px;height:22px}
-.P-s:not(:last-child)::before{top:72px;left:27px;width:2px;height:calc(100% + var(--g) - 68px)}
-.P-line{top:72px;left:27px;width:2px;height:calc(100% + var(--g) - 68px);transform:scaleY(0);transform-origin:top;background:linear-gradient(180deg,#D2332A,#FF5A4E)}
-.P.in .P-line{transform:none}
-.P-dot{left:-4px;top:0;margin:0 0 0 0}
-.P.live .P-dot{animation-name:P-runv}
-@keyframes P-runv{0%{top:0;opacity:0}2%{opacity:1}17%{opacity:1}19%{top:100%;opacity:0}100%{top:100%;opacity:0}}
-.P-card{margin-top:0;text-align:left;padding:16px 16px 18px;gap:5px;border-radius:16px}
-.P-card h3{font-size:17px}.P-card p{font-size:14px}
+.P-mob{display:none!important}
+/* mobile */
+@media (max-width:980px){
+.P-mob{display:flex!important}.P-head .P-cta{display:none!important}
+.P{padding:68px 16px!important;--g:14px}
+.P-wrap{grid-template-columns:1fr!important;gap:36px}
+.P-wrap .P-head{position:static;gap:14px;padding:0 4px}
+.P-wrap .P-head p{font-size:16px}
+.P-s{grid-template-columns:56px minmax(0,1fr);column-gap:12px}
+.P-node{width:56px;height:56px;margin-top:12px}.P-node svg{width:22px;height:22px}
+.P-s:not(:last-child)::before,.P-line{top:76px;left:27px;height:calc(100% + var(--g) - 70px)}
+.P-card{padding:22px 20px 24px;gap:8px;border-radius:18px}
+.P-card h3{font-size:21px}.P-card p{font-size:16px}
 .P-end{margin-top:32px}
 .P-cta{width:100%;justify-content:space-between}
 }
@@ -114,9 +107,9 @@ for i, (t, d, ic) in enumerate(STEPS):
 
 HTML = f"""<section class="P" id="process" aria-labelledby="P-title">
 <div class="P-floor" aria-hidden="true"></div><div class="P-glow" aria-hidden="true"></div>
-<header class="P-head"><h2 id="P-title">How it works.</h2><p>Five clear steps, from your first message to a finished report.</p></header>
-<ol class="P-steps">{''.join(lis)}</ol>
-<div class="P-end"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a></div>
+<div class="P-wrap"><header class="P-head"><h2 id="P-title">How it works.</h2><p>Five clear steps, from your first message to a finished report.</p><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a></header>
+<ol class="P-steps">{''.join(lis)}</ol></div>
+<div class="P-end P-mob"><a class="P-cta" href="{CONTACT}">Submit your case <i>{ARROW}</i></a></div>
 </section>"""
 
 JS = """
