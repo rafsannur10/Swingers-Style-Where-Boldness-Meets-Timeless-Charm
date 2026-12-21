@@ -230,12 +230,12 @@ C3_CSS = """
 .P h2{font-size:clamp(40px,4.6vw,72px)}.P h2 span{display:inline}.P-red{color:var(--ink)}
 .P-head p{margin:0;max-width:22em;font-size:17px;line-height:1.6;color:rgba(255,255,255,.85)}
 .P-wall{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2vw,28px)}
-.P-tile{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;width:100%;height:100%;padding:14px;border:0;background:#fff;border-radius:6px;cursor:zoom-in;text-align:left;box-shadow:0 30px 50px -32px rgba(14,27,44,.55);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.P-tile{position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:20px;align-items:center;width:100%;height:100%;padding:14px;border:0;background:#fff;border-radius:6px;cursor:zoom-in;text-align:left;box-shadow:0 30px 50px -32px rgba(14,27,44,.55);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .P-tile::before{content:"";position:absolute;left:50%;top:-7px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#C9D0DA 55%,#8E99A8);box-shadow:0 2px 4px rgba(0,0,0,.3)}
 .P-tile:hover{transform:translateY(-6px) rotate(-.6deg)}
 .P-tile:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
-.P-pic{position:relative;display:block;aspect-ratio:4/3;background:#EEF1F5;border-radius:3px;overflow:hidden}
-.P-pic img{position:absolute;inset:6%;width:88%!important;height:88%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(14,27,44,.25))}
+.P-pic{position:relative;display:block;aspect-ratio:4/3.3;background:#EEF1F5;border-radius:3px;overflow:hidden}
+.P-pic img{position:absolute;inset:3%;width:94%!important;height:94%!important;max-width:none!important;object-fit:contain;filter:drop-shadow(0 8px 14px rgba(14,27,44,.25))}
 .P-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 8px 0 0}
 .P-cap b{display:block;font-size:clamp(16px,1.4vw,20px);line-height:1.25;font-weight:800;letter-spacing:-.01em}
 .P-cap small{display:block;margin-top:3px;font-size:13px;color:var(--mute)}
@@ -247,12 +247,12 @@ C3_CSS = """
 .P-head{flex-direction:column;align-items:flex-start;gap:12px}
 .P-head p{font-size:16px}
 .P-wall{grid-template-columns:1fr!important;gap:12px}
-.P-tile{grid-template-columns:112px 1fr!important;gap:14px;align-items:center;padding:10px;border-radius:14px}
+.P-tile{grid-template-columns:1fr!important;gap:14px;align-items:center;padding:10px;border-radius:14px}
 .P-tile::before{display:none}
 .P-tile:hover{transform:none}
-.P-pic{aspect-ratio:4/3.2;border-radius:8px}
-.P-cap{padding:0 4px 0 0}
-.P-cap b{font-size:15.5px}
+.P-pic{aspect-ratio:4/3.3;border-radius:10px}
+.P-cap{padding:2px 6px 6px}
+.P-cap b{font-size:17px}
 }
 """
 tiles = ''.join(f'<li data-rv="{150+k*90}"><button class="P-tile" type="button" data-open="{k}" aria-label="View {n} full size"><span class="P-pic"><img src="{s}" alt="{n}" loading="lazy" decoding="async"></span><span class="P-cap"><span><b>{n}</b><small>{d}</small></span><span class="P-chev">{ZOOM}</span></span></button></li>' for k, (s, n, t, d) in enumerate(CERTS))
