@@ -1,0 +1,176 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.ma{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.ma *,.ma *::before,.ma *::after{box-sizing:border-box}
+.ma h1,.ma p,.ma ul,.ma li{margin:0;padding:0}.ma ul{list-style:none!important}.ma li::marker{content:none}
+.ma a{text-decoration:none!important}
+.ma-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.ma-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.ma.gl .ma-stage{opacity:1}
+.ma-stage canvas{display:block;width:100%!important;height:100%!important}
+.ma-labels{position:absolute!important;inset:0;pointer-events:none}
+.ma-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.ma-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.ma-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.ma-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:ma-pulse 2s ease-in-out infinite}
+@keyframes ma-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.ma h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.ma-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.ma-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.ma.in .ma-ln>span{transform:none}
+.ma-ln .ma-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ma-ln .ma-r{color:#FF5A4E}
+.ma-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.ma-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.ma-cta,.ma-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.ma-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.ma-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.ma-cta:hover{background:#B92A22}.ma-cta:hover i{transform:translateX(3px)}
+.ma-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.ma-ghost:hover{border-color:#F2EEE6}
+.ma-cta svg,.ma-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ma a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.ma-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.ma.in .ma-fade{opacity:1;transform:none}
+.ma-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.ma-tag.on{opacity:1}
+.ma-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.ma-tag.r{border-color:rgba(255,90,78,.5)}.ma-tag.r::before{background:#FF5A4E}
+.ma-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.ma-tag.a::before{background:#F2A93B}
+.ma-tag.g{border-color:rgba(63,203,126,.55);color:#9BE8BE}.ma-tag.g::before{background:#3FCB7E}
+
+.ma-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.93) 33%,rgba(15,18,22,.3) 55%,transparent 68%),linear-gradient(0deg,#0F1216 0,transparent 16%)}
+.ma-txt{max-width:660px}
+.ma-ic{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ma .ma-trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:38px}
+.ma-trust li{display:flex;align-items:center;gap:12px}
+.ma-trust .ma-ic{flex:none;width:40px;height:44px;padding:11px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(255,90,78,.14);color:#FF5A4E}
+.ma-trust b{display:block;font-size:15px;font-weight:800;color:#F2EEE6}.ma-trust span{font-size:13.5px;color:#8F8A81;line-height:1.35}
+.ma-disc{position:absolute;right:0;bottom:-56px;max-width:30em;text-align:right;font:500 11.5px "Roboto Mono",monospace;color:#6E747C}
+@media (max-width:1200px){.ma-disc{display:none}}
+@media (max-width:860px){.ma .ma-tag.amt{display:none}.ma-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 64%,rgba(15,18,22,.2) 72%,transparent 78%)}.ma{padding-bottom:440px!important}
+.ma .ma-trust{display:grid;gap:12px;margin-top:30px}.ma-trust .ma-ic{width:36px;height:40px;padding:10px}}
+
+@media (max-width:860px){
+.ma{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.ma h1{font-size:46px}
+.ma-lead{font-size:16.5px}
+.ma-btns{flex-direction:column}.ma-cta,.ma-ghost{width:100%;justify-content:space-between}.ma-ghost{justify-content:center}
+.ma-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.ma *{transition:none!important;animation:none!important}.ma-ln>span,.ma-fade{transform:none;opacity:1}}
+</style>
+<section class="ma" id="home-hero" aria-labelledby="ma-title">
+<div class="ma-floor" aria-hidden="true"></div>
+<div class="ma-stage" aria-hidden="true"></div><div class="ma-shade" aria-hidden="true"></div>
+<div class="ma-in"><div class="ma-txt"><span class="ma-kick">Crypto fraud investigators, Los Angeles</span><h1 id="ma-title"><span class="ma-ln"><span style="transition-delay:0.15s">Follow the money.</span></span><span class="ma-ln"><span style="transition-delay:0.27s"><span class="ma-r">Across every</span></span></span><span class="ma-ln"><span style="transition-delay:0.39s"><span class="ma-o">blockchain.</span></span></span></h1><p class="ma-lead ma-fade">We trace stolen cryptocurrency through wallets, mixers and bridges, identify the exchanges that received it, and give you a forensic report for the police, IC3 and your attorney.</p><div class="ma-btns ma-fade"><a class="ma-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="ma-ghost" href="tel:+19342013499"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (934) 201-3499</a></div><ul class="ma-trust ma-fade"><li><svg class="ma-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><span><b>BBB A+ accredited</b>Since 2019</span></li><li><svg class="ma-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg><span><b>No seed phrase needed</b>Public data only</span></li><li><svg class="ma-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>Written quote first</b>Before any work</span></li></ul></div><p class="ma-disc ma-fade">Illustrative trace. Recovery depends on exchanges and law enforcement. We never promise it.</p></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.ma'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stage = root.querySelector('.ma-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'ma-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .5, .5, .34); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'ma-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+const hGeo = (n, d) => { const g = new THREE.CylinderGeometry(n, n, n * (d || .42), 6, 1); g.rotateX(Math.PI / 2); return g; };
+const mat = (c, e, ei) => new THREE.MeshPhysicalMaterial({ color:c || 0x1a1f27, metalness:.38, roughness:.46, clearcoat:.4, clearcoatRoughness:.45, emissive:e || 0, emissiveIntensity:ei || 0 });
+const mkTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  const r = { g:c.getContext('2d'), t, draw:(...a) => { r.g.clearRect(0, 0, w, h); draw(r.g, ...a); t.needsUpdate = true; } }; return r; };
+const COL = { r:0xff4b3e, a:0xF2A93B, g:0x3FCB7E, b:0x7FB2FF, n:0x8D97A5 };
+const addDust = () => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 44, (rnd() - .5) * 28, -4 - rnd() * 16); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  const d = new THREE.Points(g, new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(d); return d; };
+const lights = () => { scene.add(new THREE.AmbientLight(0xffffff, .5)); const k = new THREE.DirectionalLight(0xffffff, 1.05); k.position.set(-6, 8, 12); scene.add(k);
+  const r = new THREE.DirectionalLight(0x7FB2FF, .55); r.position.set(8, -4, -8); scene.add(r); };
+let base = { cz:17, x:0, y:0, s:1 };
+const stdLayout = (w, h, o) => { if (w < 861) { const cz = 18, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h; base = { cz, x:o.mx || 0, y:(h / 2 - (h - o.above)) * upp, s:Math.min(o.smax || .75, o.px * upp / o.rad) }; }
+  else base = { cz:17, x:w < 1200 ? o.x - .5 : o.x, y:o.y || 0, s:w < 1200 ? o.s * .88 : o.s }; };
+const stdCam = () => { camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0); };
+const drawTube = (geo, k) => geo.setDrawRange(0, Math.floor(geo.index.count * Math.min(Math.max(k, 0), 1) / 3) * 3);
+const WP = new THREE.Vector3();
+
+scene.fog = new THREE.Fog(0x0F1216, 18, 46); lights();
+const G = new THREE.Group(); scene.add(G); const GL = new THREE.Group(); G.add(GL);
+const R = 4, D2R = Math.PI / 180;
+const ll = (lat, lon, r) => { const p = (90 - lat) * D2R, t = (lon + 180) * D2R; return new THREE.Vector3(-r * Math.sin(p) * Math.cos(t), r * Math.cos(p), r * Math.sin(p) * Math.sin(t)); };
+const land = [], sea = []; const N = 5200;
+for (let i = 0; i < N; i++) { const y = 1 - i / (N - 1) * 2, rr = Math.sqrt(1 - y * y), th = i * 2.399963; const x = Math.cos(th) * rr, z = Math.sin(th) * rr;
+  const lat = Math.asin(y) / D2R, lon = Math.atan2(z, -x) / D2R - 180;
+  const f = Math.sin(lon * D2R * 2.1 + 1) * Math.cos(lat * D2R * 2.6) + .65 * Math.sin(lat * D2R * 5.2 + lon * D2R * 1.4) + .35 * Math.cos(lon * D2R * 5 - lat * D2R * 3);
+  (f > .32 ? land : sea).push(x * R, y * R, z * R); }
+const pts = (a, c, s, o) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(a, 3)); return new THREE.Points(g, new THREE.PointsMaterial({ color:c, size:s, transparent:true, opacity:o })); };
+GL.add(pts(land, 0x7b8693, .065, .95), pts(sea, 0x2a313a, .04, .8));
+GL.add(new THREE.Mesh(new THREE.SphereGeometry(R * .985, 64, 48), new THREE.MeshBasicMaterial({ color:0x0F1216 })));
+const atm = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.16, blending:THREE.AdditiveBlending, depthWrite:false })); atm.scale.setScalar(R * 3.1); G.add(atm);
+[0, 1].forEach(k => { const m = new THREE.Mesh(new THREE.TorusGeometry(R * (1.18 + k * .1), .01, 6, 200), new THREE.MeshBasicMaterial({ color:0x2c333c, transparent:true, opacity:.8 })); m.rotation.set(Math.PI / 2 + .35, 0, k * .5); G.add(m); });
+const ROUTE = [['Your wallet', 'b', 30, -150], ['Scam address', 'r', 50, -123], ['Hop 1', 'n', 16, -106], ['Mixer detected', 'a', 44, -86], ['Bridge', 'n', 8, -63], ['Exchange identified', 'g', 36, -38]];
+const nodes = ROUTE.map(([n, c, la, lo]) => { const p = ll(la, lo, R * 1.01); const g = new THREE.Group(); g.position.copy(p); g.lookAt(p.clone().multiplyScalar(2));
+  const m = new THREE.Mesh(hGeo(.24, .6), mat(0x1a1f27, COL[c], .9)); const ring = new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([...Array(6)].map((_, i) => new THREE.Vector3(Math.sin(i * Math.PI / 3) * .42, -Math.cos(i * Math.PI / 3) * .42, 0))), new THREE.LineBasicMaterial({ color:COL[c], transparent:true, opacity:0 }));
+  const tg = tag(n, c === 'n' ? '' : c === 'b' ? '' : c); tg.position.set(0, 0, .55); g.add(m, ring, tg); g.scale.setScalar(.0001); GL.add(g); return { g, ring, el:tg.element }; });
+const arcs = [];
+for (let i = 0; i < ROUTE.length - 1; i++) { const a = nodes[i].g.position, b = nodes[i + 1].g.position; const mid = a.clone().add(b).multiplyScalar(.5); mid.setLength(R + a.distanceTo(b) * .42);
+  const cv = new THREE.QuadraticBezierCurve3(a, mid, b); const geo = new THREE.TubeGeometry(cv, 64, .03, 6, false); geo.setDrawRange(0, 0);
+  GL.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color:COL[ROUTE[i + 1][1]], toneMapped:false })));
+  const cm = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xffffff, transparent:true, opacity:0, blending:THREE.AdditiveBlending, depthWrite:false })); cm.scale.setScalar(.5); GL.add(cm);
+  arcs.push({ cv, geo, cm }); }
+const dust = addDust();
+const layout = (w, h) => { stdLayout(w, h, { x:5.6, y:0, s:.92, above:240, px:135, rad:4.6, smax:.7 }); G.scale.setScalar(base.s); };
+const T0 = 1, STEP = 1.25;
+const tick = t => {
+  GL.rotation.set(.32, Math.sin(t * .12) * .2 + sx * .25, 0);
+  nodes.forEach((n, i) => { const at = i === 0 ? .6 : T0 + (i - 1) * STEP + 1.05; const k = ease((t - at) / .5); n.g.scale.setScalar(Math.max(k, .0001));
+    const u = ((t - at) * .7) % 1; n.ring.scale.setScalar(1 + u * 1.6); n.ring.material.opacity = k * (1 - u) * .9;
+    n.g.getWorldPosition(WP); n.el.classList.toggle('on', k > .5 && WP.z - G.position.z > -.5); });
+  arcs.forEach((a, i) => { const s = T0 + i * STEP, k = (t - s) / 1.05; drawTube(a.geo, ease(k));
+    if (k > 0 && k < 1) { a.cm.position.copy(a.cv.getPoint(ease(k))); a.cm.material.opacity = 1; }
+    else if (k >= 1) { const u = ((t - s) * .35 + i * .2) % 1; a.cm.position.copy(a.cv.getPoint(u)); a.cm.material.opacity = Math.sin(u * Math.PI) * .9; } else a.cm.material.opacity = 0; });
+  atm.material.opacity = .13 + Math.sin(t * 1.3) * .03; dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(-sy * .12, sx * .2, 0); stdCam();
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->

@@ -1,0 +1,175 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.md{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;contain:paint;isolation:isolate;min-height:min(100svh,960px);display:flex;align-items:center;padding:clamp(136px,11vw,164px) max(20px,8%) clamp(96px,8vw,120px);
+  font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216}
+.md *,.md *::before,.md *::after{box-sizing:border-box}
+.md h1,.md p,.md ul,.md li{margin:0;padding:0}.md ul{list-style:none!important}.md li::marker{content:none}
+.md a{text-decoration:none!important}
+.md-floor{position:absolute;left:-30%;right:-30%;top:-10%;bottom:-40%;z-index:-3;pointer-events:none;
+  background-image:linear-gradient(rgba(150,165,185,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(150,165,185,.10) 1px,transparent 1px);
+  background-size:96px 96px;transform:perspective(1100px) rotateX(38deg);transform-origin:50% 0;mask-image:linear-gradient(180deg,transparent,#000 15%,#000 75%,transparent)}
+.md-stage{position:absolute;inset:0;z-index:-2;opacity:0;transition:opacity 1.4s ease}
+.md.gl .md-stage{opacity:1}
+.md-stage canvas{display:block;width:100%!important;height:100%!important}
+.md-labels{position:absolute!important;inset:0;pointer-events:none}
+.md-shade{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.md-in{position:relative;width:100%;max-width:1320px;margin:0 auto}
+.md-kick{display:inline-flex;align-items:center;gap:10px;margin-bottom:26px;font:500 13.5px "Roboto Mono",monospace;color:#FF5A4E}
+.md-kick::before{content:"";width:8px;height:8px;border-radius:50%;background:#FF5A4E;box-shadow:0 0 0 4px rgba(255,90,78,.2);animation:md-pulse 2s ease-in-out infinite}
+@keyframes md-pulse{50%{box-shadow:0 0 0 8px rgba(255,90,78,0)}}
+.md h1{font-weight:800;font-size:clamp(48px,6vw,96px);line-height:.92;letter-spacing:-.055em;color:#F2EEE6}
+.md-ln{display:block;overflow:hidden;padding-bottom:.07em;margin-bottom:-.07em}
+.md-ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s cubic-bezier(.2,.8,.15,1)}
+.md.in .md-ln>span{transform:none}
+.md-ln .md-o{background:linear-gradient(180deg,#F2EEE6 0%,rgba(242,238,230,.28) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.md-ln .md-r{color:#FF5A4E}
+.md-lead{margin-top:26px!important;color:#B9B4AA;font-size:18.5px;line-height:1.6;max-width:32em}
+.md-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.md-cta,.md-ghost{display:inline-flex;align-items:center;gap:12px;height:58px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:background-color .25s,border-color .25s}
+.md-cta{padding:0 8px 0 28px;background:#D2332A;color:#fff!important;box-shadow:0 20px 40px -18px rgba(210,51,42,.85)}
+.md-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.md-cta:hover{background:#B92A22}.md-cta:hover i{transform:translateX(3px)}
+.md-ghost{padding:0 24px 0 20px;color:#F2EEE6!important;border:1px solid rgba(255,255,255,.22);background:rgba(15,18,22,.4);backdrop-filter:blur(6px)}.md-ghost:hover{border-color:#F2EEE6}
+.md-cta svg,.md-ghost svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.md a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.md-fade{opacity:0;transform:translateY(16px);transition:opacity .9s ease .55s,transform 1s cubic-bezier(.2,.7,.2,1) .55s}
+.md.in .md-fade{opacity:1;transform:none}
+.md-tag{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border-radius:999px;background:rgba(15,18,22,.82);border:1px solid rgba(255,255,255,.14);
+  font:500 11.5px "Roboto Mono",monospace;color:#D9D4CB;white-space:nowrap;transform:translateY(-30px);opacity:0;transition:opacity .6s ease;backdrop-filter:blur(4px)}
+.md-tag.on{opacity:1}
+.md-tag::before{content:"";width:6px;height:6px;border-radius:50%;background:#8D97A5}
+.md-tag.r{border-color:rgba(255,90,78,.5)}.md-tag.r::before{background:#FF5A4E}
+.md-tag.a{border-color:rgba(242,169,59,.6);color:#F7C77A}.md-tag.a::before{background:#F2A93B}
+.md-tag.g{border-color:rgba(63,203,126,.55);color:#9BE8BE}.md-tag.g::before{background:#3FCB7E}
+
+.md-shade{background:linear-gradient(90deg,#0F1216 0%,rgba(15,18,22,.93) 33%,rgba(15,18,22,.3) 55%,transparent 68%),linear-gradient(0deg,#0F1216 0,transparent 16%)}
+.md-txt{max-width:660px}
+.md-ic{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.md .md-trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:38px}
+.md-trust li{display:flex;align-items:center;gap:12px}
+.md-trust .md-ic{flex:none;width:40px;height:44px;padding:11px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:rgba(255,90,78,.14);color:#FF5A4E}
+.md-trust b{display:block;font-size:15px;font-weight:800;color:#F2EEE6}.md-trust span{font-size:13.5px;color:#8F8A81;line-height:1.35}
+.md-disc{position:absolute;right:0;bottom:-56px;max-width:30em;text-align:right;font:500 11.5px "Roboto Mono",monospace;color:#6E747C}
+@media (max-width:1200px){.md-disc{display:none}}
+@media (max-width:860px){.md .md-tag.amt{display:none}.md-shade{background:linear-gradient(180deg,#0F1216 0%,rgba(15,18,22,.95) 64%,rgba(15,18,22,.2) 72%,transparent 78%)}.md{padding-bottom:440px!important}
+.md .md-trust{display:grid;gap:12px;margin-top:30px}.md-trust .md-ic{width:36px;height:40px;padding:10px}}
+
+@media (max-width:860px){
+.md{min-height:0;flex-direction:column;align-items:stretch;padding:104px 16px 440px!important}
+.md h1{font-size:46px}
+.md-lead{font-size:16.5px}
+.md-btns{flex-direction:column}.md-cta,.md-ghost{width:100%;justify-content:space-between}.md-ghost{justify-content:center}
+.md-tag{font-size:10.5px;padding:5px 9px}
+}
+@media (prefers-reduced-motion:reduce){.md *{transition:none!important;animation:none!important}.md-ln>span,.md-fade{transform:none;opacity:1}}
+</style>
+<section class="md" id="home-hero" aria-labelledby="md-title">
+<div class="md-floor" aria-hidden="true"></div>
+<div class="md-stage" aria-hidden="true"></div><div class="md-shade" aria-hidden="true"></div>
+<div class="md-in"><div class="md-txt"><span class="md-kick">Crypto fraud investigators, Los Angeles</span><h1 id="md-title"><span class="md-ln"><span style="transition-delay:0.15s">We find the path</span></span><span class="md-ln"><span style="transition-delay:0.27s"><span class="md-r">through</span></span></span><span class="md-ln"><span style="transition-delay:0.39s"><span class="md-o">the noise.</span></span></span></h1><p class="md-lead md-fade">We trace stolen cryptocurrency through wallets, mixers and bridges, identify the exchanges that received it, and give you a forensic report for the police, IC3 and your attorney.</p><div class="md-btns md-fade"><a class="md-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="md-ghost" href="tel:+19342013499"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 6.1 6.1l1.4-2.3L20 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call +1 (934) 201-3499</a></div><ul class="md-trust md-fade"><li><svg class="md-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.3 7.5 9.5 4.3-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><span><b>BBB A+ accredited</b>Since 2019</span></li><li><svg class="md-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5M12 14.5v2.5"/></svg><span><b>No seed phrase needed</b>Public data only</span></li><li><svg class="md-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>Written quote first</b>Before any work</span></li></ul></div><p class="md-disc md-fade">Illustrative trace. Recovery depends on exchanges and law enforcement. We never promise it.</p></div>
+</section>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
+
+const root = document.querySelector('.md'); if (root) {
+requestAnimationFrame(() => root.classList.add('in'));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const stage = root.querySelector('.md-stage');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ antialias:true, powerPreference:'high-performance' }); } catch (e) { renderer = null; }
+if (renderer) {
+const isMob = () => root.clientWidth < 861;
+renderer.setPixelRatio(Math.min(devicePixelRatio, isMob() ? 1.6 : 2));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+stage.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0F1216);
+const camera = new THREE.PerspectiveCamera(38, 1, .1, 300);
+const labels = new CSS2DRenderer(); labels.domElement.className = 'md-labels'; stage.appendChild(labels.domElement);
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .5, .5, .36); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dot = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  const gr = g.createRadialGradient(32, 32, 0, 32, 32, 32); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.35, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const tag = (text, cls) => { const el = document.createElement('div'); el.className = 'md-tag ' + (cls || ''); el.textContent = text; return new CSS2DObject(el); };
+let px = 0, py = 0, sx = 0, sy = 0;
+root.addEventListener('pointermove', e => { const r = root.getBoundingClientRect(); px = (e.clientX - r.left) / r.width - .5; py = (e.clientY - r.top) / r.height - .5; });
+const ease = x => 1 - Math.pow(1 - Math.min(Math.max(x, 0), 1), 3);
+
+const hGeo = (n, d) => { const g = new THREE.CylinderGeometry(n, n, n * (d || .42), 6, 1); g.rotateX(Math.PI / 2); return g; };
+const mat = (c, e, ei) => new THREE.MeshPhysicalMaterial({ color:c || 0x1a1f27, metalness:.38, roughness:.46, clearcoat:.4, clearcoatRoughness:.45, emissive:e || 0, emissiveIntensity:ei || 0 });
+const mkTex = (w, h, draw) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4;
+  const r = { g:c.getContext('2d'), t, draw:(...a) => { r.g.clearRect(0, 0, w, h); draw(r.g, ...a); t.needsUpdate = true; } }; return r; };
+const COL = { r:0xff4b3e, a:0xF2A93B, g:0x3FCB7E, b:0x7FB2FF, n:0x8D97A5 };
+const addDust = () => { const g = new THREE.BufferGeometry(), p = []; for (let i = 0; i < 420; i++) p.push((rnd() - .5) * 44, (rnd() - .5) * 28, -4 - rnd() * 16); g.setAttribute('position', new THREE.Float32BufferAttribute(p, 3));
+  const d = new THREE.Points(g, new THREE.PointsMaterial({ color:0x6b7684, size:.05, transparent:true, opacity:.7 })); scene.add(d); return d; };
+const lights = () => { scene.add(new THREE.AmbientLight(0xffffff, .5)); const k = new THREE.DirectionalLight(0xffffff, 1.05); k.position.set(-6, 8, 12); scene.add(k);
+  const r = new THREE.DirectionalLight(0x7FB2FF, .55); r.position.set(8, -4, -8); scene.add(r); };
+let base = { cz:17, x:0, y:0, s:1 };
+const stdLayout = (w, h, o) => { if (w < 861) { const cz = 18, upp = 2 * cz * Math.tan(19 * Math.PI / 180) / h; base = { cz, x:o.mx || 0, y:(h / 2 - (h - o.above)) * upp, s:Math.min(o.smax || .75, o.px * upp / o.rad) }; }
+  else base = { cz:17, x:w < 1200 ? o.x - .5 : o.x, y:o.y || 0, s:w < 1200 ? o.s * .88 : o.s }; };
+const stdCam = () => { camera.position.set(sx * 1.6, -sy * .9, base.cz); camera.lookAt(base.x * .35, 0, 0); };
+const drawTube = (geo, k) => geo.setDrawRange(0, Math.floor(geo.index.count * Math.min(Math.max(k, 0), 1) / 3) * 3);
+const WP = new THREE.Vector3();
+
+scene.fog = new THREE.Fog(0x0F1216, 18, 46); lights();
+const G = new THREE.Group(); scene.add(G);
+const NP = 2400, pos = new Float32Array(NP * 3), col = new Float32Array(NP * 3), P = [];
+for (let i = 0; i < NP; i++) { const p = new THREE.Vector3((rnd() - .5) * 16, (rnd() - .5) * 9, (rnd() - .5) * 3.5); P.push(p); pos.set([p.x, p.y, p.z], i * 3); }
+const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3)); pg.setAttribute('color', new THREE.BufferAttribute(col, 3));
+G.add(new THREE.Points(pg, new THREE.PointsMaterial({ size:.11, map:dot, vertexColors:true, transparent:true, depthWrite:false, blending:THREE.AdditiveBlending })));
+const lp = []; for (let i = 0; i < 900; i++) { const a = P[Math.floor(rnd() * NP)]; let b = null, bd = 9; for (let k = 0; k < 14; k++) { const c = P[Math.floor(rnd() * NP)], d = a.distanceTo(c); if (d < bd && d > .1) { bd = d; b = c; } } if (b && bd < 1.6) lp.push(a.x, a.y, a.z, b.x, b.y, b.z); }
+const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(lp, 3));
+G.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color:0x55606e, transparent:true, opacity:.16 })));
+const TP = [[-7, -1.2], [-5, 1.6], [-2.8, .4], [-.8, 2.4], [1.2, .2], [3, -2], [5, -.4], [7, 1.4]].map(([x, y], i) => new THREE.Vector3(x, y, (i % 2 ? .6 : -.4)));
+const cv = new THREE.CatmullRomCurve3(TP, false, 'centripetal');
+const tube = new THREE.Mesh(new THREE.TubeGeometry(cv, 300, .05, 8, false), new THREE.MeshBasicMaterial({ color:0xff5a4e, toneMapped:false })); G.add(tube);
+const LBL = [[0, 'Your wallet', ''], [1, 'Scam address', 'r'], [3, 'Hop 2', ''], [5, 'Mixer detected', 'a'], [7, 'Exchange identified', 'g']];
+const marks = LBL.map(([i, n, c]) => { const g = new THREE.Group(); g.position.copy(TP[i]); const m = new THREE.Mesh(hGeo(.26, .5), mat(0x1a1f27, c === 'g' ? COL.g : c === 'a' ? COL.a : COL.r, .9));
+  const o = tag(n, c); o.position.set(0, .62, 0); g.add(m, o); g.scale.setScalar(.0001); G.add(g); return { g, el:o.element, u:i / (TP.length - 1) }; });
+const LENS = new THREE.Group(); G.add(LENS);
+const lr = 2.1;
+LENS.add(new THREE.Mesh(new THREE.TorusGeometry(lr, .045, 8, 120), new THREE.MeshBasicMaterial({ color:0xff5a4e, toneMapped:false })));
+LENS.add(new THREE.Mesh(new THREE.TorusGeometry(lr + .28, .012, 6, 120), new THREE.MeshBasicMaterial({ color:0xF2EEE6, transparent:true, opacity:.35 })));
+const ticks = []; for (let i = 0; i < 4; i++) { const a = i * Math.PI / 2; ticks.push(Math.cos(a) * (lr + .1), Math.sin(a) * (lr + .1), 0, Math.cos(a) * (lr + .55), Math.sin(a) * (lr + .55), 0); }
+const tg = new THREE.BufferGeometry(); tg.setAttribute('position', new THREE.Float32BufferAttribute(ticks, 3)); LENS.add(new THREE.LineSegments(tg, new THREE.LineBasicMaterial({ color:0xF2EEE6 })));
+const glass = new THREE.Sprite(new THREE.SpriteMaterial({ map:dot, color:0xff5a4e, transparent:true, opacity:.14, blending:THREE.AdditiveBlending, depthWrite:false })); glass.scale.setScalar(lr * 2.6); LENS.add(glass);
+const dust = addDust();
+const gray = new THREE.Color(0x3a434e), hiW = new THREE.Color(0xF2EEE6), hiR = new THREE.Color(0xff5a4e), tmp = new THREE.Color();
+const layout = (w, h) => { stdLayout(w, h, { x:6, y:0, s:.56, above:235, px:150, rad:8.6, smax:.55 }); G.scale.setScalar(base.s); };
+const CYC = 13; let rev = 0, lastC = -1;
+const tick = t => {
+  const c = Math.floor(t / CYC), u = Math.min(((t % CYC) / CYC) * 1.15, 1); if (c !== lastC) { lastC = c; rev = 0; }
+  const lu = ease(u * 1.02); const lp = cv.getPointAt(Math.min(lu, 1)); LENS.position.set(lp.x, lp.y, 1.4); LENS.rotation.z = t * .4;
+  rev = Math.max(rev, lu); drawTube(tube.geometry, rev);
+  for (let i = 0; i < NP; i++) { const p = P[i], d = Math.hypot(p.x - lp.x, p.y - lp.y), k = Math.max(0, 1 - d / lr);
+    tmp.copy(gray).lerp(k > .55 ? hiR : hiW, Math.min(k * 1.6, 1)); col.set([tmp.r, tmp.g, tmp.b], i * 3); }
+  pg.attributes.color.needsUpdate = true;
+  marks.forEach(m => { const on = rev >= m.u - .01; m.g.scale.setScalar(on ? 1 : .0001); m.el.classList.toggle('on', on); });
+  glass.material.opacity = .12 + Math.sin(t * 3) * .03; dust.rotation.y = Math.sin(t * .05) * .08;
+  G.position.set(base.x, base.y, 0); G.rotation.set(-.08 - sy * .12, -.12 + sx * .3, 0); stdCam();
+};
+
+const size = () => { const w = stage.clientWidth, h = stage.clientHeight; renderer.setSize(w, h, false); composer.setSize(w, h); bloom.setSize(w, h); labels.setSize(w, h);
+  camera.aspect = w / h; camera.updateProjectionMatrix(); layout(w, h); };
+size(); addEventListener('resize', size);
+let visible = true; new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(root);
+const clock = new THREE.Clock();
+const frame = t => { sx += (px - sx) * .05; sy += (py - sy) * .05; tick(t); composer.render(); labels.render(scene, camera); };
+root.classList.add('gl');
+if (reduce) { frame(9); } else { const loop = () => { requestAnimationFrame(loop); if (visible) frame(clock.getElapsedTime()); }; loop(); }
+} }
+</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
