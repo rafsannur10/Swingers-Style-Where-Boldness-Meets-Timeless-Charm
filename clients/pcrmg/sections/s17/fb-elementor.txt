@@ -1,0 +1,112 @@
+<!-- ===== Elementor HTML block: paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Roboto+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+.fb{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;
+  box-sizing:border-box!important;position:relative;overflow:hidden;isolation:isolate;font-family:"Manrope",system-ui,sans-serif;color:#F2EEE6;background:#0F1216;-webkit-font-smoothing:antialiased}
+.fb *,.fb *::before,.fb *::after{box-sizing:border-box}
+.fb h2,.fb h3,.fb p,.fb ul,.fb li{margin:0;padding:0}.fb ul{list-style:none!important}.fb li::marker{content:none}
+.fb a{text-decoration:none!important;color:inherit}
+.fb button{all:unset;box-sizing:border-box;cursor:pointer}
+.fb a:focus-visible,.fb button:focus-visible,.fb summary:focus-visible{outline:2px solid #FF5A4E!important;outline-offset:3px;border-radius:6px}
+.fb svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fb-in{position:relative;max-width:1320px;margin:0 auto;padding:0 max(20px,4vw)}
+.fb-logo{display:inline-flex}.fb-logo img{display:block;height:56px!important;width:auto!important;max-width:240px!important}
+.fb-k{display:block;margin:0 0 18px;font:500 12px/1 "Roboto Mono",monospace;letter-spacing:.04em;color:#8F8A81}
+.fb .fb-ls a{display:inline-block;padding:7px 0;font-size:15px;font-weight:600;color:#C9C4BA;transition:color .2s,transform .25s cubic-bezier(.2,.7,.2,1)}
+.fb .fb-ls a:hover{color:#fff;transform:translateX(4px)}
+.fb-cta{display:inline-flex;align-items:center;gap:12px;height:56px;padding:0 7px 0 24px;border-radius:999px;background:#D2332A;color:#fff!important;font-weight:700;font-size:16px;white-space:nowrap;box-shadow:0 16px 34px -16px rgba(210,51,42,.95);transition:background-color .25s}
+.fb-cta i{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.fb-cta svg{width:18px;height:18px}.fb-cta:hover{background:#B92A22}.fb-cta:hover i{transform:translateX(3px)}
+.fb-bbb{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);transition:border-color .25s,background-color .25s}
+.fb-bbb:hover{border-color:#D2332A;background:rgba(210,51,42,.08)}
+.fb-bbb b{flex:none;display:grid;place-items:center;width:44px;height:50px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#D2332A;color:#fff;font-size:15px;font-weight:800}
+.fb-bbb span{font-size:13.5px;line-height:1.45;color:#B4AFA5}.fb-bbb strong{display:block;white-space:nowrap;font-size:15px;color:#F2EEE6}
+.fb-ct{display:grid;gap:14px}
+.fb .fb-ct a,.fb-ct div{display:flex;align-items:flex-start;gap:12px;font-size:15px;line-height:1.5;font-weight:600;color:#E4DFD6}
+.fb-ct svg{flex:none;width:38px;height:38px;padding:10px;border-radius:50%;border:1px solid rgba(255,255,255,.16);color:#FF5A4E;transition:background-color .25s,color .25s,border-color .25s}
+.fb .fb-ct a:hover svg{background:#D2332A;border-color:#D2332A;color:#fff}
+.fb-ct small{display:block;font:500 11px/1.6 "Roboto Mono",monospace;color:#8F8A81}
+.fb-bot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding:24px 0;border-top:1px solid rgba(255,255,255,.1);font-size:13.5px;color:#8F8A81}
+.fb-legal{display:flex;flex-wrap:wrap;gap:6px 22px}.fb .fb-legal a{color:#B4AFA5;transition:color .2s}.fb .fb-legal a:hover{color:#fff}
+.fb-disc{padding:0 0 28px;font-size:12.5px;line-height:1.7;color:#7E7970;max-width:1040px}
+.fb-top{display:grid;place-items:center;width:48px;height:54px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#1C2128;color:#F2EEE6;transition:background-color .25s,transform .3s}
+.fb-top svg{width:20px;height:20px}.fb-top:hover{background:#D2332A;transform:translateY(-3px)}
+@media (prefers-reduced-motion:reduce){.fb *{transition:none!important;animation:none!important}}
+
+.fb-tick{position:relative;overflow:hidden;height:46px;display:flex;align-items:center;background-color:#D2332A;background-image:linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);background-size:18px 18px;background-position:center}
+.fb-tr{display:flex;align-items:center;gap:26px;width:max-content;padding-left:26px;animation:fb-mq 42s linear infinite;font:500 13px "Roboto Mono",monospace;color:#fff;white-space:nowrap}
+.fb-tr i{width:9px;height:10px;clip-path:polygon(50% 0,93.3% 25%,93.3% 75%,50% 100%,6.7% 75%,6.7% 25%);background:#fff;opacity:.85}
+.fb-tick:hover .fb-tr{animation-play-state:paused}
+@keyframes fb-mq{to{transform:translateX(-50%)}}
+.fb-cv{position:absolute;inset:46px 0 0;width:100%;height:calc(100% - 46px);z-index:-1;opacity:.75}
+.fb-main{display:grid;grid-template-columns:1.2fr 1fr;gap:48px clamp(40px,6vw,110px);padding:clamp(64px,7vw,100px) 0 clamp(48px,5vw,72px)}
+.fb-kk{margin:40px 0 10px}
+.fb .fb-big{display:inline-block;font-size:clamp(32px,4.3vw,64px);line-height:1;white-space:nowrap;font-weight:800;letter-spacing:-.045em;color:#F2EEE6;background:linear-gradient(90deg,#F2EEE6 50%,#FF5A4E 50%) 100% 0/200% 100% no-repeat;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;background-position:0 0;transition:background-position .6s cubic-bezier(.2,.7,.2,1)}
+.fb .fb-big:hover{background-position:-100% 0}
+.fb .fb-mail,.fb-addr{display:flex;align-items:center;gap:10px;margin-top:16px!important;font-size:17px;font-weight:600;color:#D9D4CB}
+.fb .fb-mail:hover{color:#fff}.fb-mail svg,.fb-addr svg{width:20px;height:20px;color:#FF5A4E}
+.fb-addr{margin-top:10px!important;color:#B4AFA5;font-weight:500}
+.fb-row{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin-top:36px}
+.fb-row .fb-bbb{padding:10px 16px 10px 10px}
+.fb-nav{display:grid;grid-template-columns:1fr 1.25fr .9fr;gap:32px;align-content:start;padding-top:8px}
+.fb-acc summary{display:flex;justify-content:space-between;align-items:center;list-style:none;cursor:default;pointer-events:none}
+.fb-acc summary::-webkit-details-marker{display:none}.fb-acc summary svg{display:none;width:20px;height:20px;transition:transform .3s}
+.fb-acc .fb-k{margin:0 0 14px}
+.fb-bot{position:relative}
+@media (max-width:1080px){.fb-main{grid-template-columns:1fr}}
+@media (max-width:640px){
+ .fb-nav{grid-template-columns:1fr;gap:0;border-top:1px solid rgba(255,255,255,.1)}
+ .fb-acc{border-bottom:1px solid rgba(255,255,255,.1)}
+ .fb-acc summary{pointer-events:auto;cursor:pointer;padding:20px 2px}.fb-acc summary svg{display:block;color:#8F8A81}.fb-acc[open] summary svg{transform:rotate(180deg)}
+ .fb-acc .fb-k{margin:0;font-size:13px;color:#F2EEE6}
+ .fb-acc .fb-ls{display:grid;grid-template-columns:1fr 1fr;column-gap:16px;padding:0 2px 18px}
+ .fb-row{flex-direction:column;align-items:stretch}.fb-row .fb-cta{justify-content:space-between}
+ .fb-bot{padding-right:64px}.fb-top{position:absolute;right:0;top:50%;margin-top:-27px}}
+</style>
+<footer class="fb" id="site-footer">
+<div class="fb-tick" aria-hidden="true"><div class="fb-tr"><span>Crypto tracing</span><i></i><span>Forensic reports</span><i></i><span>Exchange identification</span><i></i><span>Scam assessment</span><i></i><span>Law enforcement support</span><i></i><span>Private investigations</span><i></i><span>Background checks</span><i></i><span>Risk management</span><i></i><span>Crypto tracing</span><i></i><span>Forensic reports</span><i></i><span>Exchange identification</span><i></i><span>Scam assessment</span><i></i><span>Law enforcement support</span><i></i><span>Private investigations</span><i></i><span>Background checks</span><i></i><span>Risk management</span><i></i></div></div>
+<canvas class="fb-cv" aria-hidden="true"></canvas>
+<div class="fb-in">
+  <div class="fb-main">
+    <div class="fb-lead">
+      <a class="fb-logo" href="https://pcrmg.llc/home/" aria-label="PCRMG home"><img src="https://pcrmg.llc/wp-content/uploads/2026/12/a_clean_transparent_background_png_logo_graphic_de.png" alt="Premier Consulting &amp; Risk Management Group" width="220" height="56" loading="lazy" decoding="async"></a>
+      <span class="fb-k fb-kk">Talk to an investigator</span>
+      <a class="fb-big" href="tel:+13522195364">+1 (352) 219-5364</a>
+      <a class="fb-mail" href="mailto:support@pcrmg.llc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>support@pcrmg.llc</a>
+      <p class="fb-addr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Los Angeles, CA <span style="white-space:nowrap">90045-6726</span></p>
+      <div class="fb-row"><a class="fb-cta" href="https://pcrmg.llc/contact-crypto-scam-recovery/">Submit your case <i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a><a class="fb-bbb" href="https://www.bbb.org/us/ca/los-angeles/profile/investigator/premier-consulting-risk-management-group-llc-1216-1083734" target="_blank" rel="noopener"><b>A+</b><span><strong>BBB accredited since 2019</strong>Verify our rating on BBB.org</span></a></div>
+    </div>
+    <div class="fb-nav">
+      <details class="fb-acc"><summary><span class="fb-k">Company</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="fb-ls"><li><a href="https://pcrmg.llc/home/">Home</a></li><li><a href="https://pcrmg.llc/about-crypto-recovery-company/">About us</a></li><li><a href="https://pcrmg.llc/crypto-fraud-recovery-process/">Recovery process</a></li><li><a href="https://pcrmg.llc/crypto-scam-recovery-blog/">Blog</a></li><li><a href="https://pcrmg.llc/crypto-scam-recovery-faqs/">FAQ</a></li><li><a href="https://pcrmg.llc/contact-crypto-scam-recovery/">Contact</a></li></ul></details>
+      <details class="fb-acc"><summary><span class="fb-k">Services</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="fb-ls"><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Crypto tracing</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Forensic reports</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Exchange identification</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Scam assessment</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Law enforcement support</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Private investigations</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Background checks</a></li><li><a href="https://pcrmg.llc/cryptocurrency-scam-recovery-services/">Risk management</a></li></ul></details>
+      <details class="fb-acc"><summary><span class="fb-k">Legal</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><ul class="fb-ls"><li><a href="https://pcrmg.llc/privacy-policy/">Privacy policy</a></li><li><a href="https://pcrmg.llc/terms-and-conditions/">Terms and conditions</a></li><li><a href="https://pcrmg.llc/trust-pilot-review/">Reviews</a></li></ul></details>
+    </div>
+  </div>
+  <p class="fb-disc">PCRMG provides investigative, tracing and consulting services. We do not guarantee the recovery of funds: outcomes depend on the facts of each case and on action taken by exchanges, courts and law enforcement. We will never ask for your seed phrase or private keys. Be wary of anyone who promises guaranteed recovery for an upfront fee.</p>
+  <div class="fb-bot"><span>&copy; <span data-year>2026</span> Premier Consulting &amp; Risk Management Group, LLC. All rights reserved.</span><a class="fb-top" href="#" data-top aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></div>
+</div>
+</footer>
+<script>(()=>{
+const root = document.currentScript ? document.currentScript.previousElementSibling : null; const R = root && root.classList.contains('fb') ? root : document.querySelector('.fb'); if (!R) return;
+R.querySelectorAll('[data-year]').forEach(n => n.textContent = new Date().getFullYear());
+R.querySelectorAll('[data-top]').forEach(b => b.addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); }));
+
+const mq = matchMedia('(max-width:640px)');
+const sync = () => R.querySelectorAll('.fb-acc').forEach(d => d.open = !mq.matches); sync(); mq.addEventListener('change', sync);
+const cv = R.querySelector('.fb-cv'), cx = cv.getContext('2d'); let W = 0, H = 0, pts = [], raf = 0, vis = false;
+const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const size = () => { const d = Math.min(devicePixelRatio || 1, 2); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0);
+  const n = Math.round(Math.min(70, W * H / 16000)); pts = Array.from({ length: n }, (_, i) => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .22, vy: (Math.random() - .5) * .22, hot: i % 9 === 0 })); };
+const hex = (x, y, r) => { cx.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 3 * k + Math.PI / 6; cx[k ? 'lineTo' : 'moveTo'](x + r * Math.cos(a), y + r * Math.sin(a)); } cx.closePath(); };
+const draw = () => { cx.clearRect(0, 0, W, H); const L = 150;
+  for (let i = 0; i < pts.length; i++) { const p = pts[i]; if (!reduce) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
+    for (let j = i + 1; j < pts.length; j++) { const q = pts[j], dx = p.x - q.x, dy = p.y - q.y, d = Math.hypot(dx, dy); if (d < L) { const hot = p.hot || q.hot;
+      cx.strokeStyle = hot ? `rgba(255,90,78,${(1 - d / L) * .55})` : `rgba(242,238,230,${(1 - d / L) * .12})`; cx.lineWidth = hot ? 1.2 : 1; cx.beginPath(); cx.moveTo(p.x, p.y); cx.lineTo(q.x, q.y); cx.stroke(); } } }
+  pts.forEach(p => { hex(p.x, p.y, p.hot ? 4.5 : 2.4); cx.fillStyle = p.hot ? '#FF5A4E' : 'rgba(242,238,230,.35)'; cx.fill(); });
+  if (vis && !reduce) raf = requestAnimationFrame(draw); };
+new IntersectionObserver(es => { vis = es[0].isIntersecting; cancelAnimationFrame(raf); if (vis) draw(); }).observe(R);
+size(); draw(); addEventListener('resize', () => { size(); draw(); });
+})();</script>
+<!-- ===== Elementor HTML block: paste to here ===== -->
