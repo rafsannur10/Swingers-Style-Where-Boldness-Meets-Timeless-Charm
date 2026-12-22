@@ -300,12 +300,18 @@ f.addEventListener('submit', ev => {
   ev.preventDefault(); status.textContent = ''; status.className = 'ca-status';
   const bad = fields.filter(el => !check(el)); if (bad.length) { bad[0].focus(); return; }
   const btn = f.querySelector('.ca-send'), fd = new FormData(f), t = fd.get('ctype');
-  fd.set('message', 'Case type: ' + t + '\n\n' + fd.get('message')); fd.delete('ctype'); fd.append('action', 'pcrmg_case');
+  fd.set('message', 'Case type: ' + t + '\n\n' + fd.get('message')); fd.delete('ctype'); fd.append('action', 'pcrmg_case'); fd.append('page', location.href);
   btn.disabled = true; btn.querySelector('span').textContent = 'Sending...';
-  fetch(f.dataset.endpoint, { method: 'POST', body: fd, credentials: 'same-origin' })
-    .then(r => r.json()).then(j => { if (!j || !j.success) throw new Error(); location.href = f.dataset.redirect; })
-    .catch(() => { btn.disabled = false; btn.querySelector('span').textContent = 'Send my case';
-      status.innerHTML = 'Your case did not send. Try again, or call <a href="tel:+19342013499">+1 (934) 201-3499</a>.'; status.classList.add('bad'); });
+  const fail = why => { btn.disabled = false; btn.querySelector('span').textContent = 'Send my case';
+    status.innerHTML = 'Your case did not send. Try again, or call <a href="tel:+19342013499">+1 (934) 201-3499</a>.<br><small style="opacity:.75">Reason: ' + String(why).replace(/[<>&]/g, '') + '</small>'; status.classList.add('bad'); };
+  const ctrl = window.AbortController ? new AbortController() : null, timer = setTimeout(() => ctrl && ctrl.abort(), 20000);
+  fetch(f.dataset.endpoint, { method: 'POST', body: fd, credentials: 'same-origin', signal: ctrl ? ctrl.signal : undefined })
+    .then(r => r.text().then(x => ({ code: r.status, x })))
+    .then(({ code, x }) => { clearTimeout(timer); let j = null; try { j = JSON.parse(x); } catch (e) {}
+      if (j && j.success) { location.href = f.dataset.redirect; return; }
+      if (x.trim() === '0') return fail('email snippet is not active in WPCode');
+      fail(j && j.data && j.data.message ? j.data.message : 'server error ' + code); })
+    .catch(err => { clearTimeout(timer); fail(err && err.name === 'AbortError' ? 'timed out' : 'network error'); });
 });
 })();</script>
 
