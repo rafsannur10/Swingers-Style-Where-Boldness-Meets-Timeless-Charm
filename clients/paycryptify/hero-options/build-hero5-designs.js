@@ -36,19 +36,21 @@ const base=`
 #pz .b1,#pz .b2{text-align:center;font-weight:650;font-size:16px;padding:15px;border-radius:12px;margin-top:12px}#pz .b1{background:var(--b);color:#fff}#pz .b2{border:1.5px solid var(--tr)}
 @media(max-width:1020px){#pz .g{grid-template-columns:1fr;min-height:0}#pz .txt{order:-1;padding:48px 24px 36px}#pz .art{height:118vw}#pz .ct{flex-wrap:wrap}#pz .p{width:100%;text-align:center}}`;
 const A=`
-/* A: soft green panel, phones float with soft shadow, thin rule closes the section */
-#pz .art{background:radial-gradient(90% 80% at 40% 45%,#f4f8f5,#dfe9e3 70%,#d3ddd7)}
-#pz .ph{filter:drop-shadow(0 40px 40px rgba(20,50,36,.25))}
-#pz{border-bottom:1px solid var(--tr)}`;
+/* A: whole hero on soft green tint; phones on the homepage grey-green (#939d97) panel */
+#pz{background:linear-gradient(180deg,#f0f4f1,#e6eee9)}
+#pz .art{background:radial-gradient(80% 70% at 45% 40%,#aab4ae,#939d97 60%,#848f88)}
+#pz .ph{filter:drop-shadow(0 40px 44px rgba(18,39,29,.35))}
+#pz .ph .sc{background:#fff}`;
 const B=`
-/* B: phones on a deep green rounded card inset from the edges; white frame lines up with the section below */
-#pz .art{padding:40px 0 40px 40px}
-#pz .art::before{content:"";position:absolute;inset:40px 0 40px 40px;border-radius:28px;background:linear-gradient(160deg,#1f6a4c,#134431);}
-#pz .art::after{content:"";position:absolute;inset:40px 0 40px 40px;border-radius:28px;background:radial-gradient(60% 50% at 30% 20%,rgba(255,255,255,.12),transparent 70%)}
+/* B: soft green-grey hero; phones on a rounded deep-green card framed by the tint */
+#pz{background:radial-gradient(70% 90% at 80% 30%,#f4f8f5,#e3ece6 60%,#d8e3dc)}
+#pz .art{padding:44px 0 44px 44px}
+#pz .art::before{content:"";position:absolute;inset:44px 0 44px 44px;border-radius:28px;background:linear-gradient(160deg,#256f50,#1b5a41 45%,#12271d)}
+#pz .art::after{content:"";position:absolute;inset:44px 0 44px 44px;border-radius:28px;background:radial-gradient(55% 45% at 28% 18%,rgba(147,157,151,.35),transparent 70%)}
 #pz .stage{z-index:2}
-#pz .ph{filter:drop-shadow(0 40px 40px rgba(0,0,0,.35))}
+#pz .ph{filter:drop-shadow(0 40px 44px rgba(0,0,0,.38))}
 #pz .ph .sc{background:#fff}
-@media(max-width:1020px){#pz .art::before,#pz .art::after{inset:0 16px 24px 16px}}`;
+@media(max-width:1020px){#pz .art::before,#pz .art::after{inset:0 16px 28px 16px}}`;
 const page=(css)=>`<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width"><body style="margin:0">
 ${OLD.slice(0,OLD.indexOf('</style>')+8).replace(/#bl-root\{[^}]*\}/,m=>m)}<style>${base}${css}</style>
 <section id="pz"><div class="g"><div class="art"><div class="stage">${phones}</div></div><div class="txt"><h1>Five short steps to your loan offer</h1><p class="s">Tell us about your loan, yourself and your income, upload your ID, then check everything before you send.</p><div class="ct"><span class="p">Apply now</span><span class="q">What you need</span></div><p class="nt">Applying is free. We never ask for your recovery phrase.</p></div></div></section>
@@ -56,7 +58,7 @@ ${OLD.slice(OLD.indexOf('</style>')+8)}
 <script>(function(){var a=document.querySelector('#pz .art'),s=document.querySelector('#pz .stage');var cs=getComputedStyle(a);var w=a.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight)-40,h=a.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-40;s.style.setProperty('--k',Math.min(w/820,h/840,1))})()</script>`;
 (async()=>{const b=await chromium.launch();
 for(const [n,css] of [['A',A],['B',B]]){
- for(const [w,h,d] of [[1440,1300,'desktop'],[390,1900,'mobile']]){const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:2});
+ for(const [w,h,d] of [[1440,900,'desktop'],[390,844,'mobile']]){const p=await b.newPage({viewport:{width:w,height:h},deviceScaleFactor:2});
  await p.route('http://localhost/**',r=>r.fulfill({contentType:'text/html',body:page(css)}));await p.goto('http://localhost/');await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(400);
- await p.screenshot({path:`/home/user/Swingers-Style-Where-Boldness-Meets-Timeless-Charm/clients/paycryptify/hero-options/hero5-design-${n}-${d}.png`});await p.close()}}
+ await p.screenshot({fullPage:true,path:`/home/user/Swingers-Style-Where-Boldness-Meets-Timeless-Charm/clients/paycryptify/hero-options/hero5-design-${n}-${d}.png`});await p.close()}}
 await b.close()})();
