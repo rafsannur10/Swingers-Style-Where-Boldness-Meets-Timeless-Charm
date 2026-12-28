@@ -22,7 +22,7 @@ function pcy_loan_handle() {
 	$ip  = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : 'x';
 	$key = 'pcy_rl_' . md5( $ip );
 	$n   = (int) get_transient( $key );
-	if ( $n >= 5 ) {
+	if ( $n >= 5 && ! current_user_can( 'manage_options' ) ) {
 		wp_send_json_error( array( 'msg' => 'Too many attempts. Try again in an hour.' ), 429 );
 	}
 	set_transient( $key, $n + 1, HOUR_IN_SECONDS );
@@ -102,8 +102,15 @@ function pcy_loan_handle() {
 	);
 
 	if ( is_wp_error( $res ) || 200 !== wp_remote_retrieve_response_code( $res ) ) {
-		error_log( 'PCY Postmark error: ' . ( is_wp_error( $res ) ? $res->get_error_message() : wp_remote_retrieve_body( $res ) ) );
-		wp_send_json_error( array( 'msg' => 'Could not send.' ), 500 );
+		$why = is_wp_error( $res ) ? $res->get_error_message() : wp_remote_retrieve_body( $res );
+		$j   = json_decode( $why, true );
+		if ( is_array( $j ) && isset( $j['Message'] ) ) {
+			$why = 'Postmark error ' . $j['ErrorCode'] . ': ' . $j['Message'];
+		}
+		error_log( 'PCY Postmark error: ' . $why );
+		// Logged-in admins see the real reason; visitors see a short message.
+		$msg = current_user_can( 'manage_options' ) ? 'Could not send. ' . sanitize_text_field( $why ) : 'Could not send.';
+		wp_send_json_error( array( 'msg' => $msg ), 500 );
 	}
 	wp_send_json_success();
 }
