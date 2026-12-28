@@ -1,0 +1,102 @@
+<!-- ===== Elementor HTML block: Paycryptify About us (statement, facts, how we work, example loan). Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-about{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;--line:#e6e9f2;
+box-sizing:border-box;position:relative;width:100%;padding:110px 44px;font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
+background:radial-gradient(70% 90% at 50% 100%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-about[hidden]{display:none!important}
+#pz-about *,#pz-about *::before,#pz-about *::after{box-sizing:border-box}
+#pz-about .ab-w{max-width:1100px;margin:0 auto}
+#pz-about h2.ab-h{font-family:inherit!important;font-size:clamp(36px,3.4vw,56px)!important;line-height:1.06!important;letter-spacing:-.04em!important;font-weight:700!important;color:var(--ink)!important;margin:0!important;padding:0!important;text-transform:none!important}
+#pz-about h3{font-family:inherit!important;text-transform:none!important;letter-spacing:-.02em!important;margin:0!important;padding:0!important}
+#pz-about p{margin:0;padding:0}
+#pz-about p.ab-st{font-size:clamp(26px,2.4vw,38px);line-height:1.3;letter-spacing:-.025em;font-weight:600;color:var(--ink);max-width:26em;margin-top:28px}
+#pz-about p.ab-st span{color:var(--mut);font-weight:500}
+#pz-about .ab-fx{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
+#pz-about .ab-fx div{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 20px 40px -30px rgba(26,43,109,.35)}
+#pz-about .ab-fx b{display:block;font-size:clamp(22px,1.8vw,28px);letter-spacing:-.03em;color:var(--ink);font-weight:700;line-height:1.2}
+#pz-about .ab-fx span{display:block;font-size:15px;color:var(--mut);margin-top:6px}
+#pz-about .ab-two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+/* how we work */
+#pz-about .ab-how{background:#fff;border-radius:28px;padding:38px 40px;box-shadow:0 34px 70px -34px rgba(26,43,109,.4)}
+#pz-about .ab-how h3{font-size:24px!important;line-height:1.3!important;font-weight:700!important;color:var(--ink)!important}
+#pz-about .ab-how>p{font-size:17px;line-height:1.6;color:var(--mut);margin-top:10px}
+#pz-about ul.ab-pr{list-style:none;margin:26px 0 0;padding:0}
+#pz-about ul.ab-pr li{display:flex;gap:16px;align-items:flex-start;margin:0;padding:16px 0;border-top:1px solid var(--line)}
+#pz-about ul.ab-pr li::marker{content:none}
+#pz-about ul.ab-pr i{width:44px;height:44px;border-radius:12px;background:#eef1f9;color:var(--acc);display:grid;place-items:center;flex:none}
+#pz-about ul.ab-pr b{display:block;font-size:17px;color:var(--ink)}
+#pz-about ul.ab-pr span{display:block;font-size:15.5px;line-height:1.55;color:var(--mut);margin-top:2px}
+/* example loan */
+#pz-about .ab-ex{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(155deg,#3d66ff,#2F5BFF 40%,#1a2b6d);color:#fff;padding:38px 40px;display:flex;flex-direction:column}
+#pz-about .ab-ex::after{content:"";position:absolute;inset:0;background:radial-gradient(55% 45% at 15% 10%,rgba(255,255,255,.22),transparent 70%);pointer-events:none}
+#pz-about .ab-ex>*{position:relative;z-index:1}
+#pz-about .ab-ex small{display:block;font-size:15px;color:#dbe2ff}
+#pz-about .ab-ex .ab-big{font-size:clamp(40px,3.6vw,56px);font-weight:700;letter-spacing:-.04em;line-height:1.1;margin-top:6px}
+#pz-about .ab-ex .ab-sub{font-size:17px;color:#dbe2ff;margin-top:6px}
+#pz-about .ab-tb{background:#fff;color:var(--txt);border-radius:20px;padding:6px 24px;margin-top:28px}
+#pz-about .ab-tb div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px;font-variant-numeric:tabular-nums}
+#pz-about .ab-tb div:last-child{border:0}
+#pz-about .ab-tb span{color:var(--mut)}#pz-about .ab-tb b{color:var(--ink)}
+#pz-about .ab-fn{font-size:14px;color:#c3cae6;margin-top:auto;padding-top:20px}
+#pz-about .ab-cta{display:inline-flex;align-items:center;justify-content:center;align-self:flex-start;min-height:52px;padding:0 26px;margin-top:22px;border-radius:10px;background:#fff!important;color:var(--ink)!important;font:600 16px/1 "DM Sans",sans-serif!important;text-decoration:none!important}
+#pz-about .ab-cta:hover{background:#e6ecff!important}
+#pz-about a:focus-visible{outline:3px solid #9db2ff;outline-offset:3px}
+@media(max-width:1020px){
+#pz-about{padding:64px 16px 72px}
+#pz-about .ab-w{padding:0 8px}
+#pz-about .ab-fx{grid-template-columns:1fr 1fr;gap:10px;margin-top:40px}
+#pz-about .ab-two{grid-template-columns:1fr;gap:14px}
+#pz-about .ab-how,#pz-about .ab-ex{padding:28px 20px;border-radius:24px}
+#pz-about .ab-tb{padding:4px 16px}
+#pz-about .ab-cta{width:100%}}
+</style>
+<section id="pz-about" aria-labelledby="ab-h">
+<div class="ab-w">
+<h2 class="ab-h" id="ab-h">About Paycryptify</h2>
+<p class="ab-st">Paycryptify gives loans in US dollars to people who hold crypto. You keep your bitcoin: we do not ask you to sell it or hand it over as security. <span>You choose the amount and length, apply online in five steps, and read the full terms before you sign anything.</span></p>
+<div class="ab-fx">
+<div><b>$5,000 to $2M</b><span>Loan amounts</span></div>
+<div><b>1 or 2 years</b><span>Loan length</span></div>
+<div><b>From 6.49%</b><span>Interest rate</span></div>
+<div><b>$0</b><span>Fee to apply</span></div>
+</div>
+<div class="ab-two">
+<div class="ab-how">
+<h3>How we work</h3>
+<p>Our aim is simple: help you get cash when you need it, without selling the crypto you hold.</p>
+<ul class="ab-pr">
+<li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></i><div><b>Clear costs</b><span>You see the monthly payment and the total to repay before you sign.</span></div></li>
+<li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 8h4a2 2 0 010 4h-4m0 0h4.5a2 2 0 010 4H9.5M9.5 8v8M11 6.5V8m0 8v1.5"/></svg></i><div><b>Your crypto stays yours</b><span>No bitcoin or other property is held as security.</span></div></li>
+<li><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></i><div><b>Safe to apply</b><span>Applying is free, and we never ask for your recovery phrase or private keys.</span></div></li>
+</ul>
+</div>
+<div class="ab-ex">
+<small>Example loan</small>
+<div class="ab-big">$50,000</div>
+<p class="ab-sub">for 2 years at 8.99% interest</p>
+<div class="ab-tb">
+<div><span>Monthly payment</span><b>$2,284</b></div>
+<div><span>Total to repay</span><b>$54,816</b></div>
+<div><span>Total interest</span><b>$4,816</b></div>
+<div><span>Fee to apply</span><b>$0</b></div>
+</div>
+<a class="ab-cta" href="#apply">Apply now</a>
+<p class="ab-fn">This is an example only. Your offer depends on your application and may differ.</p>
+</div>
+</div>
+</div>
+</section>
+<script>
+(function(){
+var R=document.getElementById('pz-about');if(!R)return;
+/* full width without sideways scroll: match the page width, not 100vw */
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+/* hide while the application form is open (#apply) */
+function view(){R.hidden=location.hash==='#apply';if(!R.hidden)bleed()}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
