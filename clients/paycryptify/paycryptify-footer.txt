@@ -96,6 +96,8 @@ var R=document.getElementById('pz-end');if(!R)return;
 function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
 bleed();window.addEventListener('resize',bleed);
 R.querySelector('.en-yr').textContent=new Date().getFullYear();
+/* no "apply" box for people who have just applied */
+if(/\/thank-you\/?$/.test(location.pathname)){var c0=R.querySelector('.en-cta');if(c0){c0.remove();R.style.paddingTop='0';var ft=R.querySelector('.en-ft');if(ft)ft.style.marginTop='0'}}
 /* on other pages (thank you, privacy...) the links open the homepage instead */
 if(!document.getElementById('bl-root')){Array.prototype.forEach.call(R.querySelectorAll('a[href^="#"]'),function(a){var h=a.getAttribute('href');a.removeAttribute('data-go');a.setAttribute('href',h==='#top'?'/':'/'+h)})}
 /* footer links scroll smoothly to the sections */
@@ -105,7 +107,7 @@ function go(){if(h==='#top'){window.scrollTo({top:0,behavior:sm});return}var t=d
 if(location.hash==='#apply'){location.hash='';setTimeout(go,60)}else go()})});
 /* while the application form is open (#apply), keep only the footer */
 var cta=R.querySelector('.en-cta');
-function view(){cta.hidden=location.hash==='#apply';bleed()}
+function view(){if(cta)cta.hidden=location.hash==='#apply';bleed()}
 window.addEventListener('hashchange',view);view();
 })();
 </script>

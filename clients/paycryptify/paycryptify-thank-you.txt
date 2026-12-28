@@ -1,0 +1,183 @@
+<!-- ===== Elementor HTML block: Paycryptify thank you page. Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-ty{--ink:#1a2b6d;--tx:#141d3a;--mut:#525b78;--ac:#2F5BFF;--ln:#e1e5f0;--soft:#eef1f9;box-sizing:border-box;position:relative;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:var(--tx);text-align:left;line-height:1.5;padding:20px 44px 110px;background:radial-gradient(70% 50% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-ty *,#pz-ty *::before,#pz-ty *::after{box-sizing:border-box}
+#pz-ty h1,#pz-ty h2,#pz-ty h3{font-family:"DM Sans",system-ui,sans-serif!important;text-transform:none!important;margin:0;padding:0;letter-spacing:-.02em}
+#pz-ty p{margin:0}
+#pz-ty ul,#pz-ty ol{margin:0;padding:0;list-style:none}
+#pz-ty li{margin:0;padding:0}#pz-ty li::marker{content:none}
+#pz-ty a{text-decoration:none!important}
+#pz-ty a:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:10px}
+#pz-ty .ty-w{max-width:1352px;margin:0 auto}
+/* hero */
+#pz-ty .ty-hero{position:relative;overflow:hidden;isolation:isolate;border-radius:28px;padding:72px 64px;color:#fff;background:linear-gradient(155deg,#3d66ff,#2F5BFF 40%,#1a2b6d);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
+#pz-ty .ty-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 80% at 18% 0%,rgba(255,255,255,.22),transparent 70%)}
+#pz-ty .ty-ok{width:76px;height:76px;margin-bottom:28px}
+#pz-ty .ty-ok circle{fill:#fff}
+#pz-ty .ty-ok path{fill:none;stroke:var(--ac);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:0}
+#pz-ty.ty-anim .ty-ok circle{animation:tyPop .5s cubic-bezier(.2,.9,.3,1.3) both}
+#pz-ty.ty-anim .ty-ok path{animation:tyDraw .45s .35s ease-out both}
+@keyframes tyPop{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes tyDraw{from{stroke-dashoffset:40}to{stroke-dashoffset:0}}
+#pz-ty .ty-ok circle{transform-origin:center;transform-box:fill-box}
+#pz-ty h1{font-size:clamp(40px,5.2vw,68px)!important;line-height:1.03!important;font-weight:700!important;color:#fff!important;letter-spacing:-.035em!important;max-width:11em}
+#pz-ty .ty-lead{font-size:20px;line-height:1.55;color:#dbe2ff;max-width:32em;margin-top:20px}
+#pz-ty .ty-acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+#pz-ty a.ty-b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;font-size:16px;font-weight:600;transition:background .15s}
+#pz-ty a.ty-b1{background:#fff!important;color:var(--ink)!important}#pz-ty a.ty-b1:hover{background:#e6ecff!important}
+#pz-ty a.ty-b2{background:rgba(255,255,255,.14)!important;border:1.5px solid rgba(255,255,255,.35);color:#fff!important}#pz-ty a.ty-b2:hover{background:rgba(255,255,255,.24)!important}
+/* status card */
+#pz-ty .ty-card{background:#fff;color:var(--tx);border-radius:22px;padding:26px;box-shadow:0 34px 60px -30px rgba(10,20,70,.6)}
+#pz-ty .ty-card-h{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--ln)}
+#pz-ty .ty-card-h b{font-size:18px;color:var(--ink)}
+#pz-ty .ty-pill{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:#e6ecff;color:#1f45d6;font-size:14px;font-weight:600;white-space:nowrap}
+#pz-ty .ty-pill i{width:8px;height:8px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 0 rgba(47,91,255,.5)}
+#pz-ty.ty-anim .ty-pill i{animation:tyPulse 2s 1s ease-out 3}
+@keyframes tyPulse{to{box-shadow:0 0 0 10px rgba(47,91,255,0)}}
+#pz-ty .ty-trk li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--ln);font-size:16px;color:var(--mut)}
+#pz-ty .ty-trk li:last-child{border-bottom:0;padding-bottom:0}
+#pz-ty .ty-trk .d{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--ln);display:grid;place-items:center}
+#pz-ty .ty-trk .d svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+#pz-ty .ty-trk li.done{color:var(--tx);font-weight:600}#pz-ty .ty-trk li.done .d{background:var(--ac);border-color:var(--ac)}
+#pz-ty .ty-trk li.now{color:var(--ink);font-weight:600}#pz-ty .ty-trk li.now .d{border-color:var(--ac)}#pz-ty .ty-trk li.now .d::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--ac)}
+/* section heads */
+#pz-ty .ty-sec{max-width:1180px;margin:96px auto 0}
+#pz-ty .ty-head{max-width:640px;margin-bottom:36px}
+#pz-ty h2{font-size:clamp(30px,3.4vw,44px)!important;line-height:1.1!important;font-weight:700!important;color:var(--ink)!important;letter-spacing:-.03em!important}
+#pz-ty .ty-head p{font-size:18px;line-height:1.6;color:var(--mut);margin-top:12px}
+/* steps */
+#pz-ty .ty-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s;position:relative}
+#pz-ty .ty-steps li{position:relative;background:#fff;border:1px solid var(--ln);border-radius:22px;padding:28px 24px 26px}
+#pz-ty .ty-num{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--ac);color:#fff;font-size:18px;font-weight:700;margin-bottom:20px;font-variant-numeric:tabular-nums}
+#pz-ty .ty-steps li:first-child .ty-num{background:var(--ink)}
+#pz-ty .ty-steps h3{font-size:20px!important;line-height:1.25!important;font-weight:700!important;color:var(--ink)!important}
+#pz-ty .ty-steps p{font-size:16px;line-height:1.6;color:var(--mut);margin-top:10px}
+#pz-ty .ty-steps li:not(:last-child)::after{content:"";position:absolute;top:49px;right:-21px;width:22px;border-top:2px dashed #b9c3e2}
+/* two column: documents + safety */
+#pz-ty .ty-two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+#pz-ty .ty-box{border-radius:24px;padding:36px}
+#pz-ty .ty-docs{background:#fff;border:1px solid var(--ln)}
+#pz-ty .ty-safe{color:#fff;background:linear-gradient(160deg,#22378a,#1a2b6d 55%,#121f52)}
+#pz-ty .ty-box h2{font-size:28px!important}
+#pz-ty .ty-safe h2{color:#fff!important}
+#pz-ty .ty-box>p{font-size:17px;line-height:1.6;color:var(--mut);margin-top:10px}
+#pz-ty .ty-safe>p{color:#c3cae6}
+#pz-ty .ty-list{margin-top:24px;display:grid;gap:12px}
+#pz-ty .ty-list li{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:16px;background:var(--soft)}
+#pz-ty .ty-safe .ty-list li{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+#pz-ty .ty-ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:#fff;border:1px solid var(--ln)}
+#pz-ty .ty-safe .ty-ic{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.18)}
+#pz-ty .ty-ic svg{width:20px;height:20px;fill:none;stroke:var(--ac);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#pz-ty .ty-safe .ty-ic svg{stroke:#fff}
+#pz-ty .ty-list b{display:block;font-size:16.5px;font-weight:600;color:var(--tx)}
+#pz-ty .ty-safe .ty-list b{color:#fff}
+#pz-ty .ty-list span{display:block;font-size:15.5px;line-height:1.5;color:var(--mut);margin-top:3px}
+#pz-ty .ty-safe .ty-list span{color:#c3cae6}
+/* while you wait */
+#pz-ty .ty-links{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+#pz-ty a.ty-ln{display:flex;flex-direction:column;background:#fff;border:1px solid var(--ln);border-radius:22px;padding:28px;color:var(--tx)!important;transition:border-color .15s,box-shadow .15s}
+#pz-ty a.ty-ln:hover{border-color:#b9c3e2;box-shadow:0 24px 44px -30px rgba(26,43,109,.45)}
+#pz-ty a.ty-ln .ty-ic{margin-bottom:22px;background:var(--soft);border:0}
+#pz-ty a.ty-ln b{font-size:20px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+#pz-ty a.ty-ln .ty-tx{font-size:16px;line-height:1.55;color:var(--mut);margin-top:8px;flex:1}
+#pz-ty a.ty-ln em{font-style:normal;margin-top:22px;font-size:15.5px;font-weight:600;color:var(--ac)}
+/* contact */
+#pz-ty .ty-help{max-width:1180px;margin:96px auto 0;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-radius:26px;padding:40px 44px;color:#fff;background:linear-gradient(155deg,#3d66ff,#2F5BFF 45%,#1a2b6d)}
+#pz-ty .ty-help h2{color:#fff!important;font-size:30px!important}
+#pz-ty .ty-help p{color:#dbe2ff;font-size:17px;margin-top:8px;max-width:34em}
+@media(max-width:1020px){
+#pz-ty{padding:12px 12px 72px}
+#pz-ty .ty-hero{grid-template-columns:minmax(0,1fr);gap:32px;padding:36px 22px 24px;border-radius:24px}
+#pz-ty .ty-ok{width:60px;height:60px;margin-bottom:20px}
+#pz-ty .ty-lead{font-size:17.5px;margin-top:14px}
+#pz-ty .ty-acts{margin-top:26px}#pz-ty .ty-acts a.ty-b{flex:1 1 100%}
+#pz-ty .ty-card{padding:20px}
+#pz-ty .ty-sec,#pz-ty .ty-help{margin-top:64px}
+#pz-ty .ty-sec{padding:0 6px}
+#pz-ty .ty-head{margin-bottom:24px}#pz-ty .ty-head p{font-size:16.5px}
+#pz-ty .ty-steps,#pz-ty .ty-two,#pz-ty .ty-links{grid-template-columns:minmax(0,1fr);gap:14px}
+#pz-ty .ty-steps li{display:grid;grid-template-columns:44px 1fr;column-gap:16px;padding:22px 20px}
+#pz-ty .ty-num{grid-row:span 2;margin:0}
+#pz-ty .ty-steps p{margin-top:6px}
+#pz-ty .ty-steps li:not(:last-child)::after{top:auto;bottom:-15px;right:auto;left:41px;width:0;height:16px;border-top:0;border-left:2px dashed #b9c3e2}
+#pz-ty .ty-box{padding:26px 20px;border-radius:22px}#pz-ty .ty-box h2{font-size:25px!important}
+#pz-ty a.ty-ln{padding:22px 20px}
+#pz-ty .ty-help{padding:28px 22px;border-radius:22px}#pz-ty .ty-help h2{font-size:25px!important}#pz-ty .ty-help a.ty-b{width:100%}}
+@media(prefers-reduced-motion:reduce){#pz-ty *{animation:none!important;transition:none!important}}
+</style>
+<div id="pz-ty">
+<div class="ty-w"><section class="ty-hero" aria-labelledby="ty-t">
+<div>
+<svg class="ty-ok" viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="38"/><path d="M24 39l9.5 9.5L53 29"/></svg>
+<h1 id="ty-t">Thank you, we have your application</h1>
+<p class="ty-lead">Our team will now review it and reply to the email address you gave us. Here is what happens next and how to get ready.</p>
+<div class="ty-acts"><a class="ty-b ty-b1" href="#ty-next">See the next steps</a><a class="ty-b ty-b2" href="/">Back to the homepage</a></div>
+</div>
+<div class="ty-card" aria-label="Application progress">
+<div class="ty-card-h"><b>Your application</b><span class="ty-pill"><i></i>In review</span></div>
+<ol class="ty-trk">
+<li class="done"><span class="d"><svg viewBox="0 0 14 14"><path d="M3 7.4l2.6 2.6L11 4.6"/></svg></span>Application sent</li>
+<li class="now"><span class="d"></span>We review your application</li>
+<li><span class="d"></span>We may ask for more information</li>
+<li><span class="d"></span>You get your loan offer</li>
+</ol>
+</div>
+</section></div>
+
+<section class="ty-sec" id="ty-next" aria-labelledby="ty-n">
+<div class="ty-head"><h2 id="ty-n">What happens next</h2><p>There is nothing more you need to do right now. We will contact you by email at each step.</p></div>
+<ol class="ty-steps">
+<li><span class="ty-num">1</span><h3>We reply to you</h3><p>A member of our team reads your application and replies by email to confirm we are reviewing it.</p></li>
+<li><span class="ty-num">2</span><h3>We may ask for more information</h3><p>If we need anything else, such as a clearer photo of your ID or proof of income, we will tell you exactly what to send.</p></li>
+<li><span class="ty-num">3</span><h3>You get your loan offer</h3><p>If we can lend to you, we send an offer showing the amount, rate, monthly payment and total to repay.</p></li>
+<li><span class="ty-num">4</span><h3>You decide</h3><p>Read the full loan agreement. Nothing is final until you sign it, and you are free to say no.</p></li>
+</ol>
+</section>
+
+<section class="ty-sec ty-two" aria-label="Get ready and stay safe">
+<div class="ty-box ty-docs">
+<h2>Get your documents ready</h2>
+<p>We may ask you for these. Having them ready helps us review your application faster.</p>
+<ul class="ty-list">
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2.5"/><circle cx="7" cy="9" r="2"/><path d="M4.5 13.2c.6-1.3 1.5-1.9 2.5-1.9s1.9.6 2.5 1.9M12 8h3.5M12 11h3"/></svg></span><div><b>Photo ID</b><span>A valid passport, driver&rsquo;s license or state ID.</span></div></li>
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9.5L10 3l7 6.5V17H3z"/><path d="M8 17v-4.5h4V17"/></svg></span><div><b>Proof of address</b><span>A bill or bank statement from the last 3 months.</span></div></li>
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="5" width="16" height="11" rx="2.5"/><circle cx="10" cy="10.5" r="2.3"/><path d="M5 8v5M15 8v5"/></svg></span><div><b>Proof of income</b><span>Recent payslips, tax returns or bank statements.</span></div></li>
+</ul>
+</div>
+<div class="ty-box ty-safe">
+<h2>How to know it is really us</h2>
+<p>People sometimes pretend to be lenders. These rules never change.</p>
+<ul class="ty-list">
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4.5" width="16" height="11" rx="2.5"/><path d="M2.8 6l7.2 5 7.2-5"/></svg></span><div><b>Our emails come from @paycryptify.com</b><span>If a message comes from any other address, do not reply to it.</span></div></li>
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.5 8.2c0-1.3 1.1-2 2.5-2s2.5.7 2.5 1.9c0 2.2-5 1.4-5 3.8 0 1.2 1.1 1.9 2.5 1.9s2.5-.7 2.5-2M10 4.8v1.4M10 13.8v1.4"/></svg></span><div><b>We never ask you to pay to get a loan</b><span>No fee, tax, insurance or deposit to release your money.</span></div></li>
+<li><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="8.5" rx="2"/><path d="M7 9V6.5a3 3 0 016 0V9"/></svg></span><div><b>We never ask for your recovery phrase</b><span>Or your wallet password or private keys. Never share them.</span></div></li>
+</ul>
+</div>
+</section>
+
+<section class="ty-sec" aria-labelledby="ty-r">
+<div class="ty-head"><h2 id="ty-r">While you wait</h2><p>Learn more about how our loans work.</p></div>
+<div class="ty-links">
+<a class="ty-ln" href="/#pz-faq"><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M7.8 8a2.3 2.3 0 114 1.5c-.9.8-1.8 1.2-1.8 2.4M10 14.4v.1"/></svg></span><b>Common questions</b><span class="ty-tx">Short answers about security, fees and documents.</span><em>Read the FAQ</em></a>
+<a class="ty-ln" href="/responsible-lending/"><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5l6 2.3v4.6c0 3.9-2.6 6.7-6 8.1-3.4-1.4-6-4.2-6-8.1V4.8z"/><path d="M7.3 10l1.9 1.9L13 8"/></svg></span><b>Responsible lending</b><span class="ty-tx">What to think about before you borrow, and the full cost of a loan.</span><em>Read the guide</em></a>
+<a class="ty-ln" href="/#pz-mkt"><span class="ty-ic"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 15l4.5-5 3.5 3 7-8"/><path d="M13 5h4.5v4.5"/></svg></span><b>Live crypto prices</b><span class="ty-tx">Bitcoin, Ethereum and other prices, updated every minute.</span><em>See prices</em></a>
+</div>
+</section>
+
+<section class="ty-help" aria-labelledby="ty-h">
+<div><h2 id="ty-h">Have a question about your application?</h2><p>Email us and include the name you used on your application, so we can find it quickly.</p></div>
+<a class="ty-b ty-b1" href="mailto:Admin@paycryptify.com?subject=My%20loan%20application">Email Admin@paycryptify.com</a>
+</section>
+</div>
+<script>
+(function(){
+var R=document.getElementById('pz-ty');if(!R)return;
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)R.classList.add('ty-anim');
+var nx=R.querySelector('a[href="#ty-next"]');nx.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById('ty-next');t.style.scrollMarginTop=(innerWidth>1020?110:90)+'px';t.scrollIntoView({behavior:R.classList.contains('ty-anim')?'smooth':'auto'})});
+})();
+</script>
+<!-- ===== paste to here ===== -->
