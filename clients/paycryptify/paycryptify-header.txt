@@ -43,8 +43,12 @@ body.admin-bar #pz-nav{top:32px}
 #pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:104px}
 @media(max-width:1180px){#pz-nav ul.nv-ln{gap:20px}#pz-nav .nv-in{gap:22px}}
 @media(max-width:1020px){
-#pz-nav{padding:12px 12px 0}
-#pz-nav .nv-bar{border-radius:16px}
+#pz-nav{padding:12px 12px 0;transition:padding .2s ease}
+#pz-nav .nv-bar{border-radius:16px;transition:border-radius .2s ease,box-shadow .25s}
+/* once the page scrolls, the header sticks flush to the top edge */
+#pz-nav.nv-sc{padding:0}
+#pz-nav.nv-sc .nv-bar{border-radius:0 0 18px 18px}
+#pz-nav.nv-sc .nv-in{height:66px}
 #pz-nav .nv-in{height:64px;gap:8px;padding:0 10px 0 14px}
 #pz-nav ul.nv-ln,#pz-nav .nv-cta a.nv-s{display:none}
 #pz-nav .nv-cta{gap:8px}
