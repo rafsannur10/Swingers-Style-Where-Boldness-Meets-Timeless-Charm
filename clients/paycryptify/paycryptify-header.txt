@@ -56,7 +56,7 @@ body.admin-bar #pz-nav{top:32px}
 <header id="pz-nav">
 <div class="nv-bar">
 <div class="nv-in">
-<a class="nv-br" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/PayCryptify-Gradient-Logo.png" alt="Paycryptify" width="2141" height="734" decoding="async"></a>
+<a class="nv-br" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Purple-Paycryptify-Logo.png" alt="Paycryptify" width="2142" height="734" decoding="async"></a>
 <nav aria-label="Main"><ul class="nv-ln">
 <li><a href="#top" data-go="top">Home</a></li>
 <li><a href="#pz-about" data-go="pz-about">About us</a></li>

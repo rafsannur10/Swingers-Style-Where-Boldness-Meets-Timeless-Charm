@@ -65,7 +65,7 @@ background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
 <div class="en-ft">
 <div class="en-g">
 <div class="en-ab">
-<a class="en-lg" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/PayCryptify-Gradient-Logo.png" alt="Paycryptify" width="2141" height="734" loading="lazy" decoding="async"></a>
+<a class="en-lg" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Purple-Paycryptify-Logo.png" alt="Paycryptify" width="2142" height="734" loading="lazy" decoding="async"></a>
 <p>Loans in US dollars for people who hold crypto. You keep your bitcoin.</p>
 </div>
 <nav aria-label="Menu"><h3>Menu</h3><ul>
