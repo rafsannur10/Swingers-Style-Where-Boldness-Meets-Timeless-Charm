@@ -12,7 +12,8 @@ body.admin-bar #pz-nav{top:32px}
 #pz-nav a{text-decoration:none!important}
 #pz-nav a:focus-visible,#pz-nav button:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
 #pz-nav a.nv-br{display:inline-flex;align-items:center;gap:10px;flex:none;color:#fff!important;font-size:21px;font-weight:700;letter-spacing:-.02em}
-#pz-nav a.nv-br img{width:40px;height:40px;border-radius:10px;display:block}
+#pz-nav a.nv-br{padding:4px 10px 4px 6px;border-radius:12px;background:#121f52;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+#pz-nav a.nv-br img{height:44px;width:auto;max-width:none;display:block}
 #pz-nav ul.nv-ln{display:flex;gap:28px;list-style:none;margin:0 0 0 4px;padding:0}
 #pz-nav ul.nv-ln li{margin:0;padding:0}#pz-nav ul.nv-ln li::marker{content:none}
 #pz-nav ul.nv-ln a{position:relative;display:block;padding:8px 0;color:#dbe2ff!important;font-size:16px;font-weight:500;transition:color .15s}
@@ -48,7 +49,7 @@ body.admin-bar #pz-nav{top:32px}
 #pz-nav button.nv-mb{display:block}
 #pz-nav .nv-menu{display:block}
 #pz-nav a.nv-b{height:42px;padding:0 13px;font-size:14.5px!important}
-#pz-nav a.nv-br{font-size:18px;gap:8px}#pz-nav a.nv-br img{width:32px;height:32px}
+#pz-nav a.nv-br{padding:3px 8px 3px 4px;border-radius:10px}#pz-nav a.nv-br img{height:36px}
 #pz-hero{padding-top:76px!important}#pz-nav-sp{height:76px}
 #pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:86px}}
 @media(prefers-reduced-motion:reduce){#pz-nav *{transition:none!important}}
@@ -56,7 +57,7 @@ body.admin-bar #pz-nav{top:32px}
 <header id="pz-nav">
 <div class="nv-bar">
 <div class="nv-in">
-<a class="nv-br" href="#top" data-go="top"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Neon-Paycryptify-App-Icon.png" alt="" width="40" height="40" decoding="async">Paycryptify</a>
+<a class="nv-br" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/PayCryptify-Gradient-Logo.png" alt="Paycryptify" width="2141" height="734" decoding="async"></a>
 <nav aria-label="Main"><ul class="nv-ln">
 <li><a href="#top" data-go="top">Home</a></li>
 <li><a href="#pz-about" data-go="pz-about">About us</a></li>

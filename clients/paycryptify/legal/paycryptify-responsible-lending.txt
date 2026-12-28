@@ -1,0 +1,153 @@
+<!-- ===== Elementor HTML block: Responsible lending page. Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>#pz-legal{--ink:#1a2b6d;--tx:#141d3a;--mut:#525b78;--ac:#2F5BFF;--ln:#e1e5f0;--soft:#eef1f9;box-sizing:border-box;position:relative;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;color:var(--tx);text-align:left;line-height:1.5;padding:20px 44px 110px;background:radial-gradient(70% 50% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-legal *,#pz-legal *::before,#pz-legal *::after{box-sizing:border-box}
+#pz-legal a{color:var(--ac)!important;text-decoration:underline!important;text-underline-offset:3px;text-decoration-thickness:1px!important}
+#pz-legal a:focus-visible,#pz-legal summary:focus-visible,#pz-legal .lg-tbl:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+#pz-legal h1,#pz-legal h2{font-family:"DM Sans",system-ui,sans-serif!important;text-transform:none!important;margin:0;padding:0}
+#pz-legal p{margin:0}
+#pz-legal ul,#pz-legal ol{margin:0;padding:0;list-style:none}
+#pz-legal li::marker{content:none}
+#pz-legal .lg-top{max-width:1352px;margin:0 auto}
+#pz-legal .lg-card{position:relative;overflow:hidden;border-radius:28px;padding:60px 64px 58px;color:#fff;background:linear-gradient(155deg,#3d66ff,#2F5BFF 40%,#1a2b6d);isolation:isolate}
+#pz-legal .lg-card::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(50% 80% at 18% 0%,rgba(255,255,255,.22),transparent 70%)}
+#pz-legal .lg-crumb{display:flex;gap:10px;align-items:center;font-size:15px;color:#c3cdf9;margin-bottom:26px}
+#pz-legal .lg-crumb a{color:#fff!important;text-decoration:none!important}
+#pz-legal .lg-crumb a:hover{text-decoration:underline!important}
+#pz-legal h1{font-size:clamp(40px,5.4vw,72px)!important;line-height:1.02!important;font-weight:700!important;letter-spacing:-.035em!important;color:#fff!important;max-width:11em}
+#pz-legal .lg-intro{font-size:20px;line-height:1.55;color:#dbe2ff;max-width:34em;margin-top:20px}
+#pz-legal .lg-upd{display:inline-flex;align-items:center;gap:8px;margin-top:30px;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);font-size:15px;font-weight:500}
+#pz-legal .lg-upd svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round}
+#pz-legal .lg-art{position:absolute;right:64px;bottom:-34px;width:280px;height:280px;z-index:-1;fill:none;stroke:rgba(255,255,255,.55);stroke-width:2;stroke-linecap:round}
+#pz-legal .lg-art rect{fill:rgba(255,255,255,.06)}#pz-legal .lg-art rect.f{fill:rgba(255,255,255,.12);stroke:rgba(255,255,255,.7)}
+#pz-legal .lg-art .s{fill:#fff;stroke:none}#pz-legal .lg-art .c{stroke:var(--ac);stroke-width:5}
+#pz-legal .lg-tabs{display:flex;gap:8px;margin-top:14px;padding:6px;border-radius:18px;background:#fff;border:1px solid var(--ln);width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none}
+#pz-legal .lg-tabs::-webkit-scrollbar{display:none}
+#pz-legal .lg-tabs a{flex:none;padding:11px 18px;border-radius:12px;font-size:15.5px;font-weight:600;color:var(--mut)!important;text-decoration:none!important;white-space:nowrap;transition:background .15s,color .15s}
+#pz-legal .lg-tabs a:hover{background:var(--soft);color:var(--ink)!important}
+#pz-legal .lg-tabs a[aria-current=page]{background:var(--ink);color:#fff!important}
+#pz-legal .lg-body{max-width:1180px;margin:64px auto 0;display:grid;grid-template-columns:270px minmax(0,1fr);gap:72px;align-items:start}
+#pz-legal .lg-side{position:sticky;top:124px}
+body.admin-bar #pz-legal .lg-side{top:156px}
+#pz-legal .lg-toc summary{list-style:none;cursor:default;font-size:14px;font-weight:600;color:var(--mut);padding:0 0 14px 14px}
+#pz-legal .lg-toc summary::-webkit-details-marker{display:none}
+#pz-legal .lg-toc ol{border-left:2px solid var(--ln)}
+#pz-legal .lg-toc a{display:flex;gap:12px;align-items:baseline;margin-left:-2px;padding:8px 10px 8px 14px;border-left:2px solid transparent;font-size:15.5px;line-height:1.4;color:var(--mut)!important;text-decoration:none!important;transition:color .15s,border-color .15s}
+#pz-legal .lg-toc a span{flex:none;width:18px;font-variant-numeric:tabular-nums;color:#8a93ad;font-size:14px}
+#pz-legal .lg-toc a:hover{color:var(--ink)!important}
+#pz-legal .lg-toc a[aria-current=true]{color:var(--ac)!important;border-left-color:var(--ac);font-weight:600}
+#pz-legal .lg-toc a[aria-current=true] span{color:var(--ac)}
+#pz-legal .lg-doc{max-width:760px}
+#pz-legal .lg-short{background:#fff;border:1px solid var(--ln);border-radius:22px;padding:30px 32px;box-shadow:0 24px 48px -36px rgba(26,43,109,.35)}
+#pz-legal .lg-short h2{font-size:22px!important;font-weight:700!important;color:var(--ink)!important;letter-spacing:-.01em;margin-bottom:18px}
+#pz-legal .lg-short ul{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px}
+#pz-legal .lg-short li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;line-height:1.5;color:var(--tx);padding:0}
+#pz-legal .lg-short svg{flex:none;width:22px;height:22px;margin-top:1px}
+#pz-legal .lg-short svg circle{fill:#e6ecff}#pz-legal .lg-short svg path{fill:none;stroke:var(--ac);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#pz-legal .lg-s{margin-top:60px;scroll-margin-top:124px}
+#pz-legal .lg-s h2{display:flex;gap:14px;align-items:center;font-size:28px!important;line-height:1.2!important;font-weight:700!important;letter-spacing:-.02em!important;color:var(--ink)!important;margin-bottom:18px}
+#pz-legal .lg-n2{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#fff;border:1px solid var(--ln);font-size:16px;font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+#pz-legal .lg-s p{font-size:17.5px;line-height:1.7;color:#3b4566;margin-top:14px}
+#pz-legal .lg-s h2+p{margin-top:0}
+#pz-legal .lg-s b{color:var(--tx);font-weight:600}
+#pz-legal .lg-s ul{margin-top:14px;display:grid;gap:10px}
+#pz-legal .lg-s ul li{position:relative;padding:0 0 0 26px;font-size:17.5px;line-height:1.65;color:#3b4566}
+#pz-legal .lg-s ul li::before{content:"";position:absolute;left:4px;top:.68em;width:8px;height:8px;border-radius:3px;background:var(--ac);transform:rotate(45deg)}
+#pz-legal .lg-tbl{margin-top:20px;overflow-x:auto;border:1px solid var(--ln);border-radius:18px;background:#fff}
+#pz-legal table{width:100%;border-collapse:collapse;font-size:16px;min-width:520px;margin:0}
+#pz-legal th,#pz-legal td{padding:16px 20px;text-align:left;vertical-align:top;border:0;border-bottom:1px solid var(--ln);background:none}
+#pz-legal th{font-size:14px;font-weight:600;color:var(--mut);background:#f7f8fd}
+#pz-legal tbody tr:last-child td{border-bottom:0}
+#pz-legal td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+#pz-legal td{color:#3b4566;line-height:1.5}
+#pz-legal .lg-y,#pz-legal .lg-n{display:inline-block;padding:4px 11px;border-radius:999px;font-size:14px;font-weight:600;white-space:nowrap}
+#pz-legal .lg-y{background:#e6ecff;color:#1f45d6}#pz-legal .lg-n{background:#f0f1f5;color:#525b78}
+#pz-legal .lg-ex{margin-top:20px;border-radius:22px;padding:26px 28px;color:#fff;background:linear-gradient(155deg,#3d66ff,#2F5BFF 45%,#1a2b6d)}
+#pz-legal .lg-ex-h{font-size:15px;font-weight:600;color:#c3cdf9;margin-bottom:10px}
+#pz-legal .lg-ex dl{margin:0;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+#pz-legal .lg-ex dl div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+#pz-legal .lg-ex dt{color:#dbe2ff;font-size:16px}#pz-legal .lg-ex dd{margin:0;font-weight:700;font-size:16.5px;font-variant-numeric:tabular-nums}
+#pz-legal .lg-ex .lg-ex-t{grid-column:1/-1;border-bottom:0;padding-top:16px}#pz-legal .lg-ex .lg-ex-t dt{color:#fff;font-weight:600}#pz-legal .lg-ex .lg-ex-t dd{font-size:24px}
+#pz-legal .lg-ex p{color:#c3cdf9!important;font-size:14.5px!important;line-height:1.5!important;margin-top:8px!important}
+#pz-legal .lg-help{margin-top:72px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;border-radius:24px;padding:32px 34px;color:#fff;background:linear-gradient(160deg,#22378a,#1a2b6d 55%,#121f52)}
+#pz-legal .lg-help h2{font-size:24px!important;font-weight:700!important;color:#fff!important;letter-spacing:-.01em}
+#pz-legal .lg-help p{color:#c3cae6;font-size:16.5px;margin-top:6px}
+#pz-legal a.lg-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:12px;background:#fff;color:var(--ink)!important;font-weight:600;font-size:16px;text-decoration:none!important;transition:background .15s}
+#pz-legal a.lg-btn:hover{background:#e6ecff}
+#pz-legal .lg-addr{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:22px;font-size:15px;color:var(--mut)}
+@media(max-width:1020px){
+#pz-legal{padding:12px 12px 72px}
+#pz-legal .lg-card{border-radius:24px;padding:30px 22px 34px}
+#pz-legal .lg-crumb{margin-bottom:18px;font-size:14px}
+#pz-legal .lg-intro{font-size:17.5px;margin-top:14px}
+#pz-legal .lg-upd{margin-top:22px;font-size:14px}
+#pz-legal .lg-art{display:none}
+#pz-legal .lg-tabs{width:auto;border-radius:16px}
+#pz-legal .lg-tabs a{padding:10px 14px;font-size:15px}
+#pz-legal .lg-body{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:20px;padding:0 4px}
+#pz-legal .lg-side{position:static}
+#pz-legal .lg-toc{background:#fff;border:1px solid var(--ln);border-radius:18px;padding:4px 16px}
+#pz-legal .lg-toc summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:14px 2px;font-size:16px;color:var(--ink)}
+#pz-legal .lg-toc summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg) translateY(-3px);transition:transform .2s}
+#pz-legal .lg-toc[open] summary::after{transform:rotate(-135deg) translate(-2px,-1px)}
+#pz-legal .lg-toc ol{border-left:0;padding-bottom:10px}
+#pz-legal .lg-toc a{margin:0;border-left:0;border-top:1px solid var(--ln);padding:12px 2px}
+#pz-legal .lg-short{padding:24px 20px;border-radius:20px}
+#pz-legal .lg-short ul{grid-template-columns:1fr}
+#pz-legal .lg-s{margin-top:44px;scroll-margin-top:96px}
+#pz-legal .lg-s h2{font-size:23px!important;gap:12px}
+#pz-legal .lg-n2{width:34px;height:34px;font-size:15px;border-radius:10px}
+#pz-legal .lg-s p,#pz-legal .lg-s ul li{font-size:16.5px}
+#pz-legal .lg-ex{padding:22px 20px}
+#pz-legal .lg-ex dl{grid-template-columns:1fr}
+#pz-legal .lg-help{margin-top:52px;padding:26px 22px;border-radius:22px}
+#pz-legal a.lg-btn{width:100%}
+#pz-legal table{min-width:0}#pz-legal thead{display:none}
+#pz-legal table,#pz-legal tbody,#pz-legal tr,#pz-legal td{display:block;width:100%}
+#pz-legal tr{padding:16px 18px;border-bottom:1px solid var(--ln)}#pz-legal tbody tr:last-child{border-bottom:0}
+#pz-legal td{padding:0;border:0!important}#pz-legal td+td{margin-top:6px}#pz-legal td:first-child{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){#pz-legal *{transition:none!important}}
+@media print{#pz-legal{padding:0;background:none}#pz-legal .lg-card{background:none;color:#000;padding:0}#pz-legal h1,#pz-legal .lg-intro{color:#000!important}#pz-legal .lg-art,#pz-legal .lg-tabs,#pz-legal .lg-side,#pz-legal .lg-help,#pz-legal .lg-upd svg{display:none}#pz-legal .lg-body{display:block}}
+</style>
+<div id="pz-legal">
+<div class="lg-top"><div class="lg-card">
+<nav class="lg-crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Legal</span></nav>
+<h1>Responsible lending</h1>
+<p class="lg-intro">How we lend responsibly, what to think about before you borrow, and where to get help if you need it.</p>
+<p class="lg-upd"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="14" rx="3"/><path d="M2.5 8h15M6.5 2v3M13.5 2v3"/></svg>Last updated 28 December 2026</p>
+<svg class="lg-art" viewBox="0 0 260 260" aria-hidden="true"><rect x="58" y="34" width="150" height="196" rx="18"/><rect x="40" y="52" width="150" height="196" rx="18" class="f"/><path d="M68 98h94M68 122h94M68 146h70M68 170h86M68 194h52"/><circle cx="178" cy="210" r="34" class="s"/><path d="M164 210l10 10 20-20" class="c"/></svg>
+</div>
+<nav class="lg-tabs" aria-label="Legal pages"><a href="/privacy-policy/">Privacy policy</a><a href="/terms-and-conditions/">Terms and conditions</a><a href="/cookie-policy/">Cookie policy</a><a href="/responsible-lending/" aria-current="page">Responsible lending</a></nav>
+</div>
+<div class="lg-body">
+<aside class="lg-side"><details class="lg-toc" open><summary>On this page</summary><ol><li><a href="#lg-our-approach"><span>1</span>Our approach</a></li><li><a href="#lg-before-you-borrow"><span>2</span>Before you borrow</a></li><li><a href="#lg-know-the-full-cost"><span>3</span>Know the full cost</a></li><li><a href="#lg-how-we-check-affordability"><span>4</span>How we check affordability</a></li><li><a href="#lg-what-we-will-never-do"><span>5</span>What we will never do</a></li><li><a href="#lg-if-you-are-struggling-to-pay"><span>6</span>If you are struggling to pay</a></li><li><a href="#lg-free-independent-help"><span>7</span>Free, independent help</a></li><li><a href="#lg-protect-yourself-from-scams"><span>8</span>Protect yourself from scams</a></li></ol></details></aside>
+<article class="lg-doc">
+<div class="lg-short"><h2>In short</h2><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M6 10.4l2.6 2.6L14.2 7.4"/></svg><span>We show you the full cost of your loan before you sign.</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M6 10.4l2.6 2.6L14.2 7.4"/></svg><span>We check that a loan is affordable for you before we offer one.</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M6 10.4l2.6 2.6L14.2 7.4"/></svg><span>We never charge a fee to apply or pressure you to borrow.</span></li><li><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10"/><path d="M6 10.4l2.6 2.6L14.2 7.4"/></svg><span>If you are worried about payments, talk to us early.</span></li></ul></div>
+<section id="lg-our-approach" class="lg-s"><h2><span class="lg-n2">1</span>Our approach</h2><p>A loan should help you, not cause you money problems. Our aim is to lend only when we believe you can comfortably repay, and to make every cost clear before you decide.</p></section><section id="lg-before-you-borrow" class="lg-s"><h2><span class="lg-n2">2</span>Before you borrow</h2><p>Ask yourself:</p><ul><li>Do I really need this loan, and is now the right time?</li><li>Can I afford the monthly payment, even if my income goes down or my costs go up?</li><li>Have I compared the total cost with other options?</li><li>Do I understand what happens if I miss a payment?</li></ul><p>Only borrow what you need. A smaller loan or a shorter length usually means you pay less interest overall.</p></section><section id="lg-know-the-full-cost" class="lg-s"><h2><span class="lg-n2">3</span>Know the full cost</h2><p>Before you sign, your loan offer shows the monthly payment, the total to repay and the total interest. Here is an example:</p><div class="lg-ex"><div class="lg-ex-h">Example loan</div><dl><div><dt>Loan amount</dt><dd>$50,000</dd></div><div><dt>Length</dt><dd>2 years</dd></div><div><dt>Interest rate</dt><dd>8.99%</dd></div><div><dt>Monthly payment</dt><dd>$2,284</dd></div><div><dt>Total interest</dt><dd>$4,816</dd></div><div><dt>Fee to apply</dt><dd>$0</dd></div><div class="lg-ex-t"><dt>Total to repay</dt><dd>$54,816</dd></div></dl><p>This is an example only. Your offer depends on your application and may differ.</p></div></section><section id="lg-how-we-check-affordability" class="lg-s"><h2><span class="lg-n2">4</span>How we check affordability</h2><p>When you apply, we look at your income, your identity and the loan you ask for. We may ask for more documents before we decide.</p><p>If we think a loan would not be affordable for you, we will decline it or offer a smaller amount. We make this decision to protect you.</p></section><section id="lg-what-we-will-never-do" class="lg-s"><h2><span class="lg-n2">5</span>What we will never do</h2><ul><li>Charge you a fee to apply.</li><li>Ask you to pay a fee, tax or deposit to release a loan.</li><li>Ask for your wallet password, recovery phrase or private keys.</li><li>Ask you to hand over your bitcoin or other property as security.</li><li>Pressure you to borrow more, or to decide quickly.</li></ul></section><section id="lg-if-you-are-struggling-to-pay" class="lg-s"><h2><span class="lg-n2">6</span>If you are struggling to pay</h2><p>Contact us as soon as you think you may have trouble making a payment. The earlier you tell us, the more ways we may have to help. Email <a href="mailto:Admin@paycryptify.com">Admin@paycryptify.com</a>.</p><p>Your loan agreement explains what happens if a payment is late or missed. Please read it before you sign.</p></section><section id="lg-free-independent-help" class="lg-s"><h2><span class="lg-n2">7</span>Free, independent help</h2><p>If you are worried about debt, these US organizations offer free, independent information and help:</p><ul><li><a href="https://www.consumerfinance.gov/" target="_blank" rel="noopener">Consumer Financial Protection Bureau</a>: guides on loans, credit and your rights.</li><li><a href="https://www.nfcc.org/" target="_blank" rel="noopener">National Foundation for Credit Counseling</a>: free and low-cost credit counseling.</li></ul></section><section id="lg-protect-yourself-from-scams" class="lg-s"><h2><span class="lg-n2">8</span>Protect yourself from scams</h2><p>Scammers sometimes pretend to be lenders. A real lender will never ask you to pay money before you receive a loan, or ask for your crypto wallet details.</p><p>If you are unsure whether a message really comes from us, email <a href="mailto:Admin@paycryptify.com">Admin@paycryptify.com</a> before you reply.</p></section>
+<div class="lg-help"><div><h2>Questions about this page?</h2><p>Email us and we will reply as soon as we can.</p></div><a class="lg-btn" href="mailto:Admin@paycryptify.com">Email Admin@paycryptify.com</a></div>
+<p class="lg-addr"><span>Paycryptify</span><span>New York, USA</span><a href="mailto:Admin@paycryptify.com">Admin@paycryptify.com</a></p>
+</article>
+</div>
+</div>
+<script>(function(){
+var R=document.getElementById('pz-legal');if(!R)return;
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+/* show the current legal page tab on small screens */
+var tb=R.querySelector('.lg-tabs'),ct=tb&&tb.querySelector('[aria-current=page]');if(ct)tb.scrollLeft=ct.offsetLeft-tb.offsetLeft-6;
+var toc=R.querySelector('.lg-toc'),mq=matchMedia('(max-width:1020px)');
+/* on mobile the contents list starts closed; on desktop it always stays open */
+function fitToc(){toc.open=!mq.matches}fitToc();(mq.addEventListener?mq.addEventListener('change',fitToc):mq.addListener(fitToc));
+toc.querySelector('summary').addEventListener('click',function(e){if(!mq.matches)e.preventDefault()});
+var links=[].slice.call(R.querySelectorAll('.lg-toc a')),secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+var sm=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+links.forEach(function(a,i){a.addEventListener('click',function(e){e.preventDefault();if(mq.matches)toc.open=false;secs[i].scrollIntoView({behavior:sm,block:'start'});history.replaceState(null,'',a.getAttribute('href'))})});
+/* highlight the section on screen */
+function mark(){var y=window.innerHeight*0.3,cur=0;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<=y)cur=i});
+if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur=secs.length-1;
+links.forEach(function(a,i){a.setAttribute('aria-current',i===cur)})}
+window.addEventListener('scroll',mark,{passive:true});window.addEventListener('resize',mark);mark();
+})();
+</script>
+<!-- ===== paste to here ===== -->

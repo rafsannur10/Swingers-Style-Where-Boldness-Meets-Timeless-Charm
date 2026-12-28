@@ -127,7 +127,7 @@
 <div id="bl-root" data-send="/wp-admin/admin-ajax.php" data-next="https://loan.paycryptify.com/thank-you">
 <div class="home">
 <section class="hero">
-<div class="txt"><h1>Get cash without selling your bitcoin</h1><p class="sub">Choose how much you need and for how long. You do not hand over your bitcoin or any other property as security.</p><p class="risk">Loans are provided by Paycryptify, licence <mark>add number</mark>.</p></div>
+<div class="txt"><h1>Get cash without selling your bitcoin</h1><p class="sub">Choose how much you need and for how long. You do not hand over your bitcoin or any other property as security.</p></div>
 <div class="side"><div class="card">
 <div class="top"><div><span class="lab" id="bl-amt">I want to borrow</span><div class="big" data-a>$20,000</div></div><div><span class="lab">Interest rate</span><div class="rate" data-r>9.49%</div></div></div>
 <input type="range" min="0" max="400" step="0.5" value="33" aria-labelledby="bl-amt">

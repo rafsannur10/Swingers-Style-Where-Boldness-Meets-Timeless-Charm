@@ -30,9 +30,9 @@ background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
 #pz-end .go{background:var(--acc);color:#fff;border-radius:10px;padding:12px;text-align:center;font-weight:700;margin-top:10px}
 /* footer */
 #pz-end .en-ft{margin:44px -44px 0;background:#121f52;color:#c3cae6;padding:72px calc(44px + 5vw) 36px}
-#pz-end .en-g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px}
+#pz-end .en-g{display:grid;grid-template-columns:1.4fr 1fr 1.1fr 1.2fr;gap:40px}
 #pz-end .en-lg{display:inline-flex;align-items:center;gap:12px;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#fff}
-#pz-end .en-lg img{width:52px;height:52px;border-radius:12px;display:block;flex:none}
+#pz-end .en-lg img{height:64px;width:auto;max-width:none;display:block;margin-left:-8px}
 #pz-end .en-ab p{font-size:15.5px;line-height:1.6;margin-top:16px;max-width:24em}
 #pz-end .en-g h3{font-family:inherit!important;font-size:15px!important;line-height:1.4!important;font-weight:600!important;color:#fff!important;margin:0 0 14px!important;padding:0!important;letter-spacing:0!important;text-transform:none!important}
 #pz-end .en-g ul{list-style:none;margin:0;padding:0}
@@ -43,7 +43,6 @@ background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
 #pz-end .en-ct li{display:flex;gap:10px;align-items:flex-start}
 #pz-end .en-ct svg{flex:none;margin-top:2px;color:#8fa6ff}
 #pz-end .en-bt{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:14.5px;padding-top:26px;margin-top:44px;border-top:1px solid rgba(255,255,255,.14)}
-#pz-end mark{background:#ffe9a8;color:#4a3700;border-radius:5px;padding:1px 7px}
 @media(max-width:1020px){
 #pz-end{padding:0 16px}
 #pz-end .en-cta{grid-template-columns:1fr;padding:48px 22px;border-radius:24px}
@@ -66,26 +65,28 @@ background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
 <div class="en-ft">
 <div class="en-g">
 <div class="en-ab">
-<span class="en-lg"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Neon-Paycryptify-App-Icon.png" alt="" width="52" height="52" loading="lazy" decoding="async">Paycryptify</span>
+<a class="en-lg" href="#top" data-go="top" aria-label="Paycryptify home"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/PayCryptify-Gradient-Logo.png" alt="Paycryptify" width="2141" height="734" loading="lazy" decoding="async"></a>
 <p>Loans in US dollars for people who hold crypto. You keep your bitcoin.</p>
 </div>
-<nav aria-label="On this page"><h3>On this page</h3><ul>
-<li><a href="#pz-how">How it works</a></li>
-<li><a href="#pz-mkt">Live prices</a></li>
-<li><a href="#pz-faq">Questions</a></li>
+<nav aria-label="Menu"><h3>Menu</h3><ul>
+<li><a href="#top" data-go="top">Home</a></li>
 <li><a href="#pz-about">About us</a></li>
+<li><a href="#bl-root">Loans</a></li>
+<li><a href="#pz-how">How it works</a></li>
+<li><a href="#pz-faq">FAQ</a></li>
 </ul></nav>
 <nav aria-label="Legal"><h3>Legal</h3><ul>
-<!-- change these two links if your pages use other addresses -->
 <li><a href="/privacy-policy/">Privacy policy</a></li>
-<li><a href="/terms-and-conditions/">Loan terms</a></li>
+<li><a href="/terms-and-conditions/">Terms and conditions</a></li>
+<li><a href="/cookie-policy/">Cookie policy</a></li>
+<li><a href="/responsible-lending/">Responsible lending</a></li>
 </ul></nav>
 <div class="en-ct"><h3>Contact</h3><ul>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:Admin@paycryptify.com">Admin@paycryptify.com</a></li>
 <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>New York, USA</span></li>
 </ul></div>
 </div>
-<div class="en-bt"><span>Loans are provided by Paycryptify, licence <mark>add number</mark>.</span><span>&copy; <span class="en-yr">2026</span> Paycryptify. We never ask for your recovery phrase or private keys.</span></div>
+<div class="en-bt"><span>&copy; <span class="en-yr">2026</span> Paycryptify. All rights reserved.</span><span>We never ask for your recovery phrase or private keys.</span></div>
 </div>
 </footer>
 <script>
@@ -96,9 +97,12 @@ function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentE
 bleed();window.addEventListener('resize',bleed);
 R.querySelector('.en-yr').textContent=new Date().getFullYear();
 /* on other pages (thank you, privacy...) the links open the homepage instead */
-if(!document.getElementById('bl-root')){Array.prototype.forEach.call(R.querySelectorAll('a[href^="#"]'),function(a){a.setAttribute('href','/'+a.getAttribute('href'))})}
+if(!document.getElementById('bl-root')){Array.prototype.forEach.call(R.querySelectorAll('a[href^="#"]'),function(a){var h=a.getAttribute('href');a.removeAttribute('data-go');a.setAttribute('href',h==='#top'?'/':'/'+h)})}
 /* footer links scroll smoothly to the sections */
-Array.prototype.forEach.call(R.querySelectorAll('a[href^="#pz-"]'),function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t||t.hidden)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})});
+var sm=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
+Array.prototype.forEach.call(R.querySelectorAll('a[href^="#pz-"],a[href="#bl-root"],a[href="#top"]'),function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');e.preventDefault();
+function go(){if(h==='#top'){window.scrollTo({top:0,behavior:sm});return}var t=document.querySelector(h);if(t&&!t.hidden)t.scrollIntoView({behavior:sm})}
+if(location.hash==='#apply'){location.hash='';setTimeout(go,60)}else go()})});
 /* while the application form is open (#apply), keep only the footer */
 var cta=R.querySelector('.en-cta');
 function view(){cta.hidden=location.hash==='#apply';bleed()}
