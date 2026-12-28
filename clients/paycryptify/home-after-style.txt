@@ -1,0 +1,143 @@
+<!-- ===== PART 2: delete everything after </style> in your block and paste from here ===== -->
+<style>
+#bl-root .f input[type=file]{height:auto;min-height:54px;padding:10px 12px;line-height:1.4;cursor:pointer;font-size:16px}
+#bl-root .f input[type=file]::file-selector-button{font-family:inherit;font-size:16px;font-weight:600;margin-right:12px;padding:8px 14px;border:1.5px solid var(--b);border-radius:6px;background:var(--on);color:var(--ink);cursor:pointer}
+#bl-root .hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;overflow:hidden!important;opacity:0!important}
+#bl-root .go[disabled]{opacity:.7;cursor:wait}
+</style>
+<div id="bl-root" data-send="/wp-admin/admin-ajax.php" data-next="https://loan.paycryptify.com/thank-you">
+<div class="home">
+<section class="hero">
+<div class="txt"><h1>Get cash without selling your bitcoin</h1><p class="sub">Choose how much you need and for how long. You do not hand over your bitcoin or any other property as security.</p><p class="risk">Loans are provided by <mark>add legal company name</mark>, licence <mark>add number</mark>.</p></div>
+<div class="side"><div class="card">
+<div class="top"><div><span class="lab" id="bl-amt">I want to borrow</span><div class="big" data-a>$20,000</div></div><div><span class="lab">Interest rate</span><div class="rate" data-r>9.49%</div></div></div>
+<input type="range" min="0" max="400" step="0.5" value="33" aria-labelledby="bl-amt">
+<div class="tiers"><button type="button"><b>9.49%</b>Under $50K</button><button type="button"><b>8.99%</b>$50K to $99K</button><button type="button"><b>7.99%</b>$100K to $499K</button><button type="button"><b>6.49%</b>$500K to $2M</button></div>
+<span class="lab" style="margin-top:18px">Loan length</span>
+<div class="seg"><button type="button" data-m="12">1 year</button><button type="button" data-m="24">2 years</button></div>
+<button type="button" class="go" id="bl-go">Continue</button><p class="note">Your final offer may differ.</p>
+</div></div>
+</section>
+<div class="more">
+<section class="band"><h2>How it works</h2><ol class="how"><li><b>Choose your loan</b><span>Pick an amount from $5,000 to $2 million and a length of 1 or 2 years.</span></li><li><b>Fill in the application</b><span>Tell the lender about yourself, your address and your income.</span></li><li><b>Read your offer</b><span>If you are approved, check the full terms and total cost before you sign anything.</span></li></ol></section>
+<section class="band soft"><div class="two"><div><h2>Interest rates</h2><p class="lead2">Your rate depends on how much you borrow.</p></div><table><thead><tr><th scope="col">Loan amount</th><th scope="col">Interest rate</th></tr></thead><tbody><tr><td>Under $50,000</td><td>9.49%</td></tr><tr><td>$50,000 to $99,999</td><td>8.99%</td></tr><tr><td>$100,000 to $499,999</td><td>7.99%</td></tr><tr><td>$500,000 to $2 million</td><td>6.49%</td></tr></tbody></table></div></section>
+<section class="band"><div class="two"><div><h2>About the lender</h2><p class="lead2">Check these details on the regulator’s website before you apply.</p></div><dl class="co"><div><dt>Company</dt><dd><mark>Add legal company name</mark></dd></div><div><dt>Address</dt><dd><mark>Add office address and country</mark></dd></div><div><dt>Lending licence</dt><dd><mark>Add licence number</mark></dd></div><div><dt>Regulator</dt><dd><mark>Add regulator name and link</mark></dd></div><div><dt>Phone</dt><dd><mark>Add phone number</mark></dd></div><div><dt>Email</dt><dd><mark>Add company email</mark></dd></div></dl></div></section>
+<section class="band soft"><div class="two"><h2>Questions</h2><div class="faq"><details open><summary>Do I need to give my bitcoin as security?</summary><p>No. You do not hand over bitcoin or any other property.</p></details><details><summary>Do I pay anything before I receive the loan?</summary><p>No. Applying is free. If anyone asks you for a fee, tax or deposit to release a loan, do not pay it.</p></details><details><summary>Which documents will I need?</summary><p>A photo ID, such as a passport, and a proof of address from the last 3 months.</p></details><details><summary>Will you ask for my wallet password or recovery phrase?</summary><p>Never. Do not share them with anyone, including people who say they work here.</p></details></div></div></section>
+<footer class="foot"><p>Loans are provided by <mark>add legal company name</mark>, licence <mark>add number</mark>.</p><p><mark>Add links to the privacy policy and loan terms</mark></p></footer>
+</div>
+</div>
+<div class="app" hidden>
+<form class="form" novalidate enctype="multipart/form-data">
+<input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<ol class="steps"><li>1<span>. Loan</span></li><li>2<span>. About you</span></li><li>3<span>. Income</span></li><li>4<span>. Verification</span></li><li>5<span>. Review</span></li></ol>
+<section data-step="Loan"><h2 tabindex="-1">Your loan</h2><p class="lead">Check the amount and length. You can still change them.</p>
+<div class="top"><div><span class="lab" id="bl-amt2">I want to borrow</span><div class="big" data-a>$20,000</div></div><div><span class="lab">Interest rate</span><div class="rate" data-r>9.49%</div></div></div>
+<input type="range" min="0" max="400" step="0.5" value="33" aria-labelledby="bl-amt2">
+<div class="tiers"><button type="button"><b>9.49%</b>Under $50K</button><button type="button"><b>8.99%</b>$50K to $99K</button><button type="button"><b>7.99%</b>$100K to $499K</button><button type="button"><b>6.49%</b>$500K to $2M</button></div>
+<span class="lab" style="margin-top:18px">Loan length</span>
+<div class="seg"><button type="button" data-m="12">1 year</button><button type="button" data-m="24">2 years</button></div>
+<div class="g"><label class="f w"><span>What is the loan for?</span><select name="Loan purpose" required><option value="">Choose one</option><option>Home or property</option><option>Business</option><option>Paying off other debt</option><option>Vehicle</option><option>Medical costs</option><option>Education</option><option>Other personal use</option></select></label></div></section>
+<section data-step="About you" hidden><h2 tabindex="-1">About you</h2><p class="lead">Use your details exactly as they appear on your ID.</p>
+<div class="g"><label class="f"><span>First name</span><input name="First name" autocomplete="given-name" maxlength="80" required></label><label class="f"><span>Last name</span><input name="Last name" autocomplete="family-name" maxlength="80" required></label>
+<label class="f"><span>Date of birth</span><input name="Date of birth" type="date" autocomplete="bday" data-adult required></label><label class="f"><span>Nationality</span><select name="Nationality" data-countries required></select></label>
+<label class="f"><span>Phone number</span><input name="Phone number" type="tel" autocomplete="tel" maxlength="24" pattern="[+]?[0-9 .()\-]{7,24}" data-msg="Enter a phone number, for example +1 555 010 0199." required><i>Include the country code</i></label><label class="f"><span>Email</span><input name="Email" type="email" autocomplete="email" maxlength="120" data-msg="Enter an email address, for example name@example.com." required></label></div>
+<h3>Home address</h3>
+<div class="g"><label class="f w"><span>Street address</span><input name="Street address" autocomplete="address-line1" maxlength="120" required></label><label class="f w"><span>Apartment or unit (optional)</span><input name="Apartment or unit" autocomplete="address-line2" maxlength="60"></label>
+<label class="f"><span>City</span><input name="City" autocomplete="address-level2" maxlength="80" required></label><label class="f"><span>State or region</span><input name="State or region" autocomplete="address-level1" maxlength="80" required></label>
+<label class="f"><span>ZIP or postal code</span><input name="ZIP or postal code" autocomplete="postal-code" maxlength="16" required></label><label class="f"><span>Country</span><select name="Country" autocomplete="country-name" data-countries required></select></label>
+<label class="f w"><span>How long have you lived here?</span><select name="Time at address" required><option value="">Choose one</option><option>Less than 1 year</option><option>1 to 3 years</option><option>More than 3 years</option></select></label></div></section>
+<section data-step="Income" hidden><h2 tabindex="-1">Income</h2><p class="lead">This shows whether you can afford the repayments.</p>
+<div class="g"><label class="f"><span>Work status</span><select name="Work status" required><option value="">Choose one</option><option>Employed full time</option><option>Employed part time</option><option>Self-employed</option><option>Business owner</option><option>Retired</option><option>Student</option><option>Not working</option></select></label>
+<label class="f"><span>Main source of income</span><select name="Main source of income" required><option value="">Choose one</option><option>Salary or wages</option><option>Business income</option><option>Pension</option><option>Investments</option><option>Rental income</option><option>Benefits</option><option>Other</option></select></label>
+<label class="f" data-work><span>Employer or business name</span><input name="Employer or business" autocomplete="organization" maxlength="120" required></label><label class="f" data-work><span>Job title</span><input name="Job title" autocomplete="organization-title" maxlength="80" required></label>
+<label class="f"><span>Yearly income before tax</span><input name="Yearly income before tax" inputmode="numeric" data-money maxlength="14" required><i>In US dollars</i></label><label class="f"><span>Monthly debt payments</span><input name="Monthly debt payments" inputmode="numeric" data-money maxlength="14" required><i>Rent, mortgage, cards and loans. Enter 0 if none.</i></label></div>
+<p class="safe"><b>Never share your recovery phrase or private keys.</b> We will not ask for them, and nobody needs them to give you a loan.</p></section>
+<section data-step="Verification" hidden><h2 tabindex="-1">Verification</h2><p class="lead">Lenders must check who they lend to. Choose your documents and upload a clear photo or scan of each one.</p>
+<div class="g"><label class="f"><span>Photo ID</span><select name="Photo ID" required><option value="">Choose one</option><option>Passport</option><option>Driver’s license</option><option>National ID card</option><option>Residence permit</option></select></label><label class="f"><span>Country that issued it</span><select name="ID issued by" data-countries required></select></label>
+<label class="f w"><span>Upload your photo ID</span><input name="Photo ID file" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" required><i>JPG, PNG or PDF, up to 3 MB. All four corners must be visible.</i></label>
+<label class="f w"><span>Proof of address</span><select name="Proof of address" required><option value="">Choose one</option><option>Utility bill</option><option>Bank statement</option><option>Government letter</option><option>Rental agreement</option></select><i>Dated within the last 3 months</i></label>
+<label class="f w"><span>Upload your proof of address</span><input name="Proof of address file" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" required><i>JPG, PNG or PDF, up to 3 MB. Your name and address must be easy to read.</i></label></div>
+<p class="safe"><b>Check your files before you continue.</b> Every word should be easy to read and nothing should be cut off.</p></section>
+<section data-step="Review" hidden><h2 tabindex="-1">Review and send</h2><p class="lead">Check your answers before you send them.</p><div id="bl-rev"></div>
+<h3 style="margin-top:36px">Your agreement</h3>
+<label class="ck"><input type="checkbox" name="Details are true" value="Yes" required><span>My details are true, and I am applying for myself.</span></label>
+<label class="ck"><input type="checkbox" name="Agrees to checks" value="Yes" required><span>I agree to checks on my identity, address and income.</span></label>
+<label class="ck"><input type="checkbox" name="Agrees to contact" value="Yes" required><span>I agree to be contacted about this application by phone and email.</span></label>
+<p class="safe">Applying is free. Do not pay anyone a fee to release a loan.</p></section>
+<section id="bl-done" hidden><h2 tabindex="-1"></h2><p class="lead"></p></section>
+<p class="fail" role="alert" hidden></p>
+<div class="nav"><button type="button" class="back">Back</button><button type="submit" class="go">Continue</button></div>
+</form>
+<aside class="sum" aria-label="Loan summary"><div class="stick"><div class="box"><span class="lab">You want to borrow</span><div class="big" data-a></div><div class="line"><span>Interest rate</span><b data-r></b></div><div class="line"><span>Loan length</span><b data-t></b></div></div></div></aside>
+</div>
+</div>
+<script>
+(function(){
+/* RATES: from amount, to amount, slider step, interest rate */
+var T=[[5000,50000,500,9.49],[50000,100000,1000,8.99],[100000,500000,5000,7.99],[500000,2000000,25000,6.49]];
+var R=document.getElementById('bl-root');
+var one=function(s){return R.querySelector(s)},all=function(s){return Array.prototype.slice.call(R.querySelectorAll(s))};
+var money=function(n){return '$'+Math.round(n).toLocaleString('en-US')},term=function(m){return m===12?'1 year':'2 years'};
+var Q=new URLSearchParams(location.search),a=Number(Q.get('amount'))||20000,m=Number(Q.get('months'))||12;
+a=Math.min(2000000,Math.max(5000,a));if([12,24].indexOf(m)===-1)m=12;
+var tier=function(v){return v<50000?0:v<100000?1:v<500000?2:3};
+function put(s,t){all(s).forEach(function(e){e.textContent=t})}
+function draw(move){var i=tier(a),t=T[i],p=i*100+(a-t[0])/(t[1]-t[0])*100,rs=all('input[type=range]');
+put('[data-a]',money(a));put('[data-r]',t[3].toFixed(2)+'%');put('[data-t]',term(m));
+rs.forEach(function(r){if(r!==move)r.value=p;r.style.setProperty('--p',p/4+'%');r.setAttribute('aria-valuetext',money(a))});
+all('.tiers button').forEach(function(b,k){b.setAttribute('aria-pressed',k%4===i)});all('.seg button').forEach(function(b){b.setAttribute('aria-pressed',Number(b.dataset.m)===m)})}
+all('input[type=range]').forEach(function(r){r.addEventListener('input',function(e){var x=Number(e.target.value),i=Math.min(3,Math.floor(x/100)),t=T[i];a=Math.round((t[0]+(x-i*100)/100*(t[1]-t[0]))/t[2])*t[2];draw(e.target)})});
+all('.tiers button').forEach(function(b,k){b.addEventListener('click',function(){a=T[k%4][0];draw()})});
+all('.seg button').forEach(function(b){b.addEventListener('click',function(){m=Number(b.dataset.m);draw()})});
+/* Fill the whole screen width, even inside a boxed Elementor section */
+function fit(){R.style.width='auto';R.style.marginLeft='0';var w=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=w+'px';R.style.marginLeft=(-x)+'px'}
+fit();window.addEventListener('resize',fit);window.addEventListener('load',fit);
+draw();
+var form=one('form'),S=all('[data-step]'),at=0,busy=false,back=one('.back'),go=one('.nav .go'),fail=one('.fail');
+/* Country lists */
+var codes='AF AL DZ AD AO AG AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BA BW BR BN BG BF BI KH CM CA CV CF TD CL CN CO KM CG CD CR CI HR CU CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GA GM GE DE GH GR GD GT GN GW GY HT HN HK HU IS IN ID IR IQ IE IL IT JM JP JO KZ KE KI KP KR KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MR MU MX FM MD MC MN ME MA MZ MM NA NR NP NL NZ NI NE NG MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RO RU RW KN LC VC WS SM ST SA SN RS SC SL SG SK SI SB SO ZA SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TV UG UA AE GB US UY UZ VU VA VE VN YE ZM ZW'.split(' ');
+var names=new Intl.DisplayNames(['en'],{type:'region'}),list=codes.map(function(c){return names.of(c)}).sort(function(x,y){return x.localeCompare(y)});
+all('[data-countries]').forEach(function(s){s.add(new Option('Choose one',''));list.forEach(function(n){s.add(new Option(n,n))})});
+/* Checks */
+var MAXF=3*1024*1024;
+function digits(v){return v.replace(/[^0-9]/g,'')}
+function problem(e){
+if(e.disabled)return '';
+if(e.type==='checkbox')return e.checked?'':'Tick this box to continue.';
+if(e.type==='file'){var f=e.files&&e.files[0];if(!f)return e.required?'Upload a file.':'';if(!/\.(jpe?g|png|pdf)$/i.test(f.name))return 'Upload a JPG, PNG or PDF file.';return f.size>MAXF?'This file is larger than 3 MB. Upload a smaller one.':''}
+var v=e.value.trim();
+if(!v)return e.required?(e.tagName==='SELECT'?'Choose an answer.':'Fill in this field.'):'';
+if(e.hasAttribute('data-money'))return digits(v)?'':'Enter a number, for example 60,000.';
+if(e.hasAttribute('data-adult')){var d=new Date(v+'T00:00'),n=new Date(),y=n.getFullYear()-d.getFullYear();if(new Date(n.getFullYear(),d.getMonth(),d.getDate())>n)y--;if(isNaN(y)||y>110)return 'Check your date of birth.';return y<18?'You must be 18 or older to apply.':''}
+return e.checkValidity()?'':(e.dataset.msg||'Check this answer.')}
+function mark(e){var l=e.closest('label'),t=problem(e),x=l.querySelector('.e');if(x)x.remove();l.classList.toggle('bad',Boolean(t));if(t){x=document.createElement('span');x.className='e';x.id='bl-e'+Math.random().toString(36).slice(2);x.textContent=t;l.appendChild(x);e.setAttribute('aria-invalid','true');e.setAttribute('aria-describedby',x.id)}else{e.removeAttribute('aria-invalid');e.removeAttribute('aria-describedby')}return !t}
+function fields(s){return Array.prototype.slice.call(s.querySelectorAll('[name]'))}
+form.addEventListener('change',function(e){if(e.target.name&&e.target.closest('label')){if(e.target.hasAttribute('data-money')){var d=digits(e.target.value);e.target.value=d?'$'+Number(d).toLocaleString('en-US'):''}mark(e.target)}if(e.target.name==='Work status')work()});
+function work(){var off=['Retired','Student','Not working'].indexOf(form.elements['Work status'].value)!==-1;all('[data-work]').forEach(function(l){l.hidden=off;l.querySelector('input').disabled=off})}
+/* Review page */
+function review(){var box=document.getElementById('bl-rev');box.textContent='';S.slice(0,4).forEach(function(s,i){var w=document.createElement('div'),h=document.createElement('header'),t=document.createElement('h3'),b=document.createElement('button');w.className='rev';t.textContent=s.dataset.step;b.type='button';b.textContent='Change';b.setAttribute('aria-label','Change '+s.dataset.step);b.addEventListener('click',function(){show(i)});h.appendChild(t);h.appendChild(b);w.appendChild(h);
+var rows=i===0?[['Amount',money(a)],['Interest rate',T[tier(a)][3].toFixed(2)+'%'],['Loan length',term(m)]]:[];
+fields(s).forEach(function(e){if(e.disabled)return;if(e.type==='file'){if(e.files[0])rows.push([e.name,e.files[0].name])}else if(e.value)rows.push([e.name,e.value])});
+rows.forEach(function(r){var l=document.createElement('div'),x=document.createElement('span'),y=document.createElement('b');l.className='line';x.textContent=r[0];y.textContent=r[1];l.appendChild(x);l.appendChild(y);w.appendChild(l)});box.appendChild(w)})}
+function show(n,quiet){at=n;S.forEach(function(s,i){s.hidden=i!==n});all('.steps li').forEach(function(l,i){l.className=i<n?'done':'';if(i===n)l.setAttribute('aria-current','step');else l.removeAttribute('aria-current')});go.textContent=n===4?'Send application':'Continue';fail.hidden=true;if(n===4)review();if(!quiet){R.scrollIntoView();S[n].querySelector('h2').focus({preventScroll:true})}}
+back.addEventListener('click',function(){if(at)show(at-1);else{location.hash='';view()}});
+function done(title,text){S.forEach(function(s){s.hidden=true});one('.nav').hidden=true;one('.steps').hidden=true;var d=document.getElementById('bl-done');d.querySelector('h2').textContent=title;d.querySelector('p').textContent=text;d.hidden=false;R.scrollIntoView();d.querySelector('h2').focus({preventScroll:true})}
+function reset(msg){busy=false;go.disabled=false;go.textContent='Send application';if(msg){fail.textContent=msg;fail.hidden=false}}
+form.addEventListener('submit',function(ev){ev.preventDefault();if(busy)return;
+var bad=fields(S[at]).filter(function(e){return !mark(e)});if(bad.length){bad[0].focus();return}
+if(at!==4){show(at+1);return}
+var url=R.dataset.send;
+if(!url){done('Test finished. Nothing was sent.','This form is in test mode, so no details were sent or saved.');return}
+var data=new FormData(form);data.append('action','pcy_loan');data.append('Loan amount',money(a));data.append('Interest rate',T[tier(a)][3].toFixed(2)+'%');data.append('Loan length',term(m));
+busy=true;go.disabled=true;go.textContent='Sending…';fail.hidden=true;
+fetch(url,{method:'POST',body:data,credentials:'same-origin'}).then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw j;location.href=R.dataset.next}).catch(function(j){reset(j&&j.data&&j.data.msg?'Your application was not sent. '+j.data.msg:'Your application was not sent. Check your internet connection and try again.')})});
+window.addEventListener('pageshow',function(){if(busy)reset()});
+work();show(0,true);
+/* Continue opens the form on this same page. The browser's back button returns to the first screen. */
+var hero=one('.home'),app=one('.app');
+function view(){var f=location.hash==='#apply';if(app.hidden!==f)return;hero.hidden=f;app.hidden=!f;fit();if(f)show(at);else R.scrollIntoView()}
+document.getElementById('bl-go').addEventListener('click',function(){location.hash='apply';view()});
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
