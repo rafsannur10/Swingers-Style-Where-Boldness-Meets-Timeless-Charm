@@ -3,6 +3,8 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
 #pz-nav{--ink:#1a2b6d;position:fixed;left:0;right:0;top:0;z-index:9990;padding:16px 44px 0;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4;text-align:left;pointer-events:none}
+/* hide the theme's own empty header (Hello Elementor) */
+#site-header.site-header,header.site-header.dynamic-header{display:none!important}
 body.admin-bar #pz-nav{top:32px}
 @media(max-width:782px){body.admin-bar #pz-nav{top:46px}}
 #pz-nav *,#pz-nav *::before,#pz-nav *::after{box-sizing:border-box}

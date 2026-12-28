@@ -2,6 +2,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
 <style>
+/* hide the theme's own footer (Hello Elementor) */
+#site-footer.site-footer,footer.site-footer.dynamic-footer{display:none!important}
 #pz-end{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;
 box-sizing:border-box;position:relative;width:100%;padding:44px 44px 0;font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
 background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
