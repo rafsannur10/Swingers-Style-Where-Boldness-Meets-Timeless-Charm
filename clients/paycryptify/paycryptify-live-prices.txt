@@ -61,7 +61,8 @@ background:radial-gradient(70% 90% at 50% 100%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
 (function(){
 var R=document.getElementById('pz-mkt');if(!R)return;
 /* coins to show: CoinGecko id, Coinbase pair */
-var C=[['bitcoin','BTC-USD'],['ethereum','ETH-USD'],['solana','SOL-USD'],['ripple','XRP-USD'],['dogecoin','DOGE-USD'],['litecoin','LTC-USD']];
+var C=[['bitcoin','BTC-USD'],['ethereum','ETH-USD'],['binancecoin','BNB-USD'],['tron',''],['tether','USDT-USD'],['usd-coin','']];
+/* TRON and USDC have no Coinbase USD pair, so they update from CoinGecko every 60 seconds */
 var tb=R.querySelector('tbody'),st=R.querySelector('.mk-st'),lv=R.querySelector('.mk-live'),row={},last={};
 /* full width without sideways scroll */
 function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
@@ -94,9 +95,9 @@ R.classList.remove('err');if(!ws)st.textContent='Updated '+time();
 }
 load();setInterval(function(){if(!document.hidden)load()},60000);
 /* 2) Coinbase: live price ticks, no key needed */
-var ws=null,wait=5000,pair={};C.forEach(function(c){pair[c[1]]=c[0]});
+var ws=null,wait=5000,pair={};C.forEach(function(c){if(c[1])pair[c[1]]=c[0]});
 function live(){try{var s=new WebSocket('wss://ws-feed.exchange.coinbase.com');}catch(e){return}
-s.onopen=function(){s.send(JSON.stringify({type:'subscribe',product_ids:C.map(function(c){return c[1]}),channels:['ticker']}))};
+s.onopen=function(){s.send(JSON.stringify({type:'subscribe',product_ids:Object.keys(pair),channels:['ticker']}))};
 s.onmessage=function(e){var m;try{m=JSON.parse(e.data)}catch(x){return}if(m.type!=='ticker'||!pair[m.product_id])return;
 if(!ws){ws=s;wait=5000;lv.classList.add('on');st.textContent='Live'}setPrice(pair[m.product_id],parseFloat(m.price))};
 s.onclose=function(){if(ws===s){ws=null;lv.classList.remove('on');st.textContent='Updated '+time()}setTimeout(live,wait);wait=Math.min(wait*2,120000)};
