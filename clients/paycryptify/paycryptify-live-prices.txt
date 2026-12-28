@@ -1,0 +1,110 @@
+<!-- ===== Elementor HTML block: Paycryptify live crypto prices (free APIs: CoinGecko + Coinbase). Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-mkt{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;--line:#e6e9f2;--up:#0f8a5f;--dn:#c4362b;
+box-sizing:border-box;position:relative;width:100%;padding:72px 44px 96px;font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
+background:radial-gradient(70% 90% at 50% 100%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-mkt[hidden]{display:none!important}
+#pz-mkt *,#pz-mkt *::before,#pz-mkt *::after{box-sizing:border-box}
+#pz-mkt .mk-w{max-width:1352px;margin:0 auto}
+#pz-mkt .mk-hd{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 40px;flex-wrap:wrap;margin-bottom:32px;padding:0 clamp(0px,2vw,24px)}
+#pz-mkt h2.mk-h{font-family:inherit!important;font-size:clamp(36px,3.4vw,56px)!important;line-height:1.06!important;letter-spacing:-.04em!important;font-weight:700!important;color:var(--ink)!important;margin:0!important;padding:0!important;text-transform:none!important}
+#pz-mkt p.mk-lead{font-size:clamp(17px,1.25vw,20px);line-height:1.55;color:var(--mut);max-width:32em;margin:16px 0 0;padding:0}
+#pz-mkt .mk-live{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--mut);white-space:nowrap}
+#pz-mkt .mk-dot{width:10px;height:10px;border-radius:50%;background:#9aa3bd;flex:none}
+#pz-mkt .mk-live.on .mk-dot{background:#1fbf7a;box-shadow:0 0 0 0 rgba(31,191,122,.5);animation:mkp 2s infinite}
+@keyframes mkp{70%{box-shadow:0 0 0 9px rgba(31,191,122,0)}100%{box-shadow:0 0 0 0 rgba(31,191,122,0)}}
+#pz-mkt .mk-card{background:#fff;border-radius:28px;padding:10px 32px 18px;box-shadow:0 34px 70px -34px rgba(26,43,109,.4)}
+#pz-mkt table.mk-t{width:100%;border-collapse:collapse;margin:0;border:0;font-variant-numeric:tabular-nums}
+#pz-mkt .mk-t th,#pz-mkt .mk-t td{border:0;background:none;padding:18px 12px;text-align:right;vertical-align:middle;white-space:nowrap}
+#pz-mkt .mk-t th{font-size:14px;font-weight:500;color:var(--mut);padding-top:20px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+#pz-mkt .mk-t td{font-size:17px;border-bottom:1px solid var(--line);color:var(--txt)}
+#pz-mkt .mk-t tr:last-child td{border-bottom:0}
+#pz-mkt .mk-t th:first-child,#pz-mkt .mk-t td:first-child{text-align:left;padding-left:0}
+#pz-mkt .mk-t th:last-child,#pz-mkt .mk-t td:last-child{padding-right:0}
+#pz-mkt .mk-c{display:flex;align-items:center;gap:14px}
+#pz-mkt .mk-c img{width:36px;height:36px;border-radius:50%;flex:none}
+#pz-mkt .mk-c b{font-weight:700;color:var(--ink);font-size:17px}
+#pz-mkt .mk-c span{color:var(--mut);font-size:14px;margin-left:2px}
+#pz-mkt td.mk-p{font-weight:700;font-size:18px;color:var(--ink);transition:background-color .6s}
+#pz-mkt td.mk-p.u{background:rgba(31,191,122,.12)}#pz-mkt td.mk-p.d{background:rgba(196,54,43,.1)}
+#pz-mkt .mk-ch{font-weight:600}#pz-mkt .mk-ch.u{color:var(--up)}#pz-mkt .mk-ch.d{color:var(--dn)}
+#pz-mkt .mk-sp svg{display:block;margin-left:auto}
+#pz-mkt .mk-sk{display:inline-block;height:14px;width:70px;border-radius:6px;background:linear-gradient(90deg,#eef1f9,#e2e7f5,#eef1f9);background-size:200% 100%;animation:mks 1.2s infinite linear;vertical-align:middle}
+@keyframes mks{to{background-position:-200% 0}}
+#pz-mkt .mk-ft{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:14px;color:var(--mut);margin-top:18px;padding:0 clamp(0px,2vw,24px)}
+#pz-mkt .mk-ft a{color:var(--ink)!important;text-decoration:underline!important;text-underline-offset:3px}
+#pz-mkt .mk-err{display:none;padding:28px 0;color:var(--mut);font-size:16px}
+#pz-mkt.err .mk-err{display:block}#pz-mkt.err table.mk-t{display:none}
+@media(prefers-reduced-motion:reduce){#pz-mkt .mk-live.on .mk-dot,#pz-mkt .mk-sk{animation:none}#pz-mkt td.mk-p{transition:none}}
+@media(max-width:1020px){#pz-mkt{padding:56px 16px 64px}#pz-mkt .mk-card{padding:4px 18px 8px;border-radius:24px}#pz-mkt .mk-cap{display:none}}
+@media(max-width:640px){#pz-mkt .mk-sp{display:none}#pz-mkt .mk-t th,#pz-mkt .mk-t td{padding:16px 6px}#pz-mkt .mk-t td{font-size:16px}#pz-mkt td.mk-p{font-size:16px}#pz-mkt .mk-c{gap:10px}#pz-mkt .mk-c img{width:30px;height:30px}#pz-mkt .mk-c span{display:block;margin:0}}
+</style>
+<section id="pz-mkt" aria-labelledby="mk-h">
+<div class="mk-w">
+<div class="mk-hd">
+<div><h2 class="mk-h" id="mk-h">Live crypto prices</h2><p class="mk-lead">See what the main coins are worth right now, in US dollars.</p></div>
+<span class="mk-live" aria-live="polite"><i class="mk-dot"></i><span class="mk-st">Loading prices&hellip;</span></span>
+</div>
+<div class="mk-card">
+<table class="mk-t">
+<thead><tr><th scope="col">Coin</th><th scope="col">Price</th><th scope="col">24h change</th><th scope="col" class="mk-sp">Last 7 days</th><th scope="col" class="mk-cap">Market value</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="mk-err">Prices could not load right now. Refresh the page to try again.</p>
+</div>
+<div class="mk-ft"><span>Prices are for information only and can change quickly.</span><span>Data from <a href="https://www.coingecko.com/" target="_blank" rel="noopener nofollow">CoinGecko</a> and <a href="https://www.coinbase.com/" target="_blank" rel="noopener nofollow">Coinbase</a></span></div>
+</div>
+</section>
+<script>
+(function(){
+var R=document.getElementById('pz-mkt');if(!R)return;
+/* coins to show: CoinGecko id, Coinbase pair */
+var C=[['bitcoin','BTC-USD'],['ethereum','ETH-USD'],['solana','SOL-USD'],['ripple','XRP-USD'],['dogecoin','DOGE-USD'],['litecoin','LTC-USD']];
+var tb=R.querySelector('tbody'),st=R.querySelector('.mk-st'),lv=R.querySelector('.mk-live'),row={},last={};
+/* full width without sideways scroll */
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+function usd(v){var d=v>=1000?2:v>=1?2:v>=0.01?4:6;return '$'+v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
+function big(v){return v>=1e12?'$'+(v/1e12).toFixed(2)+'T':v>=1e9?'$'+(v/1e9).toFixed(1)+'B':'$'+(v/1e6).toFixed(0)+'M'}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function spark(a,up){if(!a||a.length<2)return '';var w=132,h=40,mn=Math.min.apply(0,a),mx=Math.max.apply(0,a),r=mx-mn||1,s=Math.max(1,Math.floor(a.length/60)),p=[];
+for(var i=0;i<a.length;i+=s)p.push((i/(a.length-1)*w).toFixed(1)+','+(h-2-(a[i]-mn)/r*(h-4)).toFixed(1));
+return '<svg width="'+w+'" height="'+h+'" viewBox="0 0 '+w+' '+h+'" aria-hidden="true"><polyline fill="none" stroke="'+(up?'#0f8a5f':'#c4362b')+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="'+p.join(' ')+'"/></svg>'}
+/* loading rows */
+tb.innerHTML=C.map(function(){return '<tr><td><span class="mk-sk" style="width:140px"></span></td><td><span class="mk-sk"></span></td><td><span class="mk-sk"></span></td><td class="mk-sp"><span class="mk-sk" style="width:120px"></span></td><td class="mk-cap"><span class="mk-sk"></span></td></tr>'}).join('');
+function time(){return new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})}
+function setPrice(id,v){var r=row[id];if(!r||!v)return;var o=last[id];last[id]=v;r.p.textContent=usd(v);
+if(o&&o!==v){r.p.classList.remove('u','d');void r.p.offsetWidth;r.p.classList.add(v>o?'u':'d');clearTimeout(r.t);r.t=setTimeout(function(){r.p.classList.remove('u','d')},700)}}
+/* 1) CoinGecko: price, 24h change, 7-day chart, market value. Refreshes every 60 seconds. */
+var built=false;
+function load(){
+fetch('https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids='+C.map(function(c){return c[0]}).join(',')+'&sparkline=true&price_change_percentage=24h')
+.then(function(r){if(!r.ok)throw r.status;return r.json()}).then(function(d){
+var by={};d.forEach(function(x){by[x.id]=x});
+if(!built){tb.innerHTML='';C.forEach(function(c){var x=by[c[0]];if(!x)return;var tr=document.createElement('tr');
+tr.innerHTML='<td><div class="mk-c"><img src="'+esc(x.image)+'" alt="" loading="lazy" width="36" height="36"><div><b>'+esc(x.name)+'</b> <span>'+esc(String(x.symbol).toUpperCase())+'</span></div></div></td><td class="mk-p"></td><td class="mk-ch"></td><td class="mk-sp"></td><td class="mk-cap"></td>';
+tb.appendChild(tr);row[c[0]]={p:tr.children[1],c:tr.children[2],s:tr.children[3],m:tr.children[4]}});built=true}
+C.forEach(function(c){var x=by[c[0]],r=row[c[0]];if(!x||!r)return;var ch=x.price_change_percentage_24h||0,up=ch>=0;
+setPrice(c[0],x.current_price);r.c.textContent=(up?'+':'')+ch.toFixed(2)+'%';r.c.className='mk-ch '+(up?'u':'d');
+r.s.innerHTML=spark(x.sparkline_in_7d&&x.sparkline_in_7d.price,(x.sparkline_in_7d.price.slice(-1)[0]>=x.sparkline_in_7d.price[0]));r.m.textContent=big(x.market_cap||0)});
+R.classList.remove('err');if(!ws)st.textContent='Updated '+time();
+}).catch(function(){if(!built){R.classList.add('err');st.textContent='Prices unavailable'}});
+}
+load();setInterval(function(){if(!document.hidden)load()},60000);
+/* 2) Coinbase: live price ticks, no key needed */
+var ws=null,wait=5000,pair={};C.forEach(function(c){pair[c[1]]=c[0]});
+function live(){try{var s=new WebSocket('wss://ws-feed.exchange.coinbase.com');}catch(e){return}
+s.onopen=function(){s.send(JSON.stringify({type:'subscribe',product_ids:C.map(function(c){return c[1]}),channels:['ticker']}))};
+s.onmessage=function(e){var m;try{m=JSON.parse(e.data)}catch(x){return}if(m.type!=='ticker'||!pair[m.product_id])return;
+if(!ws){ws=s;wait=5000;lv.classList.add('on');st.textContent='Live'}setPrice(pair[m.product_id],parseFloat(m.price))};
+s.onclose=function(){if(ws===s){ws=null;lv.classList.remove('on');st.textContent='Updated '+time()}setTimeout(live,wait);wait=Math.min(wait*2,120000)};
+s.onerror=function(){try{s.close()}catch(x){}}}
+live();
+/* Apply now opens the form (#apply). Hide this section while the form is open. */
+function view(){R.hidden=location.hash==='#apply';if(!R.hidden)bleed()}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
