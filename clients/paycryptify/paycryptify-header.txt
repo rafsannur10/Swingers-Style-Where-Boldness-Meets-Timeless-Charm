@@ -1,0 +1,117 @@
+<!-- ===== Elementor HTML block: Paycryptify header (one page). Put it at the very top of the page. Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-nav{--ink:#1a2b6d;position:fixed;left:0;right:0;top:0;z-index:9990;padding:16px 44px 0;font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.4;text-align:left;pointer-events:none}
+body.admin-bar #pz-nav{top:32px}
+@media(max-width:782px){body.admin-bar #pz-nav{top:46px}}
+#pz-nav *,#pz-nav *::before,#pz-nav *::after{box-sizing:border-box}
+#pz-nav .nv-bar{pointer-events:auto;max-width:1352px;margin:0 auto;border-radius:20px;background:linear-gradient(155deg,#3d66ff,#2F5BFF 45%,#1f45d6);box-shadow:0 20px 40px -24px rgba(26,43,109,.55);transition:box-shadow .25s}
+#pz-nav.nv-sc .nv-bar{box-shadow:0 22px 44px -18px rgba(26,43,109,.7)}
+#pz-nav .nv-in{display:flex;align-items:center;gap:32px;height:76px;padding:0 14px 0 20px}
+#pz-nav a{text-decoration:none!important}
+#pz-nav a:focus-visible,#pz-nav button:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
+#pz-nav a.nv-br{display:inline-flex;align-items:center;gap:10px;flex:none;color:#fff!important;font-size:21px;font-weight:700;letter-spacing:-.02em}
+#pz-nav a.nv-br img{width:40px;height:40px;border-radius:10px;display:block}
+#pz-nav ul.nv-ln{display:flex;gap:28px;list-style:none;margin:0 0 0 4px;padding:0}
+#pz-nav ul.nv-ln li{margin:0;padding:0}#pz-nav ul.nv-ln li::marker{content:none}
+#pz-nav ul.nv-ln a{position:relative;display:block;padding:8px 0;color:#dbe2ff!important;font-size:16px;font-weight:500;transition:color .15s}
+#pz-nav ul.nv-ln a:hover,#pz-nav ul.nv-ln a[aria-current=true]{color:#fff!important}
+#pz-nav ul.nv-ln a[aria-current=true]::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:#fff}
+#pz-nav .nv-cta{display:flex;align-items:center;gap:12px;margin-left:auto}
+#pz-nav a.nv-b{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 20px;border-radius:10px;font:600 15.5px/1 "DM Sans",sans-serif!important;white-space:nowrap;transition:background .15s}
+#pz-nav a.nv-s{background:rgba(255,255,255,.14)!important;border:1.5px solid rgba(255,255,255,.35);color:#fff!important}
+#pz-nav a.nv-s:hover{background:rgba(255,255,255,.24)!important}
+#pz-nav a.nv-p{background:#fff!important;color:var(--ink)!important}
+#pz-nav a.nv-p:hover{background:#e6ecff!important}
+#pz-nav button.nv-mb{all:unset;box-sizing:border-box;display:none;width:42px;height:42px;border-radius:10px;border:1.5px solid rgba(255,255,255,.35);cursor:pointer;position:relative;flex:none}
+#pz-nav button.nv-mb i{position:absolute;left:11px;width:18px;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+#pz-nav button.nv-mb i:nth-child(1){top:13px}#pz-nav button.nv-mb i:nth-child(2){top:19px}#pz-nav button.nv-mb i:nth-child(3){top:25px}
+#pz-nav button.nv-mb[aria-expanded=true] i:nth-child(1){transform:translateY(6px) rotate(45deg)}
+#pz-nav button.nv-mb[aria-expanded=true] i:nth-child(2){opacity:0}
+#pz-nav button.nv-mb[aria-expanded=true] i:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+#pz-nav .nv-menu{display:none;padding:4px 16px 18px}
+#pz-nav .nv-menu[hidden]{display:none!important}
+#pz-nav .nv-menu a{display:block;padding:14px 4px;border-top:1px solid rgba(255,255,255,.16);color:#fff!important;font-size:17px;font-weight:500}
+#pz-nav .nv-menu a.nv-s{margin-top:14px;border-top:0;display:flex;height:48px;width:100%}
+/* room for the fixed header at the top of the page */
+#pz-hero{padding-top:92px!important}
+#pz-nav-sp{display:none;height:92px}
+#pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:104px}
+@media(max-width:1180px){#pz-nav ul.nv-ln{gap:20px}#pz-nav .nv-in{gap:22px}}
+@media(max-width:1020px){
+#pz-nav{padding:12px 12px 0}
+#pz-nav .nv-bar{border-radius:16px}
+#pz-nav .nv-in{height:64px;gap:8px;padding:0 10px 0 14px}
+#pz-nav ul.nv-ln,#pz-nav .nv-cta a.nv-s{display:none}
+#pz-nav .nv-cta{gap:8px}
+#pz-nav button.nv-mb{display:block}
+#pz-nav .nv-menu{display:block}
+#pz-nav a.nv-b{height:42px;padding:0 13px;font-size:14.5px!important}
+#pz-nav a.nv-br{font-size:18px;gap:8px}#pz-nav a.nv-br img{width:32px;height:32px}
+#pz-hero{padding-top:76px!important}#pz-nav-sp{height:76px}
+#pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:86px}}
+@media(prefers-reduced-motion:reduce){#pz-nav *{transition:none!important}}
+</style>
+<header id="pz-nav">
+<div class="nv-bar">
+<div class="nv-in">
+<a class="nv-br" href="#top" data-go="top"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Neon-Paycryptify-App-Icon.png" alt="" width="40" height="40" decoding="async">Paycryptify</a>
+<nav aria-label="Main"><ul class="nv-ln">
+<li><a href="#top" data-go="top">Home</a></li>
+<li><a href="#pz-about" data-go="pz-about">About us</a></li>
+<li><a href="#bl-root" data-go="bl-root">Loans</a></li>
+<li><a href="#pz-how" data-go="pz-how">How it works</a></li>
+<li><a href="#pz-faq" data-go="pz-faq">FAQ</a></li>
+</ul></nav>
+<div class="nv-cta">
+<a class="nv-b nv-s" href="https://paycryptify.com/">Open account</a>
+<a class="nv-b nv-p" href="#apply" data-apply>Apply for a loan</a>
+<button type="button" class="nv-mb" aria-expanded="false" aria-controls="nv-menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+</div>
+<div class="nv-menu" id="nv-menu" hidden>
+<a href="#top" data-go="top">Home</a>
+<a href="#pz-about" data-go="pz-about">About us</a>
+<a href="#bl-root" data-go="bl-root">Loans</a>
+<a href="#pz-how" data-go="pz-how">How it works</a>
+<a href="#pz-faq" data-go="pz-faq">FAQ</a>
+<a class="nv-b nv-s" href="https://paycryptify.com/">Open account</a>
+</div>
+</div>
+</header>
+<div id="pz-nav-sp" aria-hidden="true"></div>
+<script>
+(function(){
+var N=document.getElementById('pz-nav');if(!N)return;
+/* move the header to the top of <body> so no Elementor container can trap it */
+if(N.parentNode!==document.body)document.body.insertBefore(N,document.body.firstChild);
+var sp=document.getElementById('pz-nav-sp'),mb=N.querySelector('.nv-mb'),menu=document.getElementById('nv-menu');
+function setMenu(o){mb.setAttribute('aria-expanded',o);menu.hidden=!o}
+mb.addEventListener('click',function(){setMenu(menu.hidden)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){setMenu(false);mb.focus()}});
+document.addEventListener('click',function(e){if(!menu.hidden&&!N.contains(e.target))setMenu(false)});
+var smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function go(id){var t=id==='top'?null:document.getElementById(id);
+if(t)t.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'});else window.scrollTo({top:0,behavior:smooth?'smooth':'auto'})}
+/* section links: if the form is open, close it first, then scroll */
+Array.prototype.forEach.call(N.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();setMenu(false);var id=a.getAttribute('data-go');
+if(location.hash==='#apply'){location.hash='';setTimeout(function(){go(id)},60)}else go(id)})});
+N.querySelector('[data-apply]').addEventListener('click',function(){setMenu(false)});
+/* shadow once the page scrolls */
+function sc(){N.classList.toggle('nv-sc',window.scrollY>8)}window.addEventListener('scroll',sc,{passive:true});sc();
+/* keep space for the header when the hero is hidden (form open) */
+function room(){var h=document.getElementById('pz-hero');sp.style.display=(!h||h.hidden)?'block':'none'}
+window.addEventListener('hashchange',function(){setTimeout(room,0)});room();
+/* the other blocks load after this one: check again once the page is ready */
+function ready(){room();mark()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);window.addEventListener('load',ready);
+/* highlight the link for the part of the page on screen */
+var ids=['pz-about','bl-root','pz-how','pz-faq'],links=N.querySelectorAll('ul.nv-ln a');
+function mark(){var y=window.scrollY+window.innerHeight*0.35,cur='top';
+var best=-1;ids.forEach(function(id){var s=document.getElementById(id);if(!s||s.hidden||s.offsetParent===null)return;var t=s.getBoundingClientRect().top+window.scrollY;if(t<=y&&t>best){best=t;cur=id}});
+if(location.hash==='#apply')cur='bl-root';
+Array.prototype.forEach.call(links,function(a){a.setAttribute('aria-current',a.getAttribute('data-go')===cur)})}
+window.addEventListener('scroll',mark,{passive:true});window.addEventListener('resize',mark);window.addEventListener('hashchange',function(){setTimeout(mark,80)});mark();
+})();
+</script>
+<!-- ===== paste to here ===== -->
