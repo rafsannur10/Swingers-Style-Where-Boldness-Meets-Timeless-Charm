@@ -43,12 +43,8 @@ body.admin-bar #pz-nav{top:32px}
 #pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:104px}
 @media(max-width:1180px){#pz-nav ul.nv-ln{gap:20px}#pz-nav .nv-in{gap:22px}}
 @media(max-width:1020px){
-#pz-nav{padding:12px 12px 0;transition:padding .2s ease}
-#pz-nav .nv-bar{border-radius:16px;transition:border-radius .2s ease,box-shadow .25s}
-/* once the page scrolls, the header sticks flush to the top edge */
-#pz-nav.nv-sc{padding:0}
-#pz-nav.nv-sc .nv-bar{border-radius:0 0 18px 18px}
-#pz-nav.nv-sc .nv-in{height:66px}
+#pz-nav{padding:12px 12px 0}
+#pz-nav .nv-bar{border-radius:16px}
 #pz-nav .nv-in{height:64px;gap:8px;padding:0 10px 0 14px}
 #pz-nav ul.nv-ln,#pz-nav .nv-cta a.nv-s{display:none}
 #pz-nav .nv-cta{gap:8px}
@@ -112,7 +108,10 @@ Array.prototype.forEach.call(N.querySelectorAll('[data-go]'),function(a){a.addEv
 if(!onHome){away(id);return}if(location.hash==='#apply'){location.hash='';setTimeout(function(){go(id)},60)}else go(id)})});
 N.querySelector('[data-apply]').addEventListener('click',function(e){setMenu(false);if(!onHome){e.preventDefault();away('apply')}});
 /* shadow once the page scrolls */
-function sc(){N.classList.toggle('nv-sc',window.scrollY>8)}window.addEventListener('scroll',sc,{passive:true});sc();
+var wab=document.getElementById('wpadminbar');
+function sc(){N.classList.toggle('nv-sc',window.scrollY>8);
+/* WordPress admin bar (logged-in only): on phones it scrolls away, so move the header up with it */
+if(wab=wab||document.getElementById('wpadminbar')){N.style.top=Math.max(0,Math.round(wab.getBoundingClientRect().bottom))+'px'}}window.addEventListener('scroll',sc,{passive:true});window.addEventListener('resize',sc);sc();
 /* keep space for the header when the hero is hidden (form open) */
 function room(){var h=document.getElementById('pz-hero'),own=document.getElementById('pz-legal')||document.getElementById('pz-ty');sp.style.display=(own||(h&&!h.hidden))?'none':'block'}
 window.addEventListener('hashchange',function(){setTimeout(room,0)});room();
