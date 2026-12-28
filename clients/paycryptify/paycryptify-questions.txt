@@ -1,0 +1,81 @@
+<!-- ===== Elementor HTML block: Paycryptify section 5, Questions (blue card + answers). Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-faq{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;--line:#dde2ee;
+box-sizing:border-box;position:relative;width:100%;font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
+background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-faq[hidden]{display:none!important}
+#pz-faq *,#pz-faq *::before,#pz-faq *::after{box-sizing:border-box}
+#pz-faq .fq-g{display:grid;grid-template-columns:50% 50%;min-height:760px}
+#pz-faq .fq-l{padding:44px 0 44px 44px;display:flex}
+#pz-faq .fq-card{flex:1;position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(155deg,#3d66ff,#2F5BFF 40%,#1a2b6d);color:#fff;padding:64px 5vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+#pz-faq .fq-card::after{content:"";position:absolute;inset:0;background:radial-gradient(55% 45% at 28% 18%,rgba(255,255,255,.22),transparent 70%);pointer-events:none}
+#pz-faq .fq-card>*{position:relative;z-index:1}
+#pz-faq h2.fq-h{font-family:inherit!important;font-size:clamp(36px,3.4vw,56px)!important;line-height:1.06!important;letter-spacing:-.04em!important;font-weight:700!important;color:#fff!important;margin:0!important;padding:0!important;text-transform:none!important}
+#pz-faq p.fq-lead{font-size:clamp(17px,1.25vw,20px);line-height:1.55;color:#dbe2ff;max-width:28em;margin:18px 0 0;padding:0}
+#pz-faq .fq-safe{display:flex;gap:18px;align-items:flex-start;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:26px}
+#pz-faq .fq-safe svg{flex:none}
+#pz-faq .fq-safe b{display:block;font-size:19px;line-height:1.3;margin-bottom:6px;color:#fff}
+#pz-faq .fq-safe p{font-size:16px;line-height:1.55;color:#dbe2ff;margin:0;padding:0}
+#pz-faq .fq-r{padding:72px 5.2vw;display:flex;flex-direction:column;justify-content:center}
+#pz-faq .fq-qa{border-bottom:1px solid var(--line)}
+#pz-faq .fq-qa:last-child{border-bottom:0}
+#pz-faq h3.fq-t{margin:0!important;padding:0!important;font-size:inherit!important;line-height:inherit!important;font-weight:inherit!important;letter-spacing:0!important;text-transform:none!important}
+#pz-faq button.fq-q{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font:600 19px/1.35 "DM Sans",system-ui,sans-serif;color:var(--ink);letter-spacing:-.01em}
+#pz-faq button.fq-q:hover{color:var(--acc)}
+#pz-faq button.fq-q:focus-visible{outline:3px solid #9db2ff;outline-offset:4px;border-radius:6px}
+#pz-faq .fq-pl{width:36px;height:36px;border-radius:50%;background:#fff;flex:none;position:relative;transition:background .2s}
+#pz-faq .fq-pl::before,#pz-faq .fq-pl::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px -7px;background:var(--acc);border-radius:2px;transition:transform .25s,background .2s}
+#pz-faq .fq-pl::after{transform:rotate(90deg)}
+#pz-faq button.fq-q[aria-expanded=true] .fq-pl{background:var(--acc)}
+#pz-faq button.fq-q[aria-expanded=true] .fq-pl::before{background:#fff}
+#pz-faq button.fq-q[aria-expanded=true] .fq-pl::after{transform:rotate(0);background:#fff}
+#pz-faq .fq-a{display:grid;grid-template-rows:1fr;transition:grid-template-rows .3s ease}
+#pz-faq .fq-a[hidden]{display:none}
+#pz-faq .fq-a p{font-size:17px;line-height:1.6;color:var(--mut);margin:-8px 0 0;padding:0 60px 26px 0}
+@media(prefers-reduced-motion:reduce){#pz-faq .fq-pl,#pz-faq .fq-pl::before,#pz-faq .fq-pl::after{transition:none}}
+@media(max-width:1020px){
+#pz-faq .fq-g{grid-template-columns:1fr;min-height:0}
+#pz-faq .fq-l{padding:0 16px}
+#pz-faq .fq-card{padding:48px 22px;border-radius:24px}
+#pz-faq .fq-r{padding:24px 24px 56px}
+#pz-faq button.fq-q{font-size:17px;padding:22px 0}
+#pz-faq .fq-a p{padding-right:0;font-size:16px}}
+</style>
+<section id="pz-faq" aria-labelledby="fq-h">
+<div class="fq-g">
+<div class="fq-l"><div class="fq-card">
+<div><h2 class="fq-h" id="fq-h">Questions</h2><p class="fq-lead">Short answers to what people ask before they apply.</p></div>
+<div class="fq-safe"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+<div><b>We never ask for your recovery phrase</b><p>Nobody needs your wallet password or private keys to give you a loan. If someone asks, do not share them.</p></div></div>
+</div></div>
+<div class="fq-r">
+<div class="fq-qa"><h3 class="fq-t"><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a1" id="fq-q1"><span>Do I need to give my bitcoin as security?</span><i class="fq-pl" aria-hidden="true"></i></button></h3>
+<div class="fq-a" id="fq-a1" role="region" aria-labelledby="fq-q1"><p>No. You do not hand over bitcoin or any other property.</p></div></div>
+<div class="fq-qa"><h3 class="fq-t"><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a2" id="fq-q2"><span>Do I pay anything before I receive the loan?</span><i class="fq-pl" aria-hidden="true"></i></button></h3>
+<div class="fq-a" id="fq-a2" role="region" aria-labelledby="fq-q2" hidden><p>No. Applying is free. If anyone asks you for a fee, tax or deposit to release a loan, do not pay it.</p></div></div>
+<div class="fq-qa"><h3 class="fq-t"><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a3" id="fq-q3"><span>Which documents will I need?</span><i class="fq-pl" aria-hidden="true"></i></button></h3>
+<div class="fq-a" id="fq-a3" role="region" aria-labelledby="fq-q3" hidden><p>A photo ID, such as a passport, and a proof of address from the last 3 months.</p></div></div>
+<div class="fq-qa"><h3 class="fq-t"><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a4" id="fq-q4"><span>Will you ask for my wallet password or recovery phrase?</span><i class="fq-pl" aria-hidden="true"></i></button></h3>
+<div class="fq-a" id="fq-a4" role="region" aria-labelledby="fq-q4" hidden><p>Never. Do not share them with anyone, including people who say they work here.</p></div></div>
+</div>
+</div>
+</section>
+<script>
+(function(){
+var R=document.getElementById('pz-faq');if(!R)return;
+/* full width without sideways scroll: match the page width, not 100vw */
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+/* open one answer at a time */
+var qs=R.querySelectorAll('button.fq-q');
+Array.prototype.forEach.call(qs,function(b){b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')!=='true';
+Array.prototype.forEach.call(qs,function(o){o.setAttribute('aria-expanded','false');document.getElementById(o.getAttribute('aria-controls')).hidden=true});
+if(open){b.setAttribute('aria-expanded','true');document.getElementById(b.getAttribute('aria-controls')).hidden=false}})});
+/* hide while the application form is open (#apply) */
+function view(){R.hidden=location.hash==='#apply';if(!R.hidden)bleed()}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
