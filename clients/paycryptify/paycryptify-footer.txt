@@ -1,0 +1,106 @@
+<!-- ===== Elementor HTML block: Paycryptify final call to action + footer. Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-end{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;
+box-sizing:border-box;position:relative;width:100%;padding:44px 44px 0;font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
+background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-end *,#pz-end *::before,#pz-end *::after{box-sizing:border-box}
+#pz-end p{margin:0;padding:0}
+#pz-end a{text-decoration:none!important}
+#pz-end a:focus-visible{outline:3px solid #9db2ff;outline-offset:3px;border-radius:4px}
+/* call to action */
+#pz-end .en-cta{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(155deg,#3d66ff,#2F5BFF 40%,#1a2b6d);color:#fff;padding:72px 5vw;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:40px}
+#pz-end .en-cta[hidden]{display:none!important}
+#pz-end .en-cta::after{content:"";position:absolute;inset:0;background:radial-gradient(55% 60% at 15% 10%,rgba(255,255,255,.22),transparent 70%);pointer-events:none}
+#pz-end .en-cta>*{position:relative;z-index:1}
+#pz-end h2.en-h{font-family:inherit!important;font-size:clamp(36px,3.6vw,60px)!important;line-height:1.05!important;letter-spacing:-.04em!important;font-weight:700!important;color:#fff!important;margin:0!important;padding:0!important;text-transform:none!important}
+#pz-end p.en-lead{font-size:clamp(17px,1.25vw,20px);line-height:1.55;color:#dbe2ff;margin-top:16px;max-width:30em}
+#pz-end a.en-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;margin-top:32px;border-radius:10px;background:#fff!important;color:var(--ink)!important;font:600 17px/1 "DM Sans",sans-serif!important;transition:background .15s,transform .15s}
+#pz-end a.en-btn:hover{background:#e6ecff!important;transform:translateY(-1px)}
+#pz-end .mi{justify-self:center;width:300px;transform:rotate(4deg);background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -28px rgba(0,0,0,.5);font-size:14px;color:#16202e}
+#pz-end .mi small{display:block;color:var(--mut);font-size:13px;margin-bottom:6px}
+#pz-end .mi .big{display:block;font-size:34px;font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1.2}
+#pz-end .sl{height:6px;border-radius:4px;background:#d6dae2;margin:14px 0;position:relative}
+#pz-end .sl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:28%;background:var(--acc);border-radius:4px}
+#pz-end .sl i{position:absolute;left:28%;top:50%;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff;border:5px solid var(--acc)}
+#pz-end .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#pz-end .two span{border:1.5px solid #d6dae2;border-radius:8px;padding:9px;text-align:center;font-weight:600}
+#pz-end .two .on{background:var(--acc);border-color:var(--acc);color:#fff}
+#pz-end .go{background:var(--acc);color:#fff;border-radius:10px;padding:12px;text-align:center;font-weight:700;margin-top:10px}
+/* footer */
+#pz-end .en-ft{margin:44px -44px 0;background:#121f52;color:#c3cae6;padding:72px calc(44px + 5vw) 36px}
+#pz-end .en-g{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px}
+#pz-end .en-lg{display:inline-flex;align-items:center;gap:12px;font-size:22px;font-weight:700;letter-spacing:-.02em;color:#fff}
+#pz-end .en-lg img{width:52px;height:52px;border-radius:12px;display:block;flex:none}
+#pz-end .en-ab p{font-size:15.5px;line-height:1.6;margin-top:16px;max-width:24em}
+#pz-end .en-g h3{font-family:inherit!important;font-size:15px!important;line-height:1.4!important;font-weight:600!important;color:#fff!important;margin:0 0 14px!important;padding:0!important;letter-spacing:0!important;text-transform:none!important}
+#pz-end .en-g ul{list-style:none;margin:0;padding:0}
+#pz-end .en-g li{margin:10px 0;padding:0;font-size:16px}
+#pz-end .en-g li::marker{content:none}
+#pz-end .en-g a{color:#c3cae6!important;transition:color .15s}
+#pz-end .en-g a:hover{color:#fff!important}
+#pz-end .en-ct li{display:flex;gap:10px;align-items:flex-start}
+#pz-end .en-ct svg{flex:none;margin-top:2px;color:#8fa6ff}
+#pz-end .en-bt{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;font-size:14.5px;padding-top:26px;margin-top:44px;border-top:1px solid rgba(255,255,255,.14)}
+#pz-end mark{background:#ffe9a8;color:#4a3700;border-radius:5px;padding:1px 7px}
+@media(max-width:1020px){
+#pz-end{padding:0 16px}
+#pz-end .en-cta{grid-template-columns:1fr;padding:48px 22px;border-radius:24px}
+#pz-end a.en-btn{width:100%}
+#pz-end .mi{width:100%;max-width:300px}
+#pz-end .en-ft{margin:28px -16px 0;padding:52px 24px 30px}
+#pz-end .en-g{grid-template-columns:1fr 1fr;gap:32px 28px}
+#pz-end .en-ab,#pz-end .en-ct{grid-column:1/-1}
+#pz-end .en-bt{flex-direction:column}}
+</style>
+<footer id="pz-end">
+<section class="en-cta" aria-labelledby="en-h">
+<div>
+<h2 class="en-h" id="en-h">Ready to get your loan offer?</h2>
+<p class="en-lead">It takes five short steps. Applying is free, and you see the full cost before you sign.</p>
+<a class="en-btn" href="#apply">Apply now</a>
+</div>
+<div class="mi" aria-hidden="true"><small>Your loan</small><b class="big">$20,000</b><div class="sl"><i></i></div><div class="two"><span class="on">1 year</span><span>2 years</span></div><div class="go">Continue</div></div>
+</section>
+<div class="en-ft">
+<div class="en-g">
+<div class="en-ab">
+<span class="en-lg"><img src="https://loan.paycryptify.com/wp-content/uploads/2026/12/Glossy-Neon-Paycryptify-App-Icon.png" alt="" width="52" height="52" loading="lazy" decoding="async">Paycryptify</span>
+<p>Loans in US dollars for people who hold crypto. You keep your bitcoin.</p>
+</div>
+<nav aria-label="On this page"><h3>On this page</h3><ul>
+<li><a href="#pz-how">How it works</a></li>
+<li><a href="#pz-mkt">Live prices</a></li>
+<li><a href="#pz-faq">Questions</a></li>
+<li><a href="#pz-about">About us</a></li>
+</ul></nav>
+<nav aria-label="Legal"><h3>Legal</h3><ul>
+<!-- change these two links if your pages use other addresses -->
+<li><a href="/privacy-policy/">Privacy policy</a></li>
+<li><a href="/terms-and-conditions/">Loan terms</a></li>
+</ul></nav>
+<div class="en-ct"><h3>Contact</h3><ul>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:Admin@paycryptify.com">Admin@paycryptify.com</a></li>
+<li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0114 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>New York, USA</span></li>
+</ul></div>
+</div>
+<div class="en-bt"><span>Loans are provided by Paycryptify, licence <mark>add number</mark>.</span><span>&copy; <span class="en-yr">2026</span> Paycryptify. We never ask for your recovery phrase or private keys.</span></div>
+</div>
+</footer>
+<script>
+(function(){
+var R=document.getElementById('pz-end');if(!R)return;
+/* full width without sideways scroll: match the page width, not 100vw */
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+R.querySelector('.en-yr').textContent=new Date().getFullYear();
+/* footer links scroll smoothly to the sections */
+Array.prototype.forEach.call(R.querySelectorAll('a[href^="#pz-"]'),function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t||t.hidden)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})});
+/* while the application form is open (#apply), keep only the footer */
+var cta=R.querySelector('.en-cta');
+function view(){cta.hidden=location.hash==='#apply';bleed()}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
