@@ -11,7 +11,7 @@ const base=`
 #pz{--ink:#12271d;--mut:#4a5b52;--b:#1b5a41;--bd:#134431;--tr:#d3ddd7;--soft:#f0f4f1;--on:#e3f0e9;font-family:"BL Sans",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
 #pz *{box-sizing:border-box;margin:0;padding:0}
 #pz .g{display:grid;grid-template-columns:50% 50%;min-height:860px}
-#bl-root .hero{grid-template-columns:50% 50%!important}
+@media(min-width:1021px){#bl-root .hero{grid-template-columns:50% 50%!important}}
 #bl-root{--ink:#1a2b6d!important;--mut:#525b78!important;--b:#2F5BFF!important;--bd:#1f45d6!important;--tr:#d6dae2!important;--soft:#eef1f9!important;--on:#e6ecff!important;font-family:"DM Sans",sans-serif!important}
 #bl-root h1,#bl-root .big,#bl-root .rate{letter-spacing:-.04em;font-weight:700}
 #bl-root .txt{background:var(--tint)}
