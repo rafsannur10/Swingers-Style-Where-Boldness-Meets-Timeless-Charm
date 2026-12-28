@@ -95,6 +95,8 @@ var R=document.getElementById('pz-end');if(!R)return;
 function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
 bleed();window.addEventListener('resize',bleed);
 R.querySelector('.en-yr').textContent=new Date().getFullYear();
+/* on other pages (thank you, privacy...) the links open the homepage instead */
+if(!document.getElementById('bl-root')){Array.prototype.forEach.call(R.querySelectorAll('a[href^="#"]'),function(a){a.setAttribute('href','/'+a.getAttribute('href'))})}
 /* footer links scroll smoothly to the sections */
 Array.prototype.forEach.call(R.querySelectorAll('a[href^="#pz-"]'),function(a){a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t||t.hidden)return;e.preventDefault();t.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})})});
 /* while the application form is open (#apply), keep only the footer */

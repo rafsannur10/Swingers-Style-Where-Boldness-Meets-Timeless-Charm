@@ -92,19 +92,22 @@ mb.addEventListener('click',function(){setMenu(menu.hidden)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){setMenu(false);mb.focus()}});
 document.addEventListener('click',function(e){if(!menu.hidden&&!N.contains(e.target))setMenu(false)});
 var smooth=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* on other pages (thank you, privacy...) the links open the homepage instead */
+var HOME='/';var onHome=true;
+function away(id){location.href=HOME+(id==='top'?'':'#'+id)}
 function go(id){var t=id==='top'?null:document.getElementById(id);
 if(t)t.scrollIntoView({behavior:smooth?'smooth':'auto',block:'start'});else window.scrollTo({top:0,behavior:smooth?'smooth':'auto'})}
 /* section links: if the form is open, close it first, then scroll */
 Array.prototype.forEach.call(N.querySelectorAll('[data-go]'),function(a){a.addEventListener('click',function(e){e.preventDefault();setMenu(false);var id=a.getAttribute('data-go');
-if(location.hash==='#apply'){location.hash='';setTimeout(function(){go(id)},60)}else go(id)})});
-N.querySelector('[data-apply]').addEventListener('click',function(){setMenu(false)});
+if(!onHome){away(id);return}if(location.hash==='#apply'){location.hash='';setTimeout(function(){go(id)},60)}else go(id)})});
+N.querySelector('[data-apply]').addEventListener('click',function(e){setMenu(false);if(!onHome){e.preventDefault();away('apply')}});
 /* shadow once the page scrolls */
 function sc(){N.classList.toggle('nv-sc',window.scrollY>8)}window.addEventListener('scroll',sc,{passive:true});sc();
 /* keep space for the header when the hero is hidden (form open) */
 function room(){var h=document.getElementById('pz-hero');sp.style.display=(!h||h.hidden)?'block':'none'}
 window.addEventListener('hashchange',function(){setTimeout(room,0)});room();
 /* the other blocks load after this one: check again once the page is ready */
-function ready(){room();mark()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);window.addEventListener('load',ready);
+function ready(){onHome=!!document.getElementById('bl-root');room();mark()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);window.addEventListener('load',ready);
 /* highlight the link for the part of the page on screen */
 var ids=['pz-about','bl-root','pz-how','pz-faq'],links=N.querySelectorAll('ul.nv-ln a');
 function mark(){var y=window.scrollY+window.innerHeight*0.35,cur='top';

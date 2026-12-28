@@ -1,0 +1,14 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const D='/home/user/Swingers-Style-Where-Boldness-Meets-Timeless-Charm/clients/paycryptify/';
+const Hd=fs.readFileSync(D+'paycryptify-header.txt','utf8'),Ft=fs.readFileSync(D+'paycryptify-footer.txt','utf8');const logo=fs.readFileSync(__dirname+'/logo.png');
+const page=`<!doctype html><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1"><body class="admin-bar0" style="margin:0"><div class="ehf-header">${Hd}</div><main style="padding:40px;max-width:900px;margin:0 auto"><h1 id="t" style="margin:0;font:700 48px sans-serif">Thank you</h1><p>Your application was sent.</p></main><div class="ehf-footer">${Ft}</div>`;
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});const errs=[];p.on('pageerror',e=>errs.push(e.message));
+await p.route('https://loan.paycryptify.com/**',r=>r.fulfill({contentType:'image/png',body:logo}));
+let went='';await p.route('http://localhost/thank-you/',r=>r.fulfill({contentType:'text/html',body:page}));
+await p.route(u=>u.pathname==='/'&&u.host==='localhost',r=>{went=r.request().url();r.fulfill({contentType:'text/html',body:'home'})});
+await p.goto('http://localhost/thank-you/');await p.waitForTimeout(500);
+console.log(await p.evaluate(()=>({h1:Math.round(document.getElementById('t').getBoundingClientRect().top),sp:getComputedStyle(document.getElementById('pz-nav-sp')).display,ft:[...document.querySelectorAll('#pz-end a[href^="/#"]')].map(a=>a.getAttribute('href'))})),errs);
+await p.screenshot({path:'ty.png'});
+await p.click('#pz-nav ul.nv-ln a[data-go="pz-faq"]');await p.waitForTimeout(400);console.log('faq ->',went);
+await p.goBack();await p.waitForTimeout(400);await p.click('#pz-nav [data-apply]');await p.waitForTimeout(400);console.log('apply ->',went);
+await b.close()})();
