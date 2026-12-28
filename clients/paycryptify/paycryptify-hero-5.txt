@@ -1,0 +1,109 @@
+<!-- ===== Elementor HTML block: Paycryptify hero 5 (two phones). Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-hero{--ink:#1a2b6d;--txt:#141d3a;--mut:#525b78;--acc:#2F5BFF;--accd:#1f45d6;--line:#e3e7f1;
+width:100vw;margin-left:calc(50% - 50vw);font-family:"DM Sans",system-ui,sans-serif;color:var(--txt);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;overflow:hidden}
+#pz-hero[hidden]{display:none!important}
+#pz-hero *,#pz-hero *::before,#pz-hero *::after{box-sizing:border-box}
+#pz-hero .pz-g{display:grid;grid-template-columns:54% 46%;min-height:clamp(640px,100vh,900px)}
+#pz-hero .pz-art{position:relative;background:linear-gradient(160deg,#f3f5fb,#e2e7f5);overflow:hidden}
+#pz-hero .pz-stage{position:absolute;left:50%;top:50%;width:760px;height:810px;transform:translate(-50%,-50%) scale(var(--k,1));transform-origin:center}
+#pz-hero .pz-txt{display:flex;flex-direction:column;justify-content:center;padding:72px clamp(28px,6vw,96px) 96px clamp(28px,5.5vw,80px);position:relative}
+#pz-hero h1.pz-h{font-family:inherit!important;font-size:clamp(40px,4.3vw,66px)!important;line-height:1.04!important;letter-spacing:-.04em!important;font-weight:700!important;color:var(--ink)!important;margin:0!important;padding:0!important;text-transform:none!important;text-wrap:balance}
+#pz-hero p.pz-s{font-size:clamp(18px,1.4vw,21px);line-height:1.55;color:var(--mut);margin:24px 0 0;padding:0;max-width:30em}
+#pz-hero .pz-ct{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center;margin-top:38px}
+#pz-hero a.pz-p{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;border-radius:10px;background:var(--acc)!important;color:#fff!important;font:600 17px/1 "DM Sans",sans-serif!important;text-decoration:none!important;transition:background .15s,transform .15s}
+#pz-hero a.pz-p:hover{background:var(--accd)!important;transform:translateY(-1px)}
+#pz-hero button.pz-q{all:unset;cursor:pointer;font:600 17px/1.2 "DM Sans",sans-serif;color:var(--ink);padding:12px 0;border-bottom:1.5px solid transparent}
+#pz-hero button.pz-q:hover{border-color:var(--ink)}
+#pz-hero a:focus-visible,#pz-hero button:focus-visible{outline:3px solid #9db2ff;outline-offset:3px}
+#pz-hero .pz-need{margin:22px 0 0;padding:20px 22px;border-radius:14px;background:#f3f5fb;max-width:30em}
+#pz-hero .pz-need[hidden]{display:none}
+#pz-hero .pz-need b{display:block;font-size:17px;color:var(--ink);margin-bottom:8px}
+#pz-hero .pz-need ul{margin:0;padding:0 0 0 20px;color:var(--mut);font-size:16px}
+#pz-hero .pz-need li{margin:4px 0}
+#pz-hero p.pz-nt{position:absolute;left:clamp(28px,5.5vw,80px);bottom:36px;margin:0;font-size:14px;color:var(--mut)}
+/* phones */
+#pz-hero .ph{position:absolute;width:360px;height:720px;border-radius:58px;background:#16181c;padding:13px;box-shadow:inset 0 0 0 2px #3a3d44;filter:drop-shadow(0 50px 50px rgba(26,43,109,.28))}
+#pz-hero .ph.l{left:8%;top:50%;transform:translateY(-44%) rotate(-8deg)}
+#pz-hero .ph.r{left:47%;top:50%;transform:translateY(-38%) rotate(6deg)}
+#pz-hero .sc{width:100%;height:100%;border-radius:46px;background:#f6f7f9;padding:22px 24px;overflow:hidden;color:#16202e;font-size:15px}
+#pz-hero .sb{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+#pz-hero .sb i{width:110px;height:32px;border-radius:20px;background:#16181c;margin-right:96px}
+#pz-hero .st{display:flex;justify-content:space-between;align-items:baseline;margin:22px 0 16px}
+#pz-hero .st b{font-size:24px;letter-spacing:-.02em}#pz-hero .st small{font-size:13px;opacity:.6}
+#pz-hero .stp p{display:flex;gap:14px;align-items:center;margin:0;padding:12px 0;font-size:16px;opacity:.5;color:#16202e}
+#pz-hero .stp i{width:30px;height:30px;border-radius:50%;border:1.5px solid #c9cfdd;display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:700;flex:none}
+#pz-hero .stp p.d,#pz-hero .stp p.c{opacity:1}
+#pz-hero .stp p.d i{background:var(--acc);border-color:var(--acc);color:#fff}
+#pz-hero .stp p.c{font-weight:700}#pz-hero .stp p.c i{border:2px solid var(--acc);color:var(--acc)}
+#pz-hero .up{background:#fff;border:1.5px dashed var(--acc);border-radius:16px;padding:16px;margin-top:14px}
+#pz-hero .up b{display:block;font-size:15px}#pz-hero .up span{font-size:13px;color:var(--mut)}
+#pz-hero .nv{background:var(--acc);color:#fff;border-radius:22px;padding:20px 22px}
+#pz-hero .nv small{font-size:14px;opacity:.85}
+#pz-hero .amt{font-size:46px;font-weight:700;letter-spacing:-.03em;margin:4px 0 10px;line-height:1.2}
+#pz-hero .bl{display:flex;justify-content:space-between;font-size:12.5px;opacity:.9}
+#pz-hero .rows{background:#fff;border-radius:20px;padding:6px 18px;margin-top:14px}
+#pz-hero .rows p{display:flex;justify-content:space-between;margin:0;padding:14px 0;font-size:15px;border-bottom:1px solid #eceef2;color:#16202e}
+#pz-hero .rows p:last-child{border:0}#pz-hero .rows span{opacity:.65}
+#pz-hero .b1,#pz-hero .b2{text-align:center;font-weight:700;font-size:16px;padding:16px;border-radius:14px;margin-top:14px}
+#pz-hero .b1{background:var(--acc);color:#fff}#pz-hero .b2{border:1.5px solid #d6dae2}
+/* one entrance moment */
+@media(prefers-reduced-motion:no-preference){
+#pz-hero.pz-js .ph{opacity:0;transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+#pz-hero.pz-js .ph.l{transform:translateY(-36%) rotate(-3deg)}
+#pz-hero.pz-js .ph.r{transform:translateY(-30%) rotate(2deg);transition-delay:.12s}
+#pz-hero.pz-js.pz-in .ph{opacity:1}
+#pz-hero.pz-js.pz-in .ph.l{transform:translateY(-44%) rotate(-8deg)}
+#pz-hero.pz-js.pz-in .ph.r{transform:translateY(-38%) rotate(6deg)}}
+/* tablet + mobile: text first, phones below */
+@media(max-width:1024px){
+#pz-hero .pz-g{grid-template-columns:1fr;min-height:0}
+#pz-hero .pz-txt{order:-1;padding:56px 24px 40px}
+#pz-hero p.pz-nt{position:static;margin-top:28px}
+#pz-hero .pz-art{height:clamp(420px,92vw,760px)}}
+@media(max-width:480px){
+#pz-hero .pz-txt{padding:44px 20px 32px}
+#pz-hero h1.pz-h{font-size:38px!important}
+#pz-hero .pz-ct{gap:10px 24px}
+#pz-hero a.pz-p{width:100%;justify-content:center}}
+</style>
+<section id="pz-hero" aria-labelledby="pz-h1">
+<div class="pz-g">
+<div class="pz-art" aria-hidden="true"><div class="pz-stage">
+<div class="ph l"><div class="sc"><div class="sb"><span>9:41</span><i></i></div><div class="st"><b>Application</b><small>4 of 5</small></div>
+<div class="stp"><p class="d"><i>&#10003;</i>Loan</p><p class="d"><i>&#10003;</i>About you</p><p class="d"><i>&#10003;</i>Income</p><p class="c"><i>4</i>Verification</p><p><i>5</i>Review</p></div>
+<div class="up"><b>Upload your photo ID</b><span>passport.pdf &middot; 1.2 MB</span></div><div class="b1">Continue</div></div></div>
+<div class="ph r"><div class="sc"><div class="sb"><span>9:41</span><i></i></div><div class="st"><b>Your offer</b><small>Example</small></div>
+<div class="nv"><small>Loan amount</small><div class="amt">$50,000</div><div class="bl"><span>2 years</span><span>8.99% interest</span></div></div>
+<div class="rows"><p><span>Monthly payment</span><b>$2,284</b></p><p><span>Total to repay</span><b>$54,816</b></p><p><span>Fee to apply</span><b>$0</b></p></div>
+<div class="b1">Read full terms</div><div class="b2">Not now</div></div></div>
+</div></div>
+<div class="pz-txt">
+<h1 class="pz-h" id="pz-h1">Five short steps<br>to your loan offer</h1>
+<p class="pz-s">Tell us about your loan, yourself and your income, upload your ID, then check everything before you send.</p>
+<div class="pz-ct"><a class="pz-p" href="#apply">Apply now</a><button type="button" class="pz-q" aria-expanded="false" aria-controls="pz-need">What you need</button></div>
+<div class="pz-need" id="pz-need" hidden><b>Have these ready</b><ul><li>A photo ID, such as a passport or driver&rsquo;s license</li><li>A proof of address from the last 3 months</li><li>Your yearly income and monthly debt payments</li></ul></div>
+<p class="pz-nt">Applying is free. We never ask for your recovery phrase.</p>
+</div>
+</div>
+</section>
+<script>
+(function(){
+var R=document.getElementById('pz-hero');if(!R)return;
+var art=R.querySelector('.pz-art'),stage=R.querySelector('.pz-stage');
+/* scale the phones to fit their panel */
+function fit(){var w=art.clientWidth,h=art.clientHeight;stage.style.setProperty('--k',Math.min(w/760,h/810,1.15).toFixed(3))}
+fit();if(window.ResizeObserver)new ResizeObserver(fit).observe(art);else window.addEventListener('resize',fit);
+/* entrance */
+R.classList.add('pz-js');requestAnimationFrame(function(){requestAnimationFrame(function(){R.classList.add('pz-in')})});
+/* What you need */
+var q=R.querySelector('.pz-q'),n=document.getElementById('pz-need');
+q.addEventListener('click',function(){var o=n.hidden;n.hidden=!o;q.setAttribute('aria-expanded',o)});
+/* Apply now opens the application form block (#apply). Hide this hero while the form is open. */
+function view(){R.hidden=location.hash==='#apply'}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
