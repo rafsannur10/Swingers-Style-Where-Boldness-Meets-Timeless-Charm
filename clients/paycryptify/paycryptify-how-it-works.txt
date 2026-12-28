@@ -1,0 +1,95 @@
+<!-- ===== Elementor HTML block: Paycryptify section 3, How it works (navy band). Paste from here ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+#pz-how{--ink:#1a2b6d;--mut:#525b78;--acc:#2F5BFF;--line:#d6dae2;
+box-sizing:border-box;position:relative;width:100%;padding:44px;font-family:"DM Sans",system-ui,sans-serif;color:#141d3a;line-height:1.5;-webkit-font-smoothing:antialiased;text-align:left;
+background:radial-gradient(70% 90% at 50% 0%,#f7f8fd,#e9edf8 60%,#dfe5f4)}
+#pz-how[hidden]{display:none!important}
+#pz-how *,#pz-how *::before,#pz-how *::after{box-sizing:border-box}
+#pz-how .hw-band{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(160deg,#22378a,#1a2b6d 55%,#121f52);padding:96px 5vw 90px;color:#fff}
+#pz-how .hw-band::after{content:"";position:absolute;inset:0;background:radial-gradient(45% 60% at 85% 0%,rgba(47,91,255,.45),transparent 70%);pointer-events:none}
+#pz-how .hw-band>*{position:relative;z-index:1}
+#pz-how h2.hw-h{font-family:inherit!important;font-size:clamp(36px,3.4vw,56px)!important;line-height:1.06!important;letter-spacing:-.04em!important;font-weight:700!important;color:#fff!important;text-align:center;margin:0!important;padding:0!important;text-transform:none!important}
+#pz-how p.hw-lead{font-size:clamp(17px,1.25vw,20px);line-height:1.55;color:#c3cae6;text-align:center;max-width:30em;margin:18px auto 0;padding:0}
+#pz-how ol.hw-row{list-style:none;margin:70px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;position:relative}
+#pz-how ol.hw-row::before{content:"";position:absolute;left:16.6%;right:16.6%;top:225px;height:2px;z-index:0;background:repeating-linear-gradient(90deg,#5a7cff 0 8px,transparent 8px 16px)}
+#pz-how li.hw-st{margin:0;padding:0;text-align:center}
+#pz-how li.hw-st::marker{content:none}
+#pz-how .hw-n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;margin:-20px auto 0;position:relative;z-index:2;background:var(--acc);color:#fff;font-weight:700;font-size:16px;box-shadow:0 0 0 8px #1a2b6d}
+#pz-how h3.hw-t{font-family:inherit!important;font-size:22px!important;line-height:1.3!important;letter-spacing:-.02em!important;font-weight:700!important;color:#fff!important;margin:22px 0 0!important;padding:0!important;text-transform:none!important}
+#pz-how p.hw-d{font-size:16.5px;line-height:1.55;color:#c3cae6;max-width:20em;margin:8px auto 0;padding:0}
+#pz-how .hw-cta{text-align:center;margin-top:56px}
+#pz-how a.hw-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:10px;background:#fff!important;color:var(--ink)!important;font:600 17px/1 "DM Sans",sans-serif!important;text-decoration:none!important;transition:background .15s,transform .15s}
+#pz-how a.hw-btn:hover{background:#e6ecff!important;transform:translateY(-1px)}
+#pz-how a:focus-visible{outline:3px solid #9db2ff;outline-offset:3px}
+/* small screens of each step (decoration) */
+#pz-how .mi{position:relative;z-index:1;width:100%;max-width:300px;height:226px;margin:0 auto;text-align:left;background:#fff;border-radius:16px;padding:18px 20px;box-shadow:0 24px 50px -28px rgba(0,0,0,.5);font-size:14px;color:#16202e}
+#pz-how .mi small{display:block;color:var(--mut);font-size:13px;margin-bottom:8px}
+#pz-how .mi .big{display:block;font-size:32px;font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1.2}
+#pz-how .sl{height:6px;border-radius:4px;background:var(--line);margin:14px 0;position:relative}
+#pz-how .sl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:28%;background:var(--acc);border-radius:4px}
+#pz-how .sl i{position:absolute;left:28%;top:50%;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff;border:5px solid var(--acc)}
+#pz-how .two,#pz-how .f{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#pz-how .two span{border:1.5px solid var(--line);border-radius:8px;padding:9px;text-align:center;font-weight:600}
+#pz-how .two .on{background:var(--acc);border-color:var(--acc);color:#fff}
+#pz-how .f span,#pz-how .f1{border:1.5px solid var(--line);border-radius:8px;padding:10px;color:#8a90a3}
+#pz-how .f1{margin-top:8px}#pz-how .f1.up{border:1.5px dashed var(--acc);color:var(--ink);font-weight:600}
+#pz-how .nv{background:var(--acc);color:#fff;border-radius:10px;padding:12px 14px;display:flex;justify-content:space-between;align-items:baseline}
+#pz-how .nv b{font-size:22px}
+#pz-how .rw{display:flex;justify-content:space-between;padding:10px 2px;border-bottom:1px solid #eceef2}
+#pz-how .rw:last-child{border:0}#pz-how .rw span{color:var(--mut)}
+/* one reveal when the section comes into view */
+@media(prefers-reduced-motion:no-preference){
+#pz-how.hw-js li.hw-st{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+#pz-how.hw-js li.hw-st:nth-child(2){transition-delay:.12s}#pz-how.hw-js li.hw-st:nth-child(3){transition-delay:.24s}
+#pz-how.hw-js.hw-in li.hw-st{opacity:1;transform:none}}
+/* tablet + mobile */
+@media(max-width:1020px){
+#pz-how{padding:0 16px 28px}
+#pz-how .hw-band{padding:56px 20px;border-radius:24px}
+#pz-how ol.hw-row{grid-template-columns:1fr;gap:44px;margin-top:44px}
+#pz-how ol.hw-row::before{display:none}
+#pz-how a.hw-btn{width:100%}}
+</style>
+<section id="pz-how" aria-labelledby="hw-h">
+<div class="hw-band">
+<h2 class="hw-h" id="hw-h">How it works</h2>
+<p class="hw-lead">Three steps from choosing your loan to reading your offer. Applying is free.</p>
+<ol class="hw-row">
+<li class="hw-st">
+<div class="mi" aria-hidden="true"><small>I want to borrow</small><b class="big">$20,000</b><div class="sl"><i></i></div><div class="two"><span class="on">1 year</span><span>2 years</span></div></div>
+<span class="hw-n" aria-hidden="true">1</span>
+<h3 class="hw-t">Choose your loan</h3>
+<p class="hw-d">Pick an amount from $5,000 to $2 million and a length of 1 or 2 years.</p>
+</li>
+<li class="hw-st">
+<div class="mi" aria-hidden="true"><small>About you</small><div class="f"><span>First name</span><span>Last name</span></div><div class="f1">Email</div><div class="f1 up">Upload your photo ID</div></div>
+<span class="hw-n" aria-hidden="true">2</span>
+<h3 class="hw-t">Fill in the application</h3>
+<p class="hw-d">Tell the lender about yourself, your address and your income.</p>
+</li>
+<li class="hw-st">
+<div class="mi" aria-hidden="true"><small>Your offer</small><div class="nv"><span>Monthly payment</span><b>$1,754</b></div><div class="rw"><span>Total to repay</span><b>$21,048</b></div><div class="rw"><span>Fee to apply</span><b>$0</b></div></div>
+<span class="hw-n" aria-hidden="true">3</span>
+<h3 class="hw-t">Read your offer</h3>
+<p class="hw-d">If you are approved, check the full terms and total cost before you sign anything.</p>
+</li>
+</ol>
+<div class="hw-cta"><a class="hw-btn" href="#apply">Apply now</a></div>
+</div>
+</section>
+<script>
+(function(){
+var R=document.getElementById('pz-how');if(!R)return;
+/* full width without sideways scroll: match the page width, not 100vw */
+function bleed(){R.style.width='';R.style.marginLeft='';var W=document.documentElement.clientWidth,x=R.getBoundingClientRect().left;R.style.width=W+'px';R.style.marginLeft=(-x)+'px'}
+bleed();window.addEventListener('resize',bleed);
+/* reveal the steps once, when they scroll into view */
+if('IntersectionObserver' in window){R.classList.add('hw-js');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){R.classList.add('hw-in');io.disconnect()}},{threshold:.2});io.observe(R)}
+/* Apply now opens the form (#apply). Hide this section while the form is open. */
+function view(){R.hidden=location.hash==='#apply';if(!R.hidden)bleed()}
+window.addEventListener('hashchange',view);view();
+})();
+</script>
+<!-- ===== paste to here ===== -->
