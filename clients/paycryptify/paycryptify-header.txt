@@ -36,7 +36,8 @@ body.admin-bar #pz-nav{top:32px}
 #pz-nav .nv-menu a.nv-s{margin-top:14px;border-top:0;display:flex;height:48px;width:100%}
 /* room for the fixed header at the top of the page */
 #pz-hero{padding-top:92px!important}
-#pz-nav-sp{display:none;height:92px}
+#pz-nav-sp{display:none;height:92px;background:#eef1f9}
+#pz-legal,#pz-ty{padding-top:112px!important}
 #pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:104px}
 @media(max-width:1180px){#pz-nav ul.nv-ln{gap:20px}#pz-nav .nv-in{gap:22px}}
 @media(max-width:1020px){
@@ -49,7 +50,7 @@ body.admin-bar #pz-nav{top:32px}
 #pz-nav .nv-menu{display:block}
 #pz-nav a.nv-b{height:42px;padding:0 13px;font-size:14.5px!important}
 #pz-nav a.nv-br img{height:38px}
-#pz-hero{padding-top:76px!important}#pz-nav-sp{height:76px}
+#pz-hero{padding-top:76px!important}#pz-nav-sp{height:76px}#pz-legal,#pz-ty{padding-top:88px!important}
 #pz-about,#pz-how,#pz-faq,#pz-mkt,#bl-root,#pz-hero{scroll-margin-top:86px}}
 @media(prefers-reduced-motion:reduce){#pz-nav *{transition:none!important}}
 </style>
@@ -85,7 +86,10 @@ body.admin-bar #pz-nav{top:32px}
 (function(){
 var N=document.getElementById('pz-nav');if(!N)return;
 /* move the header to the top of <body> so no Elementor container can trap it */
-if(N.parentNode!==document.body)document.body.insertBefore(N,document.body.firstChild);
+var home=N.parentNode,sp0=document.getElementById('pz-nav-sp');
+if(N.parentNode!==document.body){document.body.insertBefore(N,document.body.firstChild);if(sp0)N.parentNode.insertBefore(sp0,N.nextSibling)}
+/* the header template's own box (Header & Footer Builder) is now empty: hide it so no white strip shows at the top */
+var mh=home&&home.closest&&home.closest('#masthead,.ehf-header,header.site-header,.elementor-location-header');if(mh&&!mh.contains(N))mh.style.display='none';
 var sp=document.getElementById('pz-nav-sp'),mb=N.querySelector('.nv-mb'),menu=document.getElementById('nv-menu');
 function setMenu(o){mb.setAttribute('aria-expanded',o);menu.hidden=!o}
 mb.addEventListener('click',function(){setMenu(menu.hidden)});
@@ -104,10 +108,15 @@ N.querySelector('[data-apply]').addEventListener('click',function(e){setMenu(fal
 /* shadow once the page scrolls */
 function sc(){N.classList.toggle('nv-sc',window.scrollY>8)}window.addEventListener('scroll',sc,{passive:true});sc();
 /* keep space for the header when the hero is hidden (form open) */
-function room(){var h=document.getElementById('pz-hero');sp.style.display=(!h||h.hidden)?'block':'none'}
+function room(){var h=document.getElementById('pz-hero'),own=document.getElementById('pz-legal')||document.getElementById('pz-ty');sp.style.display=(own||(h&&!h.hidden))?'none':'block'}
 window.addEventListener('hashchange',function(){setTimeout(room,0)});room();
 /* the other blocks load after this one: check again once the page is ready */
-function ready(){onHome=!!document.getElementById('bl-root');room();mark()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);window.addEventListener('load',ready);
+/* remove top padding of the Elementor boxes above the first section, so the page starts right under the header */
+function flush(){var b=document.getElementById('pz-hero')||document.getElementById('pz-legal')||document.getElementById('pz-ty');if(!b)return;
+for(var el=b;el.parentNode&&el.parentNode!==document.body;el=el.parentNode){var q=el.previousElementSibling,ok=true;
+while(q){if(!/^(LINK|STYLE|SCRIPT|META|NOSCRIPT)$/.test(q.tagName)&&q.offsetHeight>0){ok=false;break}q=q.previousElementSibling}
+if(!ok)break;var p=el.parentNode;p.style.setProperty('padding-top','0','important');p.style.setProperty('margin-top','0','important');el.style.setProperty('margin-top','0','important')}}
+function ready(){onHome=!!document.getElementById('bl-root');room();flush();mark()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);window.addEventListener('load',ready);
 /* highlight the link for the part of the page on screen */
 var ids=['pz-about','bl-root','pz-how','pz-faq'],links=N.querySelectorAll('ul.nv-ln a');
 function mark(){var y=window.scrollY+window.innerHeight*0.35,cur='top';
