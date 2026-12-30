@@ -92,12 +92,12 @@ The other keywords on the list are covered by blog articles (section L). Investm
 
 ## D. On-page headings (📝 paste in Elementor; the visual design stays the same, only the words change)
 
-The current H1s are creative slogans with no keywords. For example, "Trace it. Prove it. Report it." contains no keyword at all. The About page H1, "Lost crypto? Start recovering your money.", also promises recovery, which the FAQ and Terms deny. Fix that one first.
+The current H1s are creative slogans with no keywords. For example, "Trace it. Prove it. Report it." contains no keyword at all. The About page was a duplicate of the Services page (79 of 81 lines identical). ✅ On 30 Dec its real content was restored (story, approach, leadership, credentials, standards), with one H1 per page.
 
 | Page | Current H1 | Recommended H1 |
 |---|---|---|
 | Home | Professional Bitcoin & Investment Recovery Assistance. | Crypto Recovery Investigation for Bitcoin & Investment Scam Victims |
-| About | Lost crypto? Start recovering your money. | About PCRMG: A Los Angeles Crypto Recovery Investigation Company |
+| About | Facts first. Since 2019. Crypto recovery services. *(restored 30 Dec; it had been a copy of the Services page)* | About PCRMG: A Los Angeles Crypto Recovery Investigation Company |
 | Services | Every transaction leaves a trail. | Crypto Fraud Investigation & Recovery Services |
 | Process | Your recovery process, step by step. | Cryptocurrency Tracing & Recovery Process, Step by Step |
 | FAQs | Questions. Answered honestly. | Can You Recover Money From a Crypto Scam? Honest Answers |
