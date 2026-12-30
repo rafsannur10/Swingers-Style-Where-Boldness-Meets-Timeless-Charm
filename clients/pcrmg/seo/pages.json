@@ -1,0 +1,141 @@
+{
+ "home": {
+  "slug": "",
+  "id_slug": "",
+  "focus": "crypto recovery investigation",
+  "title": "Crypto Recovery Investigation & Bitcoin Tracing | PCRMG",
+  "desc": "Lost crypto to a scam? PCRMG traces stolen Bitcoin, USDT and Ethereum and prepares forensic reports that police, exchanges and attorneys can act on. US-based.",
+  "secondary": [
+   "crypto scam recovery services",
+   "bitcoin tracing and recovery",
+   "blockchain forensics and recovery",
+   "investment fraud investigation",
+   "crypto recovery firm USA"
+  ],
+  "intent": "Commercial investigation: a US scam victim looking for a firm that can help get stolen crypto back.",
+  "schemaType": "WebPage"
+ },
+ "about": {
+  "slug": "about-crypto-recovery-company",
+  "focus": "crypto recovery investigation company",
+  "title": "About PCRMG | Crypto Recovery Investigation Company, LA",
+  "desc": "Premier Consulting & Risk Management Group, LLC is a Los Angeles crypto fraud investigation company. See who we are, what we trace and what we never promise.",
+  "secondary": [
+   "crypto recovery company",
+   "blockchain forensics",
+   "crypto scam investigation",
+   "digital asset tracing",
+   "Los Angeles crypto investigators"
+  ],
+  "intent": "Navigational / trust: checking whether PCRMG is a real, credible company before contacting it.",
+  "schemaType": "AboutPage"
+ },
+ "services": {
+  "slug": "cryptocurrency-scam-recovery-services",
+  "focus": "crypto fraud investigation and recovery",
+  "title": "Crypto Fraud Investigation & Recovery Services | PCRMG",
+  "desc": "Blockchain tracing, wallet investigation, exchange identification and forensic reports for crypto and investment scam victims. See every service PCRMG offers.",
+  "secondary": [
+   "cryptocurrency scam recovery services",
+   "crypto transaction tracing services",
+   "crypto wallet investigation",
+   "investment scam recovery services",
+   "forensic crypto report"
+  ],
+  "intent": "Commercial: comparing what a crypto recovery / tracing service actually does.",
+  "schemaType": "WebPage"
+ },
+ "process": {
+  "slug": "crypto-fraud-recovery-process",
+  "focus": "cryptocurrency tracing and recovery",
+  "title": "Cryptocurrency Tracing & Recovery Process, Step by Step",
+  "desc": "What to do after a crypto scam: secure accounts, keep evidence, report it, trace the funds and act on the findings. The PCRMG investigation process explained.",
+  "secondary": [
+   "crypto recovery process",
+   "what to do after a crypto scam",
+   "trace stolen bitcoin",
+   "report crypto scam",
+   "stolen crypto tracing services"
+  ],
+  "intent": "Informational: a victim who wants to know the steps and what is realistic.",
+  "schemaType": "WebPage"
+ },
+ "faqs": {
+  "slug": "crypto-scam-recovery-faqs",
+  "focus": "recover money from crypto scam",
+  "title": "Can You Recover Money From a Crypto Scam? FAQs | PCRMG",
+  "desc": "Honest answers on recovering money from a crypto scam: what tracing can and cannot do, forensic reports, costs, timelines and how to spot fake recovery firms.",
+  "secondary": [
+   "crypto scam recovery",
+   "recover stolen bitcoin",
+   "crypto recovery scams",
+   "crypto tracing report",
+   "blockchain forensics"
+  ],
+  "intent": "Informational / question: people asking whether stolen crypto can be recovered.",
+  "schemaType": "FAQPage"
+ },
+ "contact": {
+  "slug": "contact-crypto-scam-recovery",
+  "focus": "crypto recovery consultation",
+  "title": "Contact PCRMG | Crypto Scam Case Review in Los Angeles",
+  "desc": "Tell us what happened. An investigator reviews every crypto scam case and replies with a plan and a written quote. Call +1 (934) 201-3499 or email us today.",
+  "secondary": [
+   "hire crypto recovery expert",
+   "crypto scam case review",
+   "crypto fraud investigator",
+   "crypto recovery consultants",
+   "contact crypto investigator"
+  ],
+  "intent": "Transactional: ready to submit a case or call.",
+  "schemaType": "ContactPage"
+ },
+ "blog": {
+  "slug": "crypto-scam-recovery-blog",
+  "focus": "crypto scam recovery guides",
+  "title": "Crypto Scam Recovery Guides for Victims | PCRMG Blog",
+  "desc": "Plain-English guides for crypto scam victims: how scams work, how to report them, how blockchain tracing works and how to avoid fake recovery services.",
+  "secondary": [
+   "online crypto scam recovery",
+   "crypto investment scam recovery",
+   "bitcoin scam",
+   "recovery scam warning",
+   "blockchain tracing guide"
+  ],
+  "intent": "Informational: learning about crypto scams and next steps.",
+  "schemaType": "CollectionPage"
+ },
+ "reviews": {
+  "slug": "trust-pilot-review",
+  "focus": "PCRMG reviews",
+  "title": "PCRMG Reviews | Crypto Investigation Client Feedback",
+  "desc": "Read client reviews of Premier Consulting & Risk Management Group, LLC on Trustpilot, and see how our crypto fraud investigations work before you get in touch.",
+  "secondary": [
+   "PCRMG Trustpilot",
+   "crypto recovery company reviews",
+   "Premier Consulting & Risk Management Group reviews",
+   "crypto investigator reviews",
+   "is PCRMG legit"
+  ],
+  "intent": "Navigational / trust: checking reviews.",
+  "schemaType": "WebPage"
+ },
+ "privacy": {
+  "slug": "privacy-policy",
+  "focus": "",
+  "title": "Privacy Policy | PCRMG",
+  "desc": "How Premier Consulting & Risk Management Group, LLC collects, uses, shares and protects your personal information, including your California privacy rights.",
+  "secondary": [],
+  "intent": "Legal",
+  "schemaType": "WebPage"
+ },
+ "terms": {
+  "slug": "terms-and-conditions",
+  "focus": "",
+  "title": "Terms and Conditions | PCRMG",
+  "desc": "The terms for using the PCRMG website and our crypto fraud investigation services, including fees, confidentiality and why recovery is never guaranteed.",
+  "secondary": [],
+  "intent": "Legal",
+  "schemaType": "WebPage"
+ }
+}
